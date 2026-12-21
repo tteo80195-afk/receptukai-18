@@ -119,3 +119,15 @@ jo dalijimosi nustatymai nekeičiami.
   baskiška vištiena su per mažu pomidorų kiekiu, pavasarinių suktinukų išeiga, fajitos marinavimas kambario
   temperatūroje, kanelonų orkaitės temperatūra; visur pridėti aiškūs iškepimo požymiai. Automatinė patikra:
   kritinių ir didelių radinių 0. Telefone filtrai – viena slenkama eilutė. Artefakte service worker nebandomas.
+
+## Valandinė patikra 1 (savininko užduotys)
+
+- [x] Majonezas -> „gali būti garstyčių“ (taip pat ir pagal ingredientų tekstą); hoisin padažas -> soja, gliutenas.
+- [x] Visi ~390 vidutinių automatinės patikros radinių peržiūrėti: tikros klaidos ištaisytos (butter-chicken be migdolų
+      žymės, šviežių suktinukų sojos / kiaulienos žymės, olandinis padažas – čili, grybų sriuba – tik daržovių sultinys),
+      klaidingi aliarmai pašalinti tikslinant taisykles (bendriniai žodžiai „grybus / žoleles / prieskonius / mėsą“, priesagos,
+      „kaip majonezas“, „grietinės tirštumo“, kepimo pupelės, „1 val. 20 min.“, „nuo 30 min. iki 2 val.“ ir kt.).
+      Liko 0 radinių; 3 patikrinti rankiniu būdu ir aprašyti ataskaitoje. Testas: įterptos klaidos randamos ≥ 90 %.
+- [ ] Trečias sulyginimo ratas: 80 receptų pagal AUDITAS.md prioritetą (4 agentai, taupiai).
+- [ ] Pirmas ekranas telefone: grįžusiam lankytojui – šaldytuvo santrauka viena eilute ir pirmi patiekalai.
+- [ ] Šaka suliejama į main.

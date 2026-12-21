@@ -6837,7 +6837,7 @@
      "2 česnako skiltelės",
      "2 čiobrelių šakelės (arba 0,5 a. š. džiovintų)",
      "2 v. š. kvietinių miltų",
-     "800 ml daržovių arba vištienos sultinio",
+     "800 ml daržovių sultinio",
      "200 ml grietinėlės (20–30 % riebumo)",
      "1 a. š. druskos",
      "maltų juodųjų pipirų pagal skonį",
@@ -6853,7 +6853,7 @@
    "Išimkite čiobrelių stiebelius, sriubą sutrinkite, įpilkite grietinėlės ir pašildykite neužvirindami. Pagardinkite druska, pipirais ir citrinos sultimis.",
    "Patiekite su atidėtais grybų griežinėliais ir smulkintomis petražolėmis."
   ],
-  "tip": "Grybų nekraukite į puodą per storu sluoksniu – kitaip jie troškinsis savo sultyse ir neapskrus. Sauja džiovintų baravykų dar labiau sustiprins aromatą.",
+  "tip": "Grybų nekraukite į puodą per storu sluoksniu – kitaip jie troškinsis savo sultyse ir neapskrus. Sauja džiovintų baravykų dar labiau sustiprins aromatą. Nevegetariškai sriubai tinka ir vištienos sultinys – skonis bus sodresnis.",
   "src": [],
   "need": [
    [
@@ -9548,6 +9548,7 @@
     "kiauliena",
     0,
     [
+     "sonine",
      "vistienos-krutinele"
     ]
    ],
@@ -9584,10 +9585,6 @@
    ],
    [
     "druska",
-    0
-   ],
-   [
-    "sojos-padazas",
     0
    ],
    [
@@ -32518,10 +32515,6 @@
      "pomidorai",
      "pomidoru-pasta"
     ]
-   ],
-   [
-    "migdolai",
-    0
    ],
    [
     "cukrus",
@@ -60374,6 +60367,10 @@
    ],
    [
     "pipirai",
+    0
+   ],
+   [
+    "cili",
     0
    ]
   ],

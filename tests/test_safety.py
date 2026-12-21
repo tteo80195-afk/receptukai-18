@@ -46,6 +46,11 @@ class AllergenTests(unittest.TestCase):
         self.assertIn("vezes", al("kreveciu-kokteilis")[0])
         self.assertIn("salierai", al("bolognese")[0])
 
+    def test_mayonnaise_may_contain_mustard(self):
+        sure, maybe = al("gruzdintos-bulvytes")
+        self.assertIn("kiausiniai", sure)
+        self.assertIn("garstycios", sure + maybe)
+
     def test_no_false_dairy_or_nuts(self):
         self.assertNotIn("pienas", al("humusas")[0])
         self.assertNotIn("riesutai", al("pad-thai")[0])        # žemės riešutai – atskiras alergenas

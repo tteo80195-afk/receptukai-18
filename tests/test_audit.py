@@ -138,6 +138,31 @@ class AuditTests(unittest.TestCase):
         crit = [(r["id"], f["msg"]) for r in rows for f in r["issues"] if f["sev"] == 3]
         self.assertEqual(crit, [])
 
+    def test_injected_errors_are_found(self):
+        """Į tikrus receptus įterptos klaidos (ingredientas be žingsnio, žingsnyje nesamas produktas) randamos ≥ 90 %."""
+        import random
+        rnd = random.Random(3)
+        cand = [("200 g burokėlių", "burokeliai", "burokėlius"), ("100 g razinų", "razinos", "razinas"),
+                ("150 g fetos sūrio", "feta", "fetą"), ("2 v. š. kaparėlių", "kapareliai", "kaparėlius"), ("100 g šoninės", "sonine", "šoninę")]
+        recipes = A.load("recipes.json")
+        n = a1 = a2 = 0
+        for r in rnd.sample(recipes, 150):
+            line, key, acc = rnd.choice(cand)
+            if A.fold(acc)[:5] in A.fold(json.dumps(r, ensure_ascii=False)):
+                continue
+            x = copy.deepcopy(r); x["ing"][0]["i"].append(line); x["need"].append([key, 0])
+            y = copy.deepcopy(r); y["steps"][-1] += " Įmaišykite " + acc + "."
+            n += 1
+            a1 += "ing-nepanaudotas" in codes(x)[0]
+            a2 += "ing-truksta" in codes(y)[0]
+        self.assertGreaterEqual(a1 / n, 0.9, f"ingredientas be žingsnio rastas {a1}/{n}")
+        self.assertGreaterEqual(a2 / n, 0.9, f"nesamas produktas žingsnyje rastas {a2}/{n}")
+
+    def test_report_is_short(self):
+        """Po peržiūros ataskaitoje neturi likti nepatikrintų radinių (tikros klaidos ištaisytos, aliarmai – taisyklėse)."""
+        left = [(r["id"], f["msg"]) for r in self.rows for f in r["issues"]]
+        self.assertLessEqual(len(left), 10, left[:10])
+
     def test_audit_json_is_current(self):
         rows = self.rows
         with open(os.path.join(ROOT, "data", "audit.json"), encoding="utf-8") as f:

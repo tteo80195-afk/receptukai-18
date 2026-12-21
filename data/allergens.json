@@ -686,6 +686,21 @@
     "soja"
    ],
    1
+  ],
+  [
+   "hoisin",
+   [
+    "soja",
+    "gliutenas"
+   ],
+   0
+  ],
+  [
+   "majonez",
+   [
+    "garstycios"
+   ],
+   1
   ]
  ]
 }

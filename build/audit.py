@@ -21,6 +21,7 @@ from collections import Counter, defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SEV_NAME = {3: "kritinė", 2: "didelė", 1: "vidutinė"}
+KEEP_ACCEPTED = False
 
 
 def load(name):
@@ -40,8 +41,8 @@ def words(s):
     return WORD.findall(fold(s))
 
 
-DERIV = ("in", "el", "ut", "uk", "ait")
-SHORT_STEMS = {"med", "vyn", "soj", "fet", "alu", "act", "sod", "rom"}
+DERIV = ("in", "el", "ut", "uk", "ait", "yn")
+SHORT_STEMS = {"med", "vyn", "soj", "fet", "alu", "act", "sod", "rom", "tun", "lap"}
 
 
 def _alt(w):
@@ -62,9 +63,13 @@ def same_word(a, b):
     ta, tb = a[n:], b[n:]
     if n < 4 and not (n == 3 and a[:3] in SHORT_STEMS and len(ta) <= 3 and len(tb) <= 3):
         return False
+    if min(len(a), len(b)) >= 7 and n < min(len(a), len(b)) - 3:
+        return False  # ilgiems žodžiams bendra dalis per trumpa: granola != granatai
     for t, u in ((ta, tb), (tb, ta)):
         if len(t) > 4 or (t and t != "s" and t[0] not in "aeiouyj"):
             return False
+        if not u and len(t) > 3:
+            return False  # vynu != vynuogės
         if len(t) >= 3 and t.startswith(DERIV) and not u.startswith(t[:2]):
             return False  # priesagos: sultys != sultinys, grietinė != grietinėlė
     return True
@@ -142,6 +147,18 @@ OPTIONAL = re.compile(r"geriausia|galima|jei |nebūtina|nebutina|arba|laikykite.
                       r"šaldyt\w* .*atitirp|atitirpinkite", re.I)
 
 
+STORAGE = re.compile(r"suvalgykite per|sunaudokite per|išsilaiko|issilaiko|laikykite.*iki|laikyti|likučius|likucius", re.I)
+
+
+def step_minutes_all(step):
+    """Kaip step_minutes, bet skaičiuoja ir nebūtinus laikus („bent 4 val., geriausia per naktį“) – tik be laikymo trukmių."""
+    total = 0.0
+    for part in re.split(r"(?<=[.!?])\s+(?=[A-ZĄČĘĖĮŠŲŪŽ])", step):
+        if not STORAGE.search(part):
+            total += _part_minutes(part, after_po=True)
+    return total
+
+
 def step_minutes(step):
     """Mažiausia privaloma žingsnio trukmė minutėmis: sumuojami paminėti laikai, išskyrus „kas 10 min.“,
     „likus 5 min.“, laikus skliaustuose ir sakiniuose su „galima“, „geriausia“, „arba“, „laikykite iki“."""
@@ -155,7 +172,15 @@ def step_minutes(step):
     return total
 
 
-def _part_minutes(step):
+def _norm_times(t):
+    """„1 val. 20 min.“ -> „80 min.“, „80 min.–90 min.“ -> „80–90 min.“, „parą“ -> „1 par.“."""
+    t = re.sub(r"(\d+)\s*val\.?\s*(\d+)\s*min", lambda m: f"{int(m[1]) * 60 + int(m[2])} min", t)
+    t = re.sub(r"(\d+(?:[.,]\d+)?)\s*(min|val)\.?\s*[–-]\s*(\d+(?:[.,]\d+)?)\s*\2", r"\1–\3 \2", t)
+    return re.sub(r"\b(parai|parą|para)\b", "1 par.", t)
+
+
+def _part_minutes(step, after_po=False):
+    step = _norm_times(step)
     total = 0.0
     for m in DUR.finditer(step):
         before = fold(step[max(0, m.start() - 16):m.start()])
@@ -164,7 +189,7 @@ def _part_minutes(step):
             continue
         if re.search(r"\biki\s*$", before) and re.search(r"\bnuo\b", fold(step[:m.start()])):
             continue  # „nuo 30 min. iki 2 val.“ – skaičiuojama tik apatinė riba
-        if re.search(r"\bpo\s*$", before) and not re.match(r"\.?\s*(is|iš) kiekvienos puses", after):
+        if not after_po and re.search(r"\bpo\s*$", before) and not re.match(r"\.?\s*(is|iš) kiekvienos puses", after):
             continue  # „po 2 val. sudėkite“ = praėjus 2 val.
         v = num(m.group(1))
         u = m.group(3).lower()
@@ -198,12 +223,47 @@ STOP_STEPS = set(words("arba viską visą visas visus visa kiekvieną kitą kita
 WATER = {"vandens", "vanduo", "vandeniu", "ledo", "ledukai", "ledukų"}
 
 
+CATEGORY_WORDS = [
+    (("pievagryb", "baravyk", "voverait", "kreivabud", "grybu", "grybai"), ("gryb",)),
+    (("pistacij", "migdol", "lazdyn", "graikin", "riesut"), ("riesut",)),
+    (("salier", "svogun", "mork", "petrazoles", "poro", "porai"), ("darzov", "sakn")),
+    (("petrazol", "krap", "bazilik", "kalendr", "metu", "metos", "ciobrel", "rozmarin", "raudonel", "salavij", "laiskin"),
+     ("zolel", "zalumyn", "lapel", "salotas")),
+    (("pipiru", "cinamon", "imbier", "gvazdik", "muskat", "ciberzol", "kmynu", "kuminu", "paprik", "kardamon", "raudonel", "ciobrel"),
+     ("prieskon", "pagardin", "papipir")),
+    (("avietu", "braskiu", "melyniu", "serbent", "silauog", "uogu", "vysniu", "spanguol", "bruknu"), ("uog",)),
+    (("menkes", "lasisos", "dorad", "pleksn", "tuno", "karpio", "lydek", "upetak", "skumbr", "silk", "zuvies"), ("zuv", "file")),
+    (("kiaulienos", "jautienos", "avienos", "versienos", "erienos", "farso", "maltos"), ("mes", "fars", "kukul", "kotlet", "kepsn")),
+    (("penne", "spageci", "rigaton", "makaron", "fusill", "tagliatel", "lakstin"), ("makaron", "past")),
+    (("parmezan", "pekorin", "pecorin", "kamamber", "suri", "surio", "mocarel", "feta", "fetos"), ("sur", "pecorin", "pekorin", "parmezan")),
+    (("alaus",), ("alu", "alaus", "alum")),
+    (("kiausin",), ("tryn", "baltym", "kiaus")),
+    (("manu", "soru", "kruop"), ("kruop", "man", "sor")),
+    (("porai", "poru", "porus"), ("por",)),
+    (("batono", "duonos", "bandel", "pitos", "pita", "riekes", "bageti"), ("duon", "skrebut", "bandel", "pit", "paplotel", "riek")),
+    (("cukraus", "rudojo"), ("cukr", "saldik", "glaist")),
+    (("vongol", "midij"), ("moliusk", "kriaukl", "vongol", "midij")),
+    (("briuselio",), ("kopust",)),
+    (("aitrio", "aitriu", "cili"), ("cili", "aitr")),
+    (("kavos",), ("kav", "espres")),
+    (("metu", "metos"), ("met",)),
+]
+
+
 def ingredient_used(line, steps_words, title_words):
     ws = [w for w in words(re.sub(r"\(.*?\)", "", line)) if len(w) >= 4 and w not in STOP]
     if not ws:
         return True
     if any(w in WATER for w in ws):
         return True
+    # bendriniai žodžiai: žingsnyje „sudėkite grybus“ tinka pievagrybiams, „žoleles“ – petražolėms ir pan.
+    for w in ws:
+        for group, prefs in CATEGORY_WORDS:
+            if any(w.startswith(g) for g in group) and any(s.startswith(prefs) for s in steps_words):
+                return True
+    if re.search(r"patiek|pagal skon|papuoš", fold(line)) and any(s.startswith(("patiek", "papuos", "pabarst", "paragauk", "pagardin", "skon"))
+                                                                for s in steps_words):
+        return True  # patiekimo / skonio eilutės, kai žingsnyje yra patiekimo ar skonio derinimo žodis
     syn = {"druskos": ("pasud", "sud", "druskin", "skon"), "pipiru": ("pipiruok", "pagardin", "prieskon", "skon", "paskanin"),
            "jautienos": ("mes",), "kiaulienos": ("mes",), "avienos": ("mes",), "vistienos": ("mes", "paukst"),
            "erienos": ("mes",), "versienos": ("mes",), "kalakutienos": ("mes", "paukst"),
@@ -247,24 +307,73 @@ ALIASES = {
     "vanile": ["vanilės", "vanilinio", "vanilės"], "kreminis-suris": ["maskarponės", "kreminio", "sūrio"],
 }
 STRICT_ALIASES = {
-    "saldzioji-paprika": ["paprikos miltelių", "saldžiosios paprikos", "rūkytos paprikos", "maltos paprikos", "maltų paprikų"],
+    "saldzioji-paprika": ["maltų saldžiųjų paprikų", "maltos saldžiosios paprikos", "paprikos miltelių", "saldžiosios paprikos", "rūkytos paprikos", "maltos paprikos", "maltų paprikų"],
     "malta-mesa": ["maltos mėsos", "faršo"], "kreminis-suris": ["maskarponės", "kreminio sūrio"],
     "kietasis-suris": ["kietojo sūrio", "fermentinio sūrio", "tarkuoto sūrio"],
     "aliejus": ["aliejaus"], "alyvuogiu-aliejus": ["alyvuogių aliejaus"],
-    "jautienos-kepsnys": ["jautienos antrekoto", "jautienos nugarinės", "jautienos išpjovos", "jautienos kepsnio"],
+    "jautienos-kepsnys": ["jautienos didkepsniai", "jautienos didkepsnio", "jautienos antrekoto", "jautienos nugarinės", "jautienos išpjovos", "jautienos kepsnio"],
     "versiena": ["veršienos kumpio", "veršienos nugarinės"], "malta-mesa": ["maltos mėsos", "faršo", "maltos kiaulienos"],
-    "kiaulienos-nugarine": ["kiaulienos nugarinės"], "sonine": ["kiaulienos šoninės"],
+    "kiaulienos-nugarine": ["kiaulienos nugarinės"], "sonine": ["kiaulienos šoninės", "guanciale", "pancetta"],
+    "sardines": ["ančiuvių filė", "ančiuvių", "šprotų"], "svogunai": ["askaloninis česnakas", "askaloninių česnakų", "askaloninio česnako"],
+    "versiena": ["veršienos kumpio", "veršienos nugarinės"], "kalakutiena": ["kalakutienos krūtinėlės", "kalakutas"],
+    "uogiene": ["abrikosų džemo", "džemo", "uogienės"],
+    "astrus-padazas": ["aitriųjų paprikų padažo", "kajeno paprikų padažo", "aitraus kajeno paprikų padažo", "čili padažo"],
+    "vynuogiu-lapai": ["vynuogių lapų", "vynuogių lapai"],
 }
-IGNORE_LINE = re.compile(r"pupel\w* daig|raugo|kepimo popier|iešmeli|iesmeli|dantų krapštuk", re.I)
+IGNORE_LINE = re.compile(r"žand|ryžių vyn|(avienos|jautienos|veršienos)\s+(\w+\s+)?kumpio|arba kumpio|pupel\w* daig|raugo|kepimo popier|iešmeli|iesmeli|dantų krapštuk|sulči|sultys|sausa pupelė|figūrėl|"
+                         r"vyšnių degtin|edamame|riešutų sviest|traškuč|raugint\w* duon|degtin|likeri|prosecco|marsal|"
+                         r"džiovintų obuolių|petražolės šakn|mėsos virimo sultin|druskos sultiniui|batono arba gruzdint", re.I)
+# žodžiai, kurie žingsnyje nėra produktas („grietinės tirštumo“, „kaip majonezas“, „kepimo pupelės“)
+NOT_PRODUCT_CONTEXT = re.compile(
+    r"(\w+\s+)?(storio|ilgio)(\s+\w+)?|primin\w*(\s+\w+){1,2}|(\w+)\s+(tirštumo|tirstumo|konsistencij\w*|spalvos|dydžio|dydzio)|kaip(\s+\w+){1,2}|kepimo\s+(pupel\w*|svarel\w*)|"
+    r"(\w+)\s+krakmol\w*|krakmol\w*\s+(nusės|nuses|nusistov\w*|padės|sutirštins)|sluoksn\w*|(sausų|džiovintų)\s+(žirnių\s+ar\s+)?pupel\w*|"
+    r"burokėlių\s+tark\w*|makaron\w*\s+(mašinėl\w*|kočiojimo)|(storio|ilgio)\s+\w+|šonin\w*\s+krašt\w*|bulvių\s+grūstuv\w*|"
+    r"panaš\w*\s+į(\s+\w+){1,2}|\([^)]*\)|„[^“]*“", re.I)
+EXTRA_ALIASES = {
+    "raudonelis": ["mairūno", "mairūnų"], "melynes": ["šilauogių", "šilauogės", "uogų"], "braskes": ["uogų", "uogomis"],
+    "parmezanas": ["pekorino", "pecorino"], "laimai": ["laimo", "laimų", "žaliųjų citrinų", "žaliosios citrinos"],
+    "duona": ["bandelių", "bandelės", "skrebučių", "riekių", "riekės", "bagelių", "pitos", "riestainiai", "riestainių", "beigeliai", "beigelių"], "batonas": ["bandelės", "bandelių", "bagetės"],
+    "astrus-padazas": ["aitriųjų", "čili", "sriračos", "tabasko"], "menke": ["žuvies", "dorados", "plekšnės", "liežuvio"],
+    "midijos": ["vongolių", "moliuskų", "kriauklių"], "zirneliai": ["edamame", "žirnelių"], "figos": ["figų"],
+    "kario-prieskoniai": ["kario", "laksos"], "pelesinis-suris": ["kamamberas", "kamambero", "brie"],
+    "rukyta-desra": ["salami", "dešros", "pepperoni"], "desreles": ["dešrelių", "dešros", "dešra"], "zelatina": ["želatinos", "drebučių"],
+    "krienai": ["vasabio", "wasabi"], "graikiskas-jogurtas": ["jogurto", "tzatziki", "cacik"], "romas": ["kiršo", "degtinės"],
+    "kava": ["espresso"],
+    "dziovinti-grybai": ["džiovintų baravykų", "džiovintų grybų"], "laimai": ["žaliosios citrinos", "žalioji citrina", "žaliųjų citrinų"],
+    "cili": ["kajeno"], "svogunu-laiskai": ["laiškinių česnakų", "laiškinio česnako"], "tortilijos": ["kukurūzų traškučių", "traškučių"],
+    "sardines": ["šprotų", "šprotai"], "graikiskas-jogurtas": ["dzadzikio"], "zelatina": ["želė"], "figos": ["figa"],
+    "rukyta-desra": ["saliamio"], "makaronai": ["rigatoni", "lazanijos", "ravioli", "tagliatelle", "linguine"], "tunas": ["tunas"],
+    "baltasis-vynas": ["marsalos", "šerio", "chereso"], "sojos-padazas": ["tamari"], "uogiene": ["džemo", "džemas"],
+}
+for _k, _v in EXTRA_ALIASES.items():
+    ALIASES.setdefault(_k, []).extend(_v)
+EQUIV = [{"actas", "vyno-actas"}, {"sonine", "rukyta-sonine"}]   # vienas kitą pakeičiantys raktai need-truksta patikrai
 STRICT_SKIP = {"sultinys", "sultys", "arbata", "kepimo-milteliai", "sausainiai", "viskis", "duona"}
+
+
+# pavadinimai, kurių „A / B C“ forma automatiškai suskaidoma neteisingai („Rūkyta / sūdyta lašiša“ ≠ „Rūkyta“)
+STRICT_OVERRIDE = {
+    "vyno-actas": ["vyno actas", "vyno acto", "balzamiko actas", "balzamiko acto"],
+    "malta-vistiena": ["malta vištiena", "maltos vištienos", "malta kalakutiena", "maltos kalakutienos"],
+    "rukyta-lasisa": ["rūkyta lašiša", "rūkytos lašišos", "sūdyta lašiša", "sūdytos lašišos", "šaltai rūkytos lašišos"],
+    "pieninis-sokoladas": ["pieninis šokoladas", "pieninio šokolado", "baltasis šokoladas", "baltojo šokolado"],
+    "rauginti-agurkai": ["rauginti agurkai", "raugintų agurkų", "marinuoti agurkai", "marinuotų agurkų", "sūdytų agurkų"],
+    "rukyta-sonine": ["rūkyta šoninė", "rūkytos šoninės", "lašiniai", "lašinių"],
+    "cili": ["aitriosios paprikos", "aitrioji paprika", "aitriųjų paprikų", "čili", "jalapeno", "kajeno", "jalapeno paprikų",
+             "aitriosios paprikos miltelių", "aitriųjų paprikų dribsnių", "ancho paprikos", "pasilla"],
+    "svogunu-laiskai": ["svogūnų laiškai", "svogūnų laiškų", "laiškinių česnakų", "laiškinio česnako", "laiškinių svogūnų"],
+}
 
 
 def product_stems(products):
     out = {}
     for p in products:
-        base = re.sub(r"\(.*?\)", "", p["n"])
-        alts = [x.strip() for x in base.split("/")]
-        out[p["k"]] = [ws for ws in ([w for w in words(a) if len(w) >= 4] for a in alts) if ws]
+        if p["k"] in STRICT_OVERRIDE:
+            out[p["k"]] = [words(a) for a in STRICT_OVERRIDE[p["k"]]]
+        else:
+            base = re.sub(r"\(.*?\)", "", p["n"])
+            alts = [x.strip() for x in base.split("/")]
+            out[p["k"]] = [ws for ws in ([w for w in words(a) if len(w) >= 4] for a in alts) if ws]
         out[p["k"]] += [words(a) for a in STRICT_ALIASES.get(p["k"], [])]
     return out
 
@@ -293,10 +402,11 @@ def line_product(line, stems):
             n = len(group)
             for i in range(len(tw) - n + 1):
                 if all(tw[i + j][0] == group[j][0] and same_word(group[j], tw[i + j]) for j in range(n)):
-                    cand = (i + n - 1, n, k)
-                    if best is None or cand[:2] > best[:2]:
+                    pref = sum(len(os.path.commonprefix([group[j], tw[i + j]])) for j in range(n))
+                    cand = (i + n - 1, n, pref, -len(k), k)
+                    if best is None or cand[:4] > best[:4]:
                         best = cand
-    return best[2] if best else None
+    return best[4] if best else None
 
 
 def mentions(stem_groups, text_words):
@@ -312,6 +422,14 @@ def mentions(stem_groups, text_words):
 
 BRINE_WORDS = ("sudyt", "sūdyt", "rauginti", "raugint", "marinuot", "surym", "sūrym", "gravlaks", "fermentuot",
                "druskos plutoje", "druskos pluta", "druskos plutė", "sudymui", "konservuot")
+
+
+# radiniai, kuriuos žmogus patikrino ir pripažino teisingais (receptas geras); ataskaitoje rodomi atskirai
+ACCEPTED = {
+    ("ramenas", "laikas-suma"): "Sultinys verda 2 val., o tuo pačiu metu troškinama šoninė ir verdami kiaušiniai – laikai sutampa.",
+    ("kavos-granita", "laikas-per-ilgas"): "Šaldiklyje masė maišoma kas 30 min. 3–4 kartus – šie laikai skaičiuojami bendrame laike.",
+    ("idarytos-alyvuoges-allascolana", "laikas-per-ilgas"): "30 alyvuogių įdarymas rankomis užtrunka, laikas sulygintas su šaltiniais.",
+}
 
 
 def audit_recipe(r, prod, stems, meat_keys, loose):
@@ -355,8 +473,9 @@ def audit_recipe(r, prod, stems, meat_keys, loose):
     elif smin > total * 1.25 + 10:
         sev = 2 if smin > total * 1.6 + 20 else 1
         add(sev, "laikas-suma", f"Žingsniuose nurodytų laikų suma ≈{round(smin)} min, o bendras laikas {total} min")
-    if total >= 90 and smin and smin < total * 0.3 and total - smin > 60:
-        add(1, "laikas-per-ilgas", f"Bendras laikas {total} min, o žingsniuose nurodyta tik ≈{round(smin)} min")
+    sall = sum(step_minutes_all(s) for s in steps)
+    if total >= 90 and sall < total * 0.3 and total - sall > 60:
+        add(1, "laikas-per-ilgas", f"Bendras laikas {total} min, o žingsniuose nurodyta tik ≈{round(sall)} min")
     if r["prep"] > 120 and r["prep"] > total * 0.8:
         add(1, "laikas-prep", f"Aktyvaus darbo {r['prep']} min – patikrinti, ar neįskaičiuotas laukimas")
 
@@ -404,7 +523,7 @@ def audit_recipe(r, prod, stems, meat_keys, loose):
         pct = salt / mass * 100
         if pct > 3.5 and not brine:
             add(2, "kiekis-druska", f"Druskos ≈{salt:.0f} g ({pct:.1f} % visos masės) – gali būti per sūru")
-        elif pct > 8:
+        elif pct > 8 and not r.get("chk") and len(r["src"]) < 2:
             add(1, "kiekis-druska-surymas", f"Druskos ≈{salt:.0f} g ({pct:.1f} %), sūdymas/marinavimas – patikrinti santykį")
     flour = sum(grams(l) or 0 for l in lines if re.search(r"\bmilt", fold(l)) and not has(l, "kukuruz", "migdol"))
     liquid = sum(grams(l) or 0 for l in lines if re.match(r"^[^(]*\b(pien|vanden|grietinel|sultinio|sulciu|vyno|kokosu pien|kefyr)", fold(l))
@@ -444,17 +563,29 @@ def audit_recipe(r, prod, stems, meat_keys, loose):
     # --- ingredientai ir žingsniai ---
     sw = set(words(steps_text + " " + r["tip"]))
     tw = set(words(" ".join(g["t"] for g in r["ing"])))
-    for line in lines:
-        if not ingredient_used(line, sw, tw):
-            add(1, "ing-nepanaudotas", f"Ingrediento nėra žingsniuose: „{line}“")
+    generic_all = re.search(r"vis(us|ą|a)\s+(\w+\s+)?ingredient|visk(ą|a)\s+(kartu\s+)?sumaišyk", steps_text, re.I)
+    for g in r["ing"]:
+        for line in g["i"]:
+            if generic_all and g["t"]:
+                continue  # „sumaišykite visus padažo ingredientus“ – grupės eilutės laikomos panaudotomis
+            if not ingredient_used(line, sw, tw):
+                add(1, "ing-nepanaudotas", f"Ingrediento nėra žingsniuose: „{line}“")
     iw = words(ing_text)
-    serving = re.compile(r"patiek|tinka prie|skanu su|puikiai dera|prie .{0,20}patiekal", re.I)
-    stw = [w for w in words(" ".join(p for p in re.split(r"(?<=[.!?])\s+", steps_text) if not serving.search(p)))
-           if w not in STOP_STEPS]
+    serving = re.compile(r"patiek|tinka prie|tinka su|šalia tinka|skaniausia su|skanu su|puikiai dera|prie .{0,20}patiekal|pagal norą|jei norite", re.I)
+    clean_steps = NOT_PRODUCT_CONTEXT.sub(" ", " ".join(p for p in re.split(r"(?<=[.!?])\s+", steps_text) if not serving.search(p)))
+    name_words = set(words(r["name"]))
+    stw = [w for w in words(clean_steps) if w not in STOP_STEPS and w not in name_words]
+    iws = set(iw)
     for k, st in stems.items():
         if k in ("druska", "pipirai", "aliejus", "cukrus") or k in STRICT_SKIP or not st:
             continue
-        if mentions(st, stw) and not mentions(st, iw):
+        lw = loose.get(k, set())
+        in_ing = mentions(st, iw) or any(any(t[0] == w[0] and same_word(w, t) for t in iws) for w in lw if len(w) >= 4)
+        if k == "krakmolas" and "bulv" in fold(ing_text):
+            continue  # bulvių krakmolas – pačių bulvių
+        if mentions(st, words(r["name"])) or any(kk != k and same_word(kk.split("-")[0].replace("vistienos", "vistiena"), k.split("-")[0].replace("vistienos", "vistiena")) for kk in keys):
+            continue  # patiekalo pavadinimas („tortilija“) arba ta pati rūšis jau žymėse (vištiena ir jos dalys)
+        if mentions(st, stw) and not in_ing:
             add(1, "ing-truksta", f"Žingsniuose minimas „{prod[k]['n']}“, bet jo nėra ingredientuose")
 
     # --- need ir ingredientai ---
@@ -462,7 +593,8 @@ def audit_recipe(r, prod, stems, meat_keys, loose):
     for n in r["need"]:
         k = n[0]
         lw = loose.get(k, set())
-        if lw and not any(any(t[0] == w[0] and same_word(w, t) for t in loose_words) for w in lw):
+        phrase = any(" " in a and fold(a) in fold(ing_text) for a in ALIASES.get(k, []))
+        if lw and not phrase and not any(any(t[0] == w[0] and same_word(w, t) for t in loose_words) for w in lw):
             add(1, "need-be-eilutes", f"Produktų žymė „{k}“ neranda ingrediento eilutės")
     for line in lines:
         if re.search(r"vandens|vanduo|ledo", fold(line.split("(")[0])) or IGNORE_LINE.search(line):
@@ -472,12 +604,20 @@ def audit_recipe(r, prod, stems, meat_keys, loose):
             continue
         if any(k in (n[2] if len(n) > 2 else []) for n in r["need"]):
             continue
-        # artimas raktas jau yra (pvz. vistienos-krutinele, kai rasta vistiena)
+        # artimas raktas jau yra (pvz. vistienos-krutinele, kai rasta vistiena; malta-mesa, kai rasta kiauliena)
+        if re.search(r"\bmalt|farš", line, re.I) and any(kk.startswith("malta") for kk in keys):
+            continue
+        if any({k, kk} <= grp for kk in keys for grp in EQUIV):
+            continue
         root = k.split("-")[0]
         if any(kk.split("-")[0] == root or root in kk for kk in keys):
             continue
         add(1, "need-truksta", f"Eilutė „{line}“ atrodo kaip „{prod[k]['n']}“, bet šio produkto nėra žymėse (need)")
-    return out, round(smin), round(mass)
+    accepted = [f for f in out if (r["id"], f["code"]) in ACCEPTED]
+    out = [f for f in out if (r["id"], f["code"]) not in ACCEPTED]
+    for f in accepted:
+        f["ok"] = ACCEPTED[(r["id"], f["code"])]
+    return (out, round(smin), round(mass)) if not KEEP_ACCEPTED else (out + accepted, round(smin), round(mass))
 
 
 def exposure(recipes, products, n=250, seed=7):
@@ -523,6 +663,11 @@ def exposure(recipes, products, n=250, seed=7):
 SAFETY_HINT = re.compile(r"kiaušini|vištien|kalakut|malt\w* mės|pupel|stiklain|konserv|žali\w* žuv|tartar|sūdyt|marinuot")
 
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from enrich import Enricher  # noqa: E402
+EN = Enricher()
+
+
 def run():
     recipes = load("recipes.json")
     products = load("products.json")
@@ -535,14 +680,21 @@ def run():
     for r in recipes:
         found, smin, mass = audit_recipe(r, prod, stems, meat_keys, loose)
         score = sum({3: 10, 2: 4, 1: 1}[f["sev"]] for f in found)
+        sw = max([SAFETY_WEIGHT.get(c, 0) for c in EN.safety(r)] or [0])
         rows.append({"id": r["id"], "name": r["name"], "src": len(r["src"]), "checked": bool(r.get("chk")),
+                     "safety": sw, "lt": r["origin"] == "Lietuva", "baking": r["cat"] in ("kepiniai", "desertai"),
                      "score": score, "exposure": exp.get(r["id"], 0.0), "issues": found})
     return rows
 
 
+SAFETY_WEIGHT = {"konservavimas": 6, "zuvis-zalia": 6, "mesa-zalia": 6, "kiausiniai-zali": 5, "pupeles-sausos": 5,
+                 "t-pauk": 5, "t-malta": 5, "t-kepenys": 5, "t-kiaul": 3, "t-jaut": 3, "t-zuvis": 3, "grybai": 2}
+
+
 def priority(row):
-    """Prioritetas sulyginti: rizika (įspėjimai) + matomumas, nesulygintiems daugiau."""
-    base = row["score"] + 30 * row["exposure"]
+    """Sulyginimo prioritetas: radinių balas + 30 × matomumas + maisto saugos svoris + lietuviškas patiekalas (populiarus
+    vietoje) + kepiniai ir desertai (santykiai kritiški). Jau sulygintiems (≥2 šaltiniai) – 0,3 karto."""
+    base = row["score"] + 30 * row["exposure"] + row.get("safety", 0) + (3 if row.get("lt") else 0) + (2 if row.get("baking") else 0)
     if row["src"] >= 2 or row["checked"]:
         base *= 0.3
     return round(base, 2)
@@ -561,15 +713,23 @@ def report(rows):
              "| Kodas | Kiekis |", "|---|---|"]
     lines += [f"| `{k}` | {v} |" for k, v in sorted(cnt.items())]
     lines += ["", "## Rizikingiausi ir dažniausiai rodomi (sulyginimo prioritetas)", "",
-              "Prioritetas = radinių balas (kritinė 10, didelė 4, vidutinė 1) + 30 × matomumas.",
+              "Prioritetas = radinių balas (kritinė 10, didelė 4, vidutinė 1) + 30 × matomumas + saugos svoris (žalia žuvis,",
+              "konservavimas 6; paukštiena, malta mėsa, kepenėlės, žali kiaušiniai, pupelės 5; kiauliena, jautiena, žuvis 3)",
+              "+ 3 lietuviškiems patiekalams + 2 kepiniams ir desertams.",
               "Matomumas – kokia dalis atsitiktinių „tipinių“ šaldytuvų parodo receptą tarp 24 pirmų.",
               "Receptų, jau sulygintų su ≥2 šaltiniais, prioritetas sumažintas.", "",
               "| # | Receptas | Šaltinių | Balas | Matomumas | Prioritetas | Radiniai |", "|---|---|---|---|---|---|---|"]
-    top = sorted(rows, key=lambda r: -priority(r))[:60]
+    top = sorted(rows, key=lambda r: -priority(r))[:120]
     for i, r in enumerate(top, 1):
         iss = "; ".join(f"{SEV_NAME[f['sev']]}: {f['msg']}" for f in sorted(r["issues"], key=lambda f: -f["sev"])[:3])
         lines.append(f"| {i} | {r['name']} (`{r['id']}`) | {r['src']}{' ✓' if r['checked'] else ''} | {r['score']} | "
                      f"{r['exposure']:.2f} | {priority(r)} | {iss.replace('|', '/')} |")
+    lines += ["", "## Patikrinta rankiniu būdu ir pripažinta teisinga", ""]
+    lines += [f"- `{i}` ({c}): {why}" for (i, c), why in sorted(ACCEPTED.items())]
+    lines += ["", "## Visi radiniai", ""]
+    for r in rows:
+        if r["issues"]:
+            lines.append(f"- **{r['name']}** (`{r['id']}`): " + "; ".join(f"{SEV_NAME[f['sev']]} – {f['msg']}" for f in r["issues"]))
     lines += ["", "## Visi kritiniai ir dideli radiniai", ""]
     for r in rows:
         big = [f for f in r["issues"] if f["sev"] >= 2]
@@ -619,7 +779,7 @@ def main():
     if "--write" in sys.argv:
         with open(os.path.join(ROOT, "docs", "AUDITAS.md"), "w", encoding="utf-8") as f:
             f.write(report(rows))
-        slim = {r["id"]: {"score": r["score"], "exposure": r["exposure"], "priority": priority(r),
+        slim = {r["id"]: {"score": r["score"], "exposure": r["exposure"], "priority": priority(r), "src": r["src"],
                           "issues": [[f["sev"], f["code"], f["msg"]] for f in r["issues"]]} for r in rows}
         with open(os.path.join(ROOT, "data", "audit.json"), "w", encoding="utf-8") as f:
             json.dump(slim, f, ensure_ascii=False, indent=0, sort_keys=True)
