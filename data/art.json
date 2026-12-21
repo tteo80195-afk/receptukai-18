@@ -12079,5 +12079,36 @@
   ],
   "s": 1,
   "bowl": "#f2efe8"
+ },
+ "latviski-zirniu-kotletai": {
+  "v": "plate",
+  "p": "patty",
+  "n": 4,
+  "c": [
+   "#c9a13e",
+   "#f3ecd8",
+   "#6ea544"
+  ],
+  "g": [
+   "dollop",
+   "dill"
+  ],
+  "s": 1
+ },
+ "vietnamietiskas-tofu-su-citrinzole-ir-cili": {
+  "v": "plate",
+  "t": "grains",
+  "p": "square",
+  "n": 6,
+  "c": [
+   "#d99a45",
+   "#f6f1e1",
+   "#c8352a"
+  ],
+  "g": [
+   "chili",
+   "herb"
+  ],
+  "s": 1
  }
 }

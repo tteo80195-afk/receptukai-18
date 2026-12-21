@@ -139,16 +139,18 @@ jo dalijimosi nustatymai nekeičiami.
 
 ## Savininko užduotis 2 (2026-12-21): standartai 30 % aukštesni, daugiau įvairovės
 
-- [~] Sulyginta su ≥2 šaltiniais: nuo 391 iki bent 508 – dabar 514. 1 ratas (80 pagal AUDITAS.md prioritetą, 4 agentai po
-      20, po 1 paiešką receptui): 63 sulyginti, 17 nepavyko (rastas tik 1 šaltinis su kiekiais arba šaltiniai – to paties
-      recepto kopijos / kitas būdas; tokie nelaikomi sulygintais). Dar +60 naujų receptų, įdėtų jau sulygintų.
-      Esamų receptų sulyginta 454; kitas ratas – dar 80 pagal prioritetą.
+- [x] Sulyginta su ≥2 šaltiniais: nuo 391 iki bent 508 – dabar 541 iš 859 (479 esami + 62 nauji).
+      1 ratas: 80 pagal AUDITAS.md prioritetą (4 agentai po 20, po 1 paiešką receptui) – 63 sulyginti, 17 nepavyko.
+      2 ratas: 30 pagal prioritetą (praleidžiant ką tik nepavykusius) – 25 sulyginti, 5 nepavyko.
+      Nepavykusiais laikomi: rastas tik 1 šaltinis su kiekiais, šaltiniai – to paties recepto kopijos arba aprašo kitą būdą
+      (pvz. įdaryta lydeka, krevečių biskas). Jų pataisos nepritaikytos.
 - [x] Variacija silpniausiuose skyriuose (kiekvienas naujas – su ≥2 šaltiniais, `chk`, alergenais ir saugos žymėmis iš
-      `need`, piešiniu, savais žodžiais; nesulygintų nedėta): gėrimai 22 → 40, garnyrai 43 → 56, pusryčiai 46 → 60.
-- [~] Vegetariški 56 → 71 (tikslas 73): 2 dvigubi patiekalai (mudžadara, mulgipuder) palikti tik garnyruose; dar 2 – kitame rate.
-      Virtuvės: Kinija, Vietnamas, Tailandas, Indija, Libanas, Marokas, Korėja, Estija, Latvija, taip pat Gruzija, Iranas,
-      Meksika, Kuba. Nauji produktai su alergenais: sezamai, sezamų aliejus, ciberžolė, citrinžolė, hoisin, kama ir kt.;
-      seni receptai, kuriuose jie minimi, pažymėti (33 žymės, tarp jų sezamo alergenas).
+      `need`, piešiniu, savais žodžiais; nesulygintų nedėta): gėrimai 22 → 40, garnyrai 43 → 56, pusryčiai 46 → 60,
+      vegetariški 56 → 73. Virtuvės: Kinija, Vietnamas, Tailandas, Indija, Libanas, Marokas, Korėja, Latvija, Estija,
+      taip pat Gruzija, Iranas, Meksika, Kuba. Dubliai tarp agentų (mudžadara, mulgipuder) palikti tik garnyruose.
+      Nauji produktai su alergenais: sezamai, sezamų aliejus, ciberžolė, citrinžolė, hoisin, kama, avinžirnių miltai,
+      zataras, aštri pupelių pasta ir kt.; seni receptai, kuriuose jie minimi, pažymėti (33 žymės, tarp jų sezamo alergenas).
 - [x] Savaitės plane ne daugiau kaip 2 dienos iš tos pačios virtuvės ir skyriaus (griežta taisyklė; salotos įtrauktos kaip
       pagrindinis patiekalas, kad 7 dienų vegetariškas planas būtų įmanomas). Naršyklės testas: 7 dienų planai, ir vegetariški.
 - [x] Įrankiai: `build/add_recipes.py`, instrukcija `docs/briefs/NEW_BRIEF.md`. Automatinė patikra: 0 radinių; `make test` – OK.
+- Liko be šaltinių 316 receptų (iš jų 22 bandyti šioje užduotyje, bet 2 šaltinių su kiekiais nerasta).

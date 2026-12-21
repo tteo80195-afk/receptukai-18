@@ -1423,7 +1423,11 @@
    "Prieš patiekdami išmaišykite ir paragaukite – atšalusiai sriubai dažnai reikia dar žiupsnelio druskos ar šlakelio acto. Supilstykite į dubenėlius, pabarstykite smulkiai supjaustytu agurku, paprika bei skrebučiais ir apšlakstykite aliejumi."
   ],
   "tip": "Viskas priklauso nuo pomidorų – rinkitės minkštus, kvapnius, visiškai prinokusius. Gaspačą drąsiai ruoškite iš vakaro: per naktį šaldytuve jo skonis tik pagerėja.",
-  "src": [],
+  "src": [
+   "consumer.es",
+   "directoalpaladar.com",
+   "spain.info"
+  ],
   "need": [
    [
     "pomidorai",
@@ -1473,7 +1477,11 @@
     "druska",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 3 ispaniškais receptais: 1 kg pomidorų, duonos, aliejaus ir acto santykis bei šaldymas atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "pomidoru-sriuba",
@@ -4577,7 +4585,10 @@
    "Į lėkštes sudėkite skrebučius, užpilkite sriuba ir, jei norite, apibarstykite tarkuotu sūriu."
   ],
   "tip": "Česnako niekada nevirkite – įdėtas į ką tik nuo ugnies nukeltą sriubą jis išlieka ryškus ir aštrus. Pagal čekų tradiciją, į lėkštę galima įmušti ir žalią kiaušinio trynį.",
-  "src": [],
+  "src": [
+   "denik.cz",
+   "iprima.cz"
+  ],
   "need": [
    [
     "cesnakai",
@@ -4629,7 +4640,11 @@
      "parmezanas"
     ]
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 čekiškais receptais: bulvių, česnako, kmynų ir mairūno kiekiai bei būdas atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "kulajda",
@@ -6254,7 +6269,11 @@
    "Patiekite giliose lėkštėse, ant viršaus uždėję apskrudintų svogūnų ir smulkintų petražolių."
   ],
   "tip": "Lakštinius virkite atskirai – sultinyje jie išskiria krakmolo ir sriuba drumsčiasi. Jei liks, laikykite juos atskirai nuo sultinio.",
-  "src": [],
+  "src": [
+   "kuechengoetter.de",
+   "lecker.de",
+   "siemens.com"
+  ],
   "need": [
    [
     "jautiena",
@@ -6320,7 +6339,11 @@
     "petrazoles",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 3 vokiškais receptais: jautienos, bulvių, lakštinių ir svogūnų kiekiai bei virimo laikas atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "vengriska-paloc-sriuba",
@@ -6365,7 +6388,10 @@
    "Pagardinkite pipirais, paragaukite druskos ir įmaišykite smulkintus krapus. Patiekite karštą su balta duona."
   ],
   "tip": "Jei aviena labai riebi, nupjaukite didžiąją dalį riebalų – kitaip sriuba bus per sunki. Šaldytos pupelės tinka ne prasčiau už šviežias.",
-  "src": [],
+  "src": [
+   "food.com",
+   "penzcentrum.hu"
+  ],
   "need": [
    [
     "aviena",
@@ -6430,7 +6456,11 @@
     "krapai",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 receptais: avienos, šparaginių pupelių, bulvių ir grietinės su miltais santykis atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "ribolita",
@@ -8670,7 +8700,10 @@
    "Patiekite pabarstę fetos trupiniais ir baziliko lapeliais."
   ],
   "tip": "Norėdami itin švelnios sriubos, iškeptas paprikas sudėkite į dubenį, 10 min. palaikykite uždengtas ir nulupkite odeles.",
-  "src": [],
+  "src": [
+   "theflexitarian.co.uk",
+   "whitworths.co.uk"
+  ],
   "need": [
    [
     "paprikos",
@@ -8736,7 +8769,11 @@
     "bazilikas",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 receptais: daržovių kepimas 200 °C, rūkyta paprika ir sultinio kiekis atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "kremine-salieru-sriuba",
@@ -9710,7 +9747,10 @@
    "Apatinį lakšto kraštą užlenkite ant įdaro, užlenkite šonus ir tvirtai susukite iki galo. Taip pat susukite likusius suktinukus. Patiekite iškart su padažu."
   ],
   "tip": "Lakšto nemirkykite per ilgai – jis turi būti dar šiek tiek standus, nes toliau minkštėja ir ant lentelės. Jei suktinukus ruošiate iš anksto, uždenkite juos drėgnu rankšluosčiu ir dėkite nesuglaustus, kad nesuliptų.",
-  "src": [],
+  "src": [
+   "hungryhuy.com",
+   "nationalpeanutboard.org"
+  ],
   "need": [
    [
     "ryziu-popierius",
@@ -9782,7 +9822,11 @@
     "hoisin-padazas",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 receptais: kiaulienos, krevečių ir ryžių popieriaus kiekiai bei hoisin ir žemės riešutų padažas atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "gyoza",
@@ -10535,7 +10579,11 @@
    "Išverskite į lėkštę ir prieš pjaustydami palikite 10 min. pastovėti. Patiekite šiltą arba kambario temperatūros."
   ],
   "tip": "Nukoštą aliejų perkoškite ir naudokite kitiems patiekalams – jis kvepia svogūnais ir bulvėmis. Mėgstantys sultingą, viduje šiek tiek skystą tortiliją antrą pusę kepa tik 2 min.",
-  "src": [],
+  "src": [
+   "elespanol.com",
+   "hola.com",
+   "realacademiadegastronomia.com"
+  ],
   "need": [
    [
     "bulves",
@@ -10560,7 +10608,11 @@
     "druska",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 3 ispaniškais receptais: bulvių ir kiaušinių santykis (apie 700–800 g su 6 kiaušiniais), aliejaus kiekis ir būdas atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "svogunu-ziedai",
@@ -14409,7 +14461,10 @@
    "Perkelkite į lėkštę, aplaistykite medumi, pabarstykite čiobreliais bei pipirais ir valgykite tuoj pat."
   ],
   "tip": "Rinkitės tvirtą, sūryme laikomą fetą: trupi, minkšta feta keptuvėje išsilydys ir išbėgs pro plutelę.",
-  "src": [],
+  "src": [
+   "argiro.gr",
+   "deliciousmagazine.co.uk"
+  ],
   "need": [
    [
     "feta",
@@ -14448,7 +14503,11 @@
     "pipirai",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 receptais: miltų, kiaušinio ir medaus kiekiai bei kepimas keptuvėje atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "krostiniai-su-vistienos-kepenelemis",
@@ -17164,7 +17223,10 @@
    "Paragaukite: skonis turi būti aiškiai rūgštus, sūrus, saldus ir aštrus vienu metu. Sudėkite į lėkštę su visu padažu, pabarstykite likusiais riešutais ir patiekite iš karto."
   ],
   "tip": "Žaliųjų papajų būna Azijos prekių parduotuvėse. Neradę naudokite kaliaropę arba kietų agurkų (be sėklų) ir morkų mišinį – skonis kitoks, bet padažas tinka puikiai. Neturėdami didelės grūstuvės, viską maišykite dubenyje, paspausdami kočėlo galu.",
-  "src": [],
+  "src": [
+   "sbs.com.au",
+   "surlatable.com"
+  ],
   "need": [
    [
     "zalioji-papaja",
@@ -17218,7 +17280,11 @@
      "citrinos"
     ]
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 receptais: palmių cukraus, žuvų padažo ir laimų sulčių santykis bei grūdimo eiga atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "krabu-misraine",
@@ -21132,7 +21198,10 @@
    "Užpilkite padažą ant paprikų, įmaišykite susmulkintas petražoles ir palikite bent 30 min. marinuotis. Prieš patiekdami ant viršaus sutrupinkite fetą."
   ],
   "tip": "Paprikų neplaukite po vandeniu, kad lengviau nusilupti – nuplausite ir skonį. Uždarame stiklainyje šaldytuve salotos išsilaiko 4–5 dienas.",
-  "src": [],
+  "src": [
+   "balkanlunchbox.com",
+   "thebalkanhostess.com"
+  ],
   "need": [
    [
     "paprikos",
@@ -21172,7 +21241,11 @@
     "feta",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 balkaniškais receptais: paprikų, česnako, aliejaus ir acto santykis bei marinavimas atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "siltos-moliugu-salotos-su-feta",
@@ -24701,12 +24774,15 @@
    "Padažui sumaišykite kečupą, Vusterio padažą, sojų padažą ir cukrų, kol cukrus ištirps. Kopūstą supjaustykite kuo plonesniais šiaudeliais, 10 min. pamerkite į ledinį vandenį ir gerai nusausinkite.",
    "Pjausnių riebalų ir mėsos sandūrą kas 2 cm įpjaukite, kad kepdami jie nesusiriestų. Lengvai pamuškite mėsos plaktuku, rankomis grąžinkite pirminę formą, pasūdykite ir papipirinkite.",
    "Pjausnius apvoliokite miltuose ir nukratykite jų perteklių, pamerkite į išplaktą kiaušinį ir apvoliokite panko džiūvėsėliuose, juos tvirtai prispausdami. Palikite 5 min., kad apvalkalas sukibtų.",
-   "Gilioje keptuvėje arba puode įkaitinkite aliejų iki 170 °C – jo turi būti bent 3 cm. Kepkite po vieną pjausnį 2,5–3 min. iš kiekvienos pusės, kol plutelė taps sodriai auksinė.",
-   "Iškeptus pjausnius padėkite ant grotelių ir palikite 3–4 min. – likutinė šiluma baigs kepti mėsos vidų.",
+   "Gilioje keptuvėje arba puode įkaitinkite aliejų iki 170 °C – jo turi būti bent 3 cm. Kepkite po vieną pjausnį 3–4 min. iš kiekvienos pusės, kol plutelė taps sodriai auksinė.",
+   "Iškeptus pjausnius padėkite ant grotelių ir palikite 3–4 min. – likutinė šiluma baigs kepti mėsos vidų. Prieš pjaustydami patikrinkite: storiausioje vietoje mėsos vidinė temperatūra turi būti bent 63 °C, o sultys – skaidrios; jei ne, pakepkite dar 1–2 min.",
    "Supjaustykite maždaug 2 cm pločio juostelėmis ir patiekite su kopūstu, citrinos skiltelėmis, padažu ir virtais ryžiais."
   ],
   "tip": "Panko nekeiskite įprastais džiūvėsėliais – būtent stambūs, pleiskaniški trupiniai sukuria orinę, traškią plutelę. Iškeptą pjausnį dėkite ant grotelių, o ne ant popieriaus, kad apačia neatšlaptų nuo garų.",
-  "src": [],
+  "src": [
+   "norecipes.com",
+   "pbs.org"
+  ],
   "need": [
    [
     "kiaulienos-nugarine",
@@ -24765,7 +24841,11 @@
      "laimai"
     ]
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 receptais: kepimo temperatūra ir apvalkalas atitinka; kepimo laikas pailgintas iki 3–4 min. iš pusės ir pridėtas iškepimo požymis (vidinė temperatūra ≥ 63 °C)."
+  }
  },
  {
   "id": "liulia-kebabai",
@@ -28570,7 +28650,10 @@
    "Pašalinkite krapštukus, mėsą užpilkite padažu ir nedelsdami patiekite."
   ],
   "tip": "Kepkite partijomis – perpildytoje keptuvėje mėsa ne apkepa, o troškinasi savo sultyse. Veršieną galima pakeisti plonai išplakta vištienos ar kalakutienos krūtinėle.",
-  "src": [],
+  "src": [
+   "dissapore.com",
+   "turismoroma.it"
+  ],
   "need": [
    [
     "versiena",
@@ -28622,7 +28705,11 @@
     "pipirai",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 romėniškais receptais: mėsos, kumpio, šalavijo, sviesto ir vyno kiekiai bei trumpas kepimas atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "vitello-tonnato",
@@ -28670,7 +28757,10 @@
    "Griežinėlius išdėliokite lėkštėje, tolygiai užpilkite padažu, uždenkite ir palaikykite šaldytuve bent 1 val., kad skoniai susijungtų. Prieš patiekdami papuoškite kaparėliais."
   ],
   "tip": "Mėsą supjaustykite visiškai atvėsusią, geriausia palaikytą šaldytuve, – tada griežinėliai būna ploni ir lygūs. Likusį sultinį perkoškite ir panaudokite sriubai ar rizotui.",
-  "src": [],
+  "src": [
+   "blog.giallozafferano.it",
+   "dissapore.com"
+  ],
   "need": [
    [
     "versiena",
@@ -28732,7 +28822,11 @@
      "laimai"
     ]
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 itališkais receptais: 800 g veršienos, vyno ir tuno kiekiai, virimas iki apie 65 °C ir padažas atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "versienos-piccata",
@@ -29483,7 +29577,10 @@
    "Kepsnius užpilkite padažu, užberkite traškių svogūnų ir nedelsdami patiekite."
   ],
   "tip": "Svogūnus iškepkite prieš mėsą: jie traškūs išlieka apie pusvalandį. Tradicinis garnyras – keptos bulvės ir rauginti agurkai.",
-  "src": [],
+  "src": [
+   "salzburgschmeckt.at",
+   "sweetspicy.webador.de"
+  ],
   "need": [
    [
     "jautienos-kepsnys",
@@ -29535,7 +29632,11 @@
     "sultinys",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 trumpai keptų kepsnių receptais: garstyčios, miltuose su paprika apkepti svogūnai ir 250 ml sultinio padažas atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "kalops",
@@ -41046,7 +41147,10 @@
    "Ant kiekvienos tortilijos dėkite kopūstų salotų, 1–2 žuvies gabalėlius ir avokado skiltelę, apšlakstykite padažu. Patiekite su žaliosios citrinos skiltelėmis."
   ],
   "tip": "Visus priedus paruoškite iš anksto, o žuvį kepkite paskutinę – traški tešla ilgai nelaukia. Jei nenorite gruzdinti, žuvį galima įtrinti paprikos milteliais bei kuminais ir po 2–3 min. iš kiekvienos pusės apkepti keptuvėje.",
-  "src": [],
+  "src": [
+   "foodnetwork.com",
+   "onceuponachef.com"
+  ],
   "need": [
    [
     "menke",
@@ -41131,7 +41235,11 @@
     "avokadai",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 receptais: alaus tešlos miltų ir alaus santykis, kepimo temperatūra ir laikas bei kopūstų salotos atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "moqueca",
@@ -43017,7 +43125,10 @@
    "Atvėsinkite, uždenkite ir laikykite šaldytuve bent 3 val., geriausia per naktį. Patiekite šaltą su duona."
   ],
   "tip": "Išimkite lauro lapą ir pipirų žirnelius prieš dėdami daržoves ant žuvies. Patiekalas šaldytuve išsilaiko 3 dienas ir kasdien tik skanėja.",
-  "src": [],
+  "src": [
+   "eglos.pl",
+   "wroclaw.pl"
+  ],
   "need": [
    [
     "menke",
@@ -43081,7 +43192,11 @@
     "actas",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 lenkiškais receptais: žuvies, morkų, saliero, svogūnų ir pomidorų pastos santykis bei šaldymas atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "idaryta-lydeka",
@@ -43581,7 +43696,10 @@
    "Kepkite 20–25 min., kol akys taps baltos, o mėsa prie stuburo lengvai atsiskirs. Patiekite tiesiai vokeliuose, kad nepasimestų sultys."
   ],
   "tip": "Tokius pačius vokelius galima kepti ant grotelių – ant vidutinio karščio žarijų užtenka 15–20 min.",
-  "src": [],
+  "src": [
+   "gameandfishmag.com",
+   "inspiredtaste.net"
+  ],
   "need": [
    [
     "upetakis",
@@ -43646,7 +43764,11 @@
     "baltasis-vynas",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 receptais: orkaitės temperatūra (apie 200 °C) ir kepimo laikas (15–25 min.) atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "karpis-drebuciuose",
@@ -43906,7 +44028,10 @@
    "Patiekite iškart tiesiai iš troškintuvo su skrudinto batono riekėmis padažui susigerti."
   ],
   "tip": "Nemaišykite troškinio sudėję žuvį – tik švelniai pakratykite troškintuvą, kad gabalai nesubyrėtų. Jei neturite visų jūros gėrybių, padidinkite kitų kiekį: troškinys pavyks ir vien su žuvimi bei krevetėmis.",
-  "src": [],
+  "src": [
+   "directoalpaladar.com",
+   "invitadoinvierno.com"
+  ],
   "need": [
    [
     "menke",
@@ -44005,7 +44130,11 @@
     "petrazoles",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 ispaniškais receptais: žuvies ir jūros gėrybių kiekiai, „picada“ su migdolais ir troškinimo laikai atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "kreveciu-saganaki",
@@ -49960,7 +50089,10 @@
    "Suberkite spagečius ir virkite padaže 2 min., maišydami, kol jie taps „al dente“ ir sugers dalį skysčio. Grąžinkite midijas, įmaišykite kapotas petražoles, paragaukite druskos ir patiekite iškart."
   ],
   "tip": "Patogiausia naudoti šaldytą jūros gėrybių mišinį: atšildykite jį šaldytuve, gerai nusausinkite ir kepkite stipria kaitra, kad neišsiskirtų daug vandens.",
-  "src": [],
+  "src": [
+   "dissapore.com",
+   "ricettedalmondo.it"
+  ],
   "need": [
    [
     "midijos",
@@ -50028,7 +50160,11 @@
     "petrazoles",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 itališkais receptais: makaronų (320–350 g 4 porcijoms), midijų, pomidorų ir vyno kiekiai bei būdas atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "makaronai-su-kumpiu-ir-zirneliais",
@@ -60277,6 +60413,216 @@
   }
  },
  {
+  "id": "latviski-zirniu-kotletai",
+  "name": "Latviški žirnių kotletai (zirņu kotletes)",
+  "en": "Latvian split pea patties",
+  "cat": "vegetariski",
+  "desc": "Sotūs, auksine plutele apkepti kotletai iš virtų skeltų žirnių su svogūnu, morka ir česnaku. Kuklus, bet labai latviškas kasdienis patiekalas, puikiai tinkantis su grietine ir bulvėmis ar perlinių kruopų koše.",
+  "origin": "Latvija",
+  "prep": 35,
+  "total": 330,
+  "serves": "4 porcijos",
+  "level": 2,
+  "veg": true,
+  "ing": [
+   {
+    "t": "Kotletams",
+    "i": [
+     "300 g džiovintų skeltų žirnių",
+     "1,5 l vandens virti (ir dar vandens mirkyti)",
+     "1 svogūnas (apie 120 g)",
+     "1 morka (apie 100 g)",
+     "2 česnako skiltelės",
+     "1 kiaušinis",
+     "2 v. š. bulvių krakmolo",
+     "0,5 a. š. maltų kalendros sėklų",
+     "1 a. š. druskos",
+     "0,25 a. š. maltų juodųjų pipirų",
+     "5 v. š. aliejaus"
+    ]
+   },
+   {
+    "t": "Patiekti",
+    "i": [
+     "150 g grietinės",
+     "kelios krapų šakelės"
+    ]
+   }
+  ],
+  "steps": [
+   "Žirnius nuplaukite, užpilkite dvigubu kiekiu šalto vandens ir palikite mirkti 3 val., kol išbrinks.",
+   "Žirnius nukoškite, sudėkite į puodą, užpilkite 1,5 l šviežio vandens ir užvirinkite ant stiprios ugnies, nugriebdami putas. Sumažinkite ugnį ir virkite pridengę 50–60 min., kol žirniai visiškai suminkštės ir lengvai trinsis tarp pirštų. Nukoškite ir leiskite 10 min. nugaruoti.",
+   "Kol žirniai verda, svogūną smulkiai supjaustykite, morką sutarkuokite smulkia tarka. Keptuvėje ant vidutinės ugnies įkaitinkite 1 v. š. aliejaus ir kepinkite svogūną su morka 5–6 min., kol suminkštės ir šiek tiek pagels.",
+   "Žirnius kartu su pakepintomis daržovėmis sutrinkite trintuvu arba sumalkite mėsmale iki vientisos masės. Įspauskite česnaką, įmuškite kiaušinį, suberkite krakmolą, kalendrą, druską ir pipirus, gerai išmaišykite.",
+   "Masę uždenkite ir 20–30 min. palaikykite šaldytuve, kad sutvirtėtų ir lengviau formuotųsi.",
+   "Šlapiomis rankomis suformuokite 8–10 apie 1,5 cm storio kotletų. Keptuvėje ant vidutinės–stiprios ugnies įkaitinkite likusį aliejų ir kepkite kotletus po 4 min. iš kiekvienos pusės, kol abi pusės bus auksinės ir traškios. Kepkite per du kartus, kad keptuvė nebūtų perpildyta.",
+   "Patiekite karštus su grietine, pabarstę smulkintais krapais."
+  ],
+  "tip": "Latvių šeimininkės į masę kartais įtarkuoja ir 200–250 g virto burokėlio – kotletai tampa saldesni ir gražiai rausvi; tada krakmolo įdėkite 1 šaukštu daugiau. Vietoj krakmolo tinka 3 v. š. manų kruopų, tik masę tuomet palaikykite 15 min. ilgiau.",
+  "src": [
+   "lsm.lv",
+   "lifehacker.ru"
+  ],
+  "need": [
+   [
+    "zirniai",
+    1
+   ],
+   [
+    "svogunai",
+    0
+   ],
+   [
+    "morkos",
+    0
+   ],
+   [
+    "cesnakai",
+    0
+   ],
+   [
+    "kiausiniai",
+    0
+   ],
+   [
+    "krakmolas",
+    0,
+    [
+     "manai"
+    ]
+   ],
+   [
+    "kalendra",
+    0
+   ],
+   [
+    "druska",
+    0
+   ],
+   [
+    "pipirai",
+    0
+   ],
+   [
+    "aliejus",
+    0
+   ],
+   [
+    "grietine",
+    0
+   ],
+   [
+    "krapai",
+    0
+   ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 receptais: žirnių virimas iki minkštumo, trynimas su pakepintu svogūnu, rišimas kiaušiniu ir krakmolu (arba manais), masės atvėsinimas ir kepimas po 4 min. iš pusės sutampa; mirkymas 3 val. paimtas iš antrojo šaltinio, kanapių sėklos ir burokėliai palikti patarimui."
+  }
+ },
+ {
+  "id": "vietnamietiskas-tofu-su-citrinzole-ir-cili",
+  "name": "Vietnamietiškas tofu su citrinžole ir čili (đậu hũ xả ớt)",
+  "en": "Lemongrass chili tofu",
+  "cat": "vegetariski",
+  "desc": "Tofu gabalėliai, apvolioti smulkintoje citrinžolėje su česnaku ir čili, apkepti iki traškios auksinės plutelės. Paprastas, kvapnus vietnamiečių namų patiekalas su garuojančiais ryžiais.",
+  "origin": "Vietnamas",
+  "prep": 15,
+  "total": 40,
+  "serves": "4 porcijos",
+  "level": 1,
+  "veg": true,
+  "ing": [
+   {
+    "t": "",
+    "i": [
+     "500 g kieto tofu",
+     "3 citrinžolės stiebai",
+     "3 česnako skiltelės",
+     "1–2 aitriosios raudonosios paprikos (čili)",
+     "1 v. š. sojų padažo",
+     "1 a. š. cukraus",
+     "0,5 a. š. druskos",
+     "0,5 a. š. maltų juodųjų pipirų",
+     "4 v. š. aliejaus",
+     "2 svogūnų laiškai",
+     "kelios kalendros šakelės",
+     "virtų ryžių patiekti"
+    ]
+   }
+  ],
+  "steps": [
+   "Tofu nusausinkite, išdėliokite ant rankšluosčio, uždenkite kitu, prislėkite lėkšte ir palikite 10 min., kad pasitrauktų vanduo. Tada supjaustykite maždaug 2 cm storio stačiakampiais gabalėliais.",
+   "Nuo citrinžolės nupjaukite kietą galiuką ir viršutinę žalią dalį, nulupkite sausus išorinius lapus. Šviesiąją dalį labai smulkiai sukapokite arba sutrinkite smulkintuvu. Česnaką ir čili smulkiai sukapokite.",
+   "Dubenyje sumaišykite citrinžolę, česnaką, čili, sojų padažą, cukrų, druską ir pipirus. Sudėkite tofu, atsargiai apvoliokite, kad mišinys apliptų iš visų pusių, ir palikite 10 min. pasimarinuoti.",
+   "Didelėje keptuvėje ant vidutinės–stiprios ugnies įkaitinkite aliejų. Sudėkite tofu vienu sluoksniu ir kepkite po 3–4 min. iš kiekvienos pusės, kol bus auksinis ir traškus. Kepimo metu likusią citrinžolę iš dubens užberkite ant tofu, kad ji apskrudtų kartu, bet nesudegtų.",
+   "Iškeptą tofu sudėkite į lėkštę, pabarstykite susmulkintais svogūnų laiškais ir kalendra. Patiekite iškart su ryžiais."
+  ],
+  "tip": "Jei citrinžolė pradeda per greitai ruduoti, sumažinkite ugnį iki vidutinės. Vietoj šviežios tinka šaldyta smulkinta citrinžolė – prieš naudojant ją atšildykite ir nuspauskite skystį.",
+  "src": [
+   "wokandkin.com",
+   "sbs.com.au"
+  ],
+  "need": [
+   [
+    "tofu",
+    1
+   ],
+   [
+    "citrinzole",
+    1
+   ],
+   [
+    "cesnakai",
+    0
+   ],
+   [
+    "cili",
+    0
+   ],
+   [
+    "sojos-padazas",
+    0
+   ],
+   [
+    "cukrus",
+    0,
+    [
+     "medus"
+    ]
+   ],
+   [
+    "druska",
+    0
+   ],
+   [
+    "pipirai",
+    0
+   ],
+   [
+    "aliejus",
+    0
+   ],
+   [
+    "svogunu-laiskai",
+    0
+   ],
+   [
+    "kalendra",
+    0
+   ],
+   [
+    "ryziai",
+    0
+   ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 receptais: tofu kiekis (450–600 g 4 porcijoms), citrinžolė su čili, druska ir cukrumi ar medumi, trumpas marinavimas ir kepimas po 3 min. iš pusės sutampa; česnakas ir pipirai paimti iš antrojo šaltinio, sojų padažas – iš pirmojo."
+  }
+ },
+ {
   "id": "bulviu-kose",
   "name": "Bulvių košė",
   "en": "Mashed potato",
@@ -61337,7 +61683,10 @@
    "Kepkite 15–20 min., kol briaunelės taps auksinės. Patiekite iš karto."
   ],
   "tip": "Rozetes galima išspausti iš vakaro, laikyti šaldytuve uždengtas ir prieš patiekiant tik aptepti kiaušiniu bei iškepti – pridėkite 5 min.",
-  "src": [],
+  "src": [
+   "demotivateur.fr",
+   "meilleurduchef.com"
+  ],
   "need": [
    [
     "bulves",
@@ -61363,7 +61712,11 @@
     "pipirai",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 prancūziškais receptais: bulvių, sviesto ir trynių santykis bei kepimas karštoje orkaitėje iki auksinės spalvos atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "bulves-boulangere",
@@ -67862,7 +68215,10 @@
    "Nuolat maišydami mentele kepkite 2–3 min., kol kiaušiniai sustings minkštais, kreminiais dribsniais – ispanai revuelto palieka gana drėgną. Pabarstykite petražolėmis ir pipirais, patiekite su skrudinto batono riekėmis."
   ],
   "tip": "Ispanijoje revuelto dažnai praturtinamas jaunais česnakų laiškais, krevetėmis ar kumpio juostelėmis – dėkite juos kartu su grybais, kiaušinių kiekio keisti nereikia.",
-  "src": [],
+  "src": [
+   "directoalpaladar.com",
+   "mdzol.com"
+  ],
   "need": [
    [
     "miskos-grybai",
@@ -67905,7 +68261,11 @@
      "duona"
     ]
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 ispaniškais receptais: 4 kiaušiniai su 150–300 g grybų, česnakas ir būdas atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "huevos-rotos",
@@ -75047,7 +75407,10 @@
    "Leiskite pastovėti 10 min. ir patiekite šiltą su grietinėle arba vaniliniais ledais."
   ],
   "tip": "Trupinius galima pasigaminti iš anksto ir laikyti šaldiklyje iki mėnesio – berkite ant obuolių tiesiai sušalusius, tik kepkite 5 min. ilgiau.",
-  "src": [],
+  "src": [
+   "donnahay.com.au",
+   "tesco.com"
+  ],
   "need": [
    [
     "obuoliai",
@@ -75099,7 +75462,11 @@
      "graikiskas-jogurtas"
     ]
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 receptais: obuolių, miltų, sviesto ir cukraus santykis bei kepimo temperatūra ir laikas atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "duonos-ir-sviesto-pudingas",
@@ -80862,12 +81229,15 @@
   "steps": [
    "Puode ant silpnos ugnies kaitinkite sviestą, rudąjį cukrų, medų ir prieskonius, maišydami, kol sviestas ištirps ir masė taps vientisa. Nukelkite nuo ugnies, įmaišykite sodą (masė suputos) ir atvėsinkite iki drungnos.",
    "Įmuškite kiaušinį ir išmaišykite, tada pamažu berkite miltus ir suminkykite minkštą, vientisą tešlą. Suplokite ją, suvyniokite į plėvelę ir šaldytuve laikykite bent 3 val., geriausia per naktį.",
-   "Įkaitinkite orkaitę iki 200 °C, skardas išklokite kepimo popieriumi. Šaltą tešlą dalimis iškočiokite miltais pabarstytame stalviršyje 2–3 mm storio ir formelėmis išpjaukite sausainius.",
+   "Įkaitinkite orkaitę iki 180 °C, skardas išklokite kepimo popieriumi. Šaltą tešlą dalimis iškočiokite miltais pabarstytame stalviršyje 2–3 mm storio ir formelėmis išpjaukite sausainius.",
    "Kepkite skardomis 6–8 min., kol sausainiai taps tolygiai rudi, o kraštai – kiek tamsesni. Palikite ant skardos 2 min., tada perkelkite ant grotelių – atvėsę jie sutraškės.",
    "Baltymą išplakite su cukraus pudra iki tiršto, blizgaus glajaus, sudėkite į konditerinį maišelį su plonu antgaliu ir papuoškite visiškai atvėsusius sausainius. Palikite 1–2 val., kol glajus sukietės."
   ],
   "tip": "Kuo plonesnė tešla, tuo traškesni sausainiai, o atvėsusią tešlą lengviau kočioti tarp dviejų kepimo popieriaus lakštų. Sandarioje skardinėje jie išsilaiko kelias savaites.",
-  "src": [],
+  "src": [
+   "martha.fi",
+   "vinochmatguiden.se"
+  ],
   "need": [
    [
     "sviestas",
@@ -80916,7 +81286,11 @@
     "cukraus-pudra",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su švediškais receptais: dauguma kepa 175–180 °C, todėl orkaitės temperatūra pakeista 200 °C → 180 °C; kiti kiekiai ir tešlos šaldymas atitinka."
+  }
  },
  {
   "id": "viktorijos-biskvitas",
@@ -81783,7 +82157,10 @@
    "Palaikykite formoje 10 min., tada išimkite ir atvėsinkite ant grotelių. Patiekite tokį arba pabarstę cukraus pudra."
   ],
   "tip": "Galite matuoti indeliu: 1 indelis jogurto, 2 indeliai cukraus, 3 indeliai miltų ir apie 3/4 indelio aliejaus. Į tešlą puikiai tinka sauja uogų ar plonai pjaustytų obuolių – juos įmaišykite paskiausiai.",
-  "src": [],
+  "src": [
+   "demotivateur.fr",
+   "larousse.fr"
+  ],
   "need": [
    [
     "jogurtas",
@@ -81832,7 +82209,11 @@
      "aliejus"
     ]
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 prancūziškais receptais: jogurto, cukraus, miltų, aliejaus ir kiaušinių santykis bei 180 °C kepimas atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "briose",
@@ -82250,7 +82631,11 @@
    "Kepkite 18–22 min., kol tešlos kraštai taps auksiniai ir traškūs. Patiekite šiltą arba kambario temperatūros, supjaustytą kvadratėliais."
   ],
   "tip": "Svogūnų neskubinkite – būtent ilgas troškinimas ant silpnos ugnies suteikia jiems saldumo. Jei ančiuvių nemėgstate, juos praleiskite – pyragas vis tiek bus skanus; tešlą galima pakeisti sluoksniuota.",
-  "src": [],
+  "src": [
+   "explorenicecotedazur.com",
+   "nice.fr",
+   "routard.com"
+  ],
   "need": [
    [
     "kvietiniai-miltai",
@@ -82304,7 +82689,11 @@
     "alyvuoges",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 3 prancūziškais receptais: svogūnų ir miltų santykis, ilgas svogūnų troškinimas ir kepimas apie 20 min. atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "karaliaus-pyragas",
