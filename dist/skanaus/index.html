@@ -842,9 +842,9 @@ function renderPlan(){ if(!DET) withDetails(function(){ if(openId==="planas") sh
     +'<p>Vakarienės kelioms dienoms iš to, kas yra jūsų šaldytuve ('+sel.size+' '+(sel.size===1?'produktas':'produktai')+(first.size?', iš jų '+first.size+' sunaudoti pirma':'')+'). Pagrindinė mėsa ar žuvis nesikartoja, greitai gendantys produktai sunaudojami pirmiausia'+(allergy.size?', patiekalai su pasirinktais alergenais praleidžiami':'')+'. Dieną galite pakeisti arba užrakinti.</p>'+opts;
   if(!plan||!plan.items.length) return head+(sel.size<2?'<p class="hint">Pirma pažymėkite bent kelis produktus šaldytuve – planas bus sudarytas iš jų.</p>':'<p class="hint">Spauskite „Sudaryti planą“.</p>')+'</div>';
   var days=plan.items.map(function(x,i){ var r=byId.get(x.id), e=planEval(r,new Set(sel)), d=new Date(start); d.setDate(d.getDate()+i);
-    var need=e.coreMiss.concat(e.miss);
+    var need=e.coreMiss.length?e.coreMiss:e.miss, lbl=e.coreMiss.length?"Reikia nupirkti: ":"Trūksta (nebūtina): ";
     return '<article class="day"><a class="mini" href="#'+r.id+'" aria-hidden="true" tabindex="-1">'+art(r)+'</a><div><small>'+WEEKDAYS[d.getDay()]+', '+(d.getMonth()+1)+'-'+String(d.getDate()).padStart(2,"0")+'</small><a class="nm" href="#'+r.id+'">'+esc(r.name)+'</a>'
-      +'<p class="meta2">'+mins(r.total)+' · '+(need.length?'<span class="miss">Reikia nupirkti: '+need.slice(0,4).map(pl).map(esc).join(", ")+(need.length>4?' ir kt.':'')+'</span>':'<span class="ok">Turite viską</span>')
+      +'<p class="meta2">'+mins(r.total)+' · '+(need.length?'<span class="miss">'+lbl+need.slice(0,4).map(pl).map(esc).join(", ")+(need.length>4?' ir kt.':'')+'</span>':'<span class="ok">Turite viską</span>')
       +(e.fu.length?' · <span class="first">⏱ sunaudosite '+e.fu.map(pl).map(esc).join(", ")+'</span>':'')+'</p></div>'
       +'<div class="acts"><button type="button" data-pswap="'+i+'">Keisti</button><button type="button" data-plock="'+i+'" aria-pressed="'+x.lock+'">'+(x.lock?'Užrakinta':'Užrakinti')+'</button></div></article>' }).join("");
   var shopL=planShopping();
@@ -968,7 +968,8 @@ $("total").textContent=R.length; $("allN").textContent=R.length; $("verN").textC
 renderAlg(); renderFirst(); renderPanel(); renderMine(); apply(); updShop(); route(true); sync.start();
 (window.requestIdleCallback||function(f){ return setTimeout(f,800) })(function(){ withDetails(null) });
 /* statinėje versijoje (su manifestu) – darbas be interneto per service worker; Claude artefakte jo nėra */
-if(document.querySelector('link[rel="manifest"]') && "serviceWorker" in navigator && /^https?:$/.test(location.protocol)){ try{ navigator.serviceWorker.register("sw.js").catch(function(){}) }catch(e){} }
+var topLevel=false; try{ topLevel=window.self===window.top }catch(e){}
+if(topLevel && document.querySelector('link[rel="manifest"]') && "serviceWorker" in navigator && /^https?:$/.test(location.protocol)){ try{ navigator.serviceWorker.register("sw.js").catch(function(){}) }catch(e){} }
 })();
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
