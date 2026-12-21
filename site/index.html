@@ -215,7 +215,7 @@ img{display:block}
 .algs span.m{background:transparent;border:1px dashed var(--muted);color:var(--muted);font-weight:500}
 .algs small{color:var(--muted);font-size:var(--fs-0);width:100%}
 .cook-safe{margin-top:18px;padding:12px 16px;border-radius:14px;background:var(--yolk-soft);font-size:clamp(1rem,2.2vw,1.2rem);line-height:1.45}
-.alg-panel{display:flex;flex-wrap:wrap;gap:6px;padding:12px 0 4px;width:100%}
+.alg-panel{display:flex;flex-wrap:wrap;gap:6px;padding:0 0 18px;margin-top:-10px;width:100%}
 .alg-panel p{width:100%;font-size:var(--fs-0);color:var(--muted)}
 .alg-panel .pc[aria-pressed="true"]{background:var(--beet);border-color:var(--beet)}
 .alg-panel .pc[aria-pressed="true"]::before{content:"✕ "}
@@ -286,6 +286,11 @@ img{display:block}
   .psearch{height:44px}
   .brand{padding:10px 0}
   .staple{min-height:44px;align-items:center}
+  /* telefone filtrai ir sezono juosta – viena slenkama eilutė, kad sąrašas matytųsi greičiau */
+  .season,.tools{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;max-width:100%;position:relative}
+  .season::-webkit-scrollbar,.tools::-webkit-scrollbar{display:none}
+  .season>*,.tools>*{flex:none}
+  .tools .sp{display:none}
 }
 .status{display:flex;gap:10px;align-items:flex-start;margin-top:16px;padding:10px 14px;border-radius:14px;font-size:var(--fs-1);line-height:1.45;max-width:40em;border:1px solid var(--line)}
 .status b{font-weight:700}
@@ -406,8 +411,8 @@ img{display:block}
         <span class="sp"></span>
         <label><span class="vh">Rikiavimas</span><select id="sort"><option value="">Tinkamiausi</option><option value="fast">Greičiausi</option><option value="easy">Lengviausi</option><option value="az">Pagal abėcėlę</option></select></label>
         <label><span class="vh">Skyrius</span><select id="cat"></select></label>
-        <div class="alg-panel" id="algPanel" role="group" aria-label="Slėpti patiekalus su alergenais" hidden></div>
       </div>
+      <div class="alg-panel" id="algPanel" role="group" aria-label="Slėpti patiekalus su alergenais" hidden></div>
       <p class="hint" id="qhint" hidden></p>
       <div class="grid" id="grid"></div>
       <div class="more"><button class="btn" type="button" id="more" hidden>Rodyti daugiau</button></div>
