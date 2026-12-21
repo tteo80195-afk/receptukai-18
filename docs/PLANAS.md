@@ -160,4 +160,4 @@ jo dalijimosi nustatymai nekeičiami.
 Nepavykę receptai įrašomi į `data/verify_failed.json` ir kituose ratuose nebandomi (`build/verify_round.py`).
 
 - 6 ratas: 80 receptų – 54 sulyginti, 26 nepavyko; tikrų klaidų pataisyta 7 (ryžių pudingo ryžių kiekis, Santjago tortos ir varškės bandelių kepimo laikas, Bakewell įdaro kiaušiniai, baba de camelo šaldymas ir žalių kiaušinių pastaba, persikų sirupo cukrus, Caprese tortos migdolai). Iš viso su ≥2 šaltiniais 595, nepavyko 48.
-- 7 ratas: 80 receptų – 52 sulyginti, 28 nepavyko; tikrų klaidų pataisyta 3 (poffertjes pieno kiekis, duonos kukulių mirkymo laikas, avinžirnių su špinatais kuminai ir špinatų kiekis). 17 nepavykusių iš vieno paketo palikti pakartotiniam bandymui. Iš viso su ≥2 šaltiniais 648, galutinai nepavyko 58, be šaltinių 209.
+- 7 ratas: 80 receptų – 53 sulyginti, 27 nepavyko; tikrų klaidų pataisyta 3 (poffertjes pieno kiekis, duonos kukulių mirkymo laikas, avinžirnių su špinatais kuminai ir špinatų kiekis). 17 nepavykusių iš vieno paketo palikti pakartotiniam bandymui. Iš viso su ≥2 šaltiniais 648, galutinai nepavyko 58, be šaltinių 209.
