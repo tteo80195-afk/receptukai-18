@@ -30,7 +30,8 @@ def build():
         "cats": cats,
         "recipes": out,
         "products": products,
-        "verified": sum(1 for r in out if len(r.get("src") or []) >= 3),
+        "verified": sum(1 for r in out if len(r.get("src") or []) >= 2),
+        "checked": sum(1 for r in out if r.get("chk")),
     }
     text = "window.MENU=" + json.dumps(menu, ensure_ascii=False, separators=(",", ":")) + ";\n"
     return text, menu
@@ -42,7 +43,7 @@ def main():
     with open(path, "w", encoding="utf-8") as f:
         f.write(text)
     print(f"site/recipes.js: {len(menu['recipes'])} receptų, {len(menu['products'])} produktų, "
-          f"{menu['verified']} sulyginti su >=3 šaltiniais, {len(text.encode())//1024} KB")
+          f"{menu['verified']} sulyginti su >=2 šaltiniais (iš jų {menu['checked']} šioje patikroje), {len(text.encode())//1024} KB")
 
 
 if __name__ == "__main__":

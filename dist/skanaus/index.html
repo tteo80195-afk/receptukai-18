@@ -194,6 +194,15 @@ img{display:block}
 .tip{margin-top:30px;background:var(--dill-soft);border-radius:18px;padding:18px 22px;max-width:46em}
 .tip b{display:block;font-size:var(--fs-0);letter-spacing:.12em;text-transform:uppercase;color:var(--dill);margin-bottom:4px}
 .srcs{margin-top:22px;font-size:var(--fs-0);color:var(--muted);max-width:52em;overflow-wrap:anywhere}
+.status{display:flex;gap:10px;align-items:flex-start;margin-top:16px;padding:10px 14px;border-radius:14px;font-size:var(--fs-1);line-height:1.45;max-width:40em;border:1px solid var(--line)}
+.status b{font-weight:700}
+.status .ico{flex:none;font-weight:700}
+.status.ok{background:var(--dill-soft);border-color:transparent;color:var(--ink)}
+.status.ok .ico{color:var(--dill)}
+.status.part,.status.none{background:var(--yolk-soft);border-color:transparent}
+.status.part .ico,.status.none .ico{color:var(--yolk)}
+.status small{display:block;color:var(--muted);font-size:var(--fs-0);margin-top:2px}
+.badge .src{background:#fff;color:#2E6B3B}
 .r-nav{display:grid;grid-template-columns:1fr 1fr;gap:16px;border-top:1px solid var(--line);padding-block:24px 56px}
 .r-nav a{display:flex;align-items:center;gap:14px;text-decoration:none;min-width:0}
 .r-nav a.next{flex-direction:row-reverse;text-align:right}
@@ -295,6 +304,7 @@ img{display:block}
         <button class="chip" type="button" id="f-fast" aria-pressed="false">Iki 30 min</button>
         <button class="chip" type="button" id="f-veg" aria-pressed="false">Vegetariški</button>
         <button class="chip" type="button" id="f-easy" aria-pressed="false">Lengvi</button>
+        <button class="chip" type="button" id="f-src" aria-pressed="false">Tik sulyginti su šaltiniais</button>
         <span class="sp"></span>
         <label><span class="vh">Rikiavimas</span><select id="sort"><option value="">Tinkamiausi</option><option value="fast">Greičiausi</option><option value="easy">Lengviausi</option><option value="az">Pagal abėcėlę</option></select></label>
         <label><span class="vh">Skyrius</span><select id="cat"></select></label>
@@ -308,7 +318,7 @@ img{display:block}
 
 <footer class="foot">
   <div class="wrap">
-    <p>Kiekvieno recepto apačioje parašyta, ar jis sulygintas su keliais šaltiniais. Receptai be šaltinių parašyti pagal įprastas kulinarines proporcijas. Pakeitimai siūlomi tik ten, kur patiekalas išeina panašus.</p>
+    <p>Prie kiekvieno recepto parašyta jo patikrinimo būsena. „Sulygintas“ reiškia, kad receptas palygintas bent su dviem kitais receptais ir pataisytas pagal juos (<span id="verN"></span> iš <span id="allN"></span>). Kiti receptai parašyti pagal įprastas kulinarines proporcijas ir patikrinti automatiškai, bet su šaltiniais nesulyginti. Pakeitimai siūlomi tik ten, kur patiekalas išeina panašus.</p>
     <p>Patiekalų piešiniai sukurti šiam tinklalapiui.</p>
   </div>
 </footer>
@@ -334,6 +344,15 @@ var PAGE = 48;
 function mins(m){ if(m<60) return m+" min"; var h=Math.floor(m/60), r=m%60; if(h>=24){return String(Math.round(m/1440*10)/10).replace(".",",")+" d."} return h+" val."+(r?" "+r+" min":"") }
 function nDish(n){ var a=n%10,b=n%100; return n+" "+(a===1&&b!==11?"patiekalas":(a>=2&&(b<10||b>=20)?"patiekalai":"patiekalų")) }
 function pn(k){ var p=prod.get(k); return p?p.n:k }
+var MONTHS=["sausio","vasario","kovo","balandžio","gegužės","birželio","liepos","rugpjūčio","rugsėjo","spalio","lapkričio","gruodžio"];
+function fmtDate(d){ var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(d||""); return m?m[1]+" m. "+MONTHS[+m[2]-1]+" "+(+m[3])+" d.":"" }
+function nSrc(n){ var a=n%10,b=n%100; return n+" "+(a===1&&b!==11?"šaltiniu":"šaltinių") }
+/* patikrinimo būsena: sulygintu vadinamas tik receptas, palygintas su >=2 šaltiniais */
+function status(r){ var n=r.src.length;
+  if(n>=2) return {cls:"ok",ico:"✓",short:"Sulygintas",title:"Sulygintas su "+nSrc(n),
+    note:r.chk?("Patikrinta "+fmtDate(r.chk.d)+". "+r.chk.n):"Sulyginta rašant receptą (pirmoji svetainės versija)."};
+  if(n===1) return {cls:"part",ico:"!",short:"1 šaltinis",title:"Remtasi vienu šaltiniu",note:"Su kitais šaltiniais nesulygintas – kiekius ir laikus vertinkite kritiškai."};
+  return {cls:"none",ico:"!",short:"Nesulygintas",title:"Nesulygintas su šaltiniais",note:"Parašytas pagal įprastas kulinarines proporcijas ir peržiūrėtas redaktoriaus, bet su kitais receptais nepalygintas. Gaminkite atidžiai ir vertinkite pagal savo patirtį."} }
 function pl(k){ var n=pn(k); return n.charAt(0).toLowerCase()+n.slice(1) }
 var artCache = new Map();
 function art(r){ if(!artCache.has(r.id)){ var s=""; try{ s=window.DishArt?DishArt(r.id,r.art||{v:"plate",p:"blob",n:3,c:["#d9a35a"]}):"" }catch(e){ s="" } artCache.set(r.id,s) } return artCache.get(r.id) }
@@ -345,7 +364,7 @@ var store = {
 var favs = new Set(store.get("fav",[]).filter(function(i){return byId.has(i)}));
 /* first visit opens with a typical fridge as an example; after that the viewer's own list is kept */
 var sel = new Set((store.get("fridge",null) || ["kiausiniai","bulves","svogunai","morkos","grietine","sviestas","pienas","kietasis-suris"]).filter(function(k){return prod.has(k)}));
-var state = {q:"",pq:"",staples:store.get("staples",true),full:false,fast:false,veg:false,easy:false,fav:false,cat:"",sort:"",shown:PAGE};
+var state = {q:"",pq:"",staples:store.get("staples",true),full:false,fast:false,veg:false,easy:false,src:false,fav:false,cat:"",sort:"",shown:PAGE};
 var shop = (store.get("shop",[])||[]).filter(function(x){return x&&x.t});
 /* ---------- sync with the viewer's Claude account (falls back to this browser) ---------- */
 var sync = (function(){
@@ -439,6 +458,7 @@ function filtered(){
     if(state.fast && r.total>30) continue;
     if(state.veg && !r.veg) continue;
     if(state.easy && r.level!==1) continue;
+    if(state.src && r.src.length<2) continue;
     if(state.fav && !favs.has(r.id)) continue;
     var ok=true; for(var w=0;w<words.length;w++) if(r._s.indexOf(words[w])<0){ok=false;break} if(!ok) continue;
     var ev=null;
@@ -462,6 +482,7 @@ function card(x){
       +'</div>';
   }
   if(r.veg) badge+='<span>Be mėsos</span>';
+  if(r.src.length>=2) badge+='<span class="src" title="Sulygintas su '+nSrc(r.src.length)+'">✓ Sulygintas</span>';
   return '<article class="dish" data-id="'+r.id+'"><a class="hit" href="#'+r.id+'" aria-label="'+esc(r.name)+'"></a>'
     +'<div class="ph">'+art(r)+(badge?'<div class="badge">'+badge+'</div>':'')+'</div>'
     +'<h3 class="nm">'+esc(r.name)+'</h3>'
@@ -491,7 +512,7 @@ function apply(){
     else if(active()) em.innerHTML='<h3>Su šiais produktais nieko nerandame</h3><p>Pridėkite dar kelis produktus arba išjunkite filtrus. Dažniausiai padeda kiaušiniai, svogūnai, bulvės ar grietinė.</p><div class="starter">'+["kiausiniai","svogunai","bulves","grietine","sviestas","pienas"].filter(function(k){return prod.has(k)&&!sel.has(k)}).map(function(k){return '<button type="button" class="pc" data-k="'+k+'" aria-pressed="false">'+esc(pn(k))+'</button>'}).join("")+'</div>';
     else em.innerHTML='<h3>Nieko neradome</h3><p>Pabandykite kitą žodį arba išjunkite filtrus.</p>';
   } else em.hidden=true;
-  [["f-full","full"],["f-fast","fast"],["f-veg","veg"],["f-easy","easy"]].forEach(function(p){ $(p[0]).setAttribute("aria-pressed",state[p[1]]) });
+  [["f-full","full"],["f-fast","fast"],["f-veg","veg"],["f-easy","easy"],["f-src","src"]].forEach(function(p){ $(p[0]).setAttribute("aria-pressed",state[p[1]]) });
   $("f-full").hidden = !active();
   $("favToggle").setAttribute("aria-pressed",state.fav); $("favCount").textContent=favs.size;
 }
@@ -499,7 +520,7 @@ $("empty").addEventListener("click",function(e){ var b=e.target.closest(".pc"); 
 $("cat").innerHTML='<option value="">Visi skyriai</option>'+CATS.map(function(c){return '<option value="'+c.key+'">'+esc(c.label)+'</option>'}).join("");
 $("sort").onchange=function(e){ state.sort=e.target.value; state.shown=PAGE; apply() };
 $("cat").onchange=function(e){ state.cat=e.target.value; state.shown=PAGE; apply() };
-[["f-full","full"],["f-fast","fast"],["f-veg","veg"],["f-easy","easy"]].forEach(function(p){ $(p[0]).onclick=function(){ state[p[1]]=!state[p[1]]; state.shown=PAGE; apply() } });
+[["f-full","full"],["f-fast","fast"],["f-veg","veg"],["f-easy","easy"],["f-src","src"]].forEach(function(p){ $(p[0]).onclick=function(){ state[p[1]]=!state[p[1]]; state.shown=PAGE; apply() } });
 $("more").onclick=function(){ state.shown+=PAGE; apply() };
 var qt; $("q").addEventListener("input",function(e){ clearTimeout(qt); qt=setTimeout(function(){ state.q=e.target.value; state.shown=PAGE; apply() },120) });
 $("favToggle").onclick=function(){ state.fav=!state.fav; state.shown=PAGE; apply(); if(state.fav&&!favs.size) toast("Dar nieko neįsiminėte – spauskite ♥ ant patiekalo") };
@@ -579,11 +600,13 @@ function renderRecipe(r){
   var ing=ingHtml(r);
   var lvl='<span class="lvl" aria-hidden="true">'+[1,2,3].map(function(i){return '<i'+(i<=r.level?' class="on"':'')+'></i>'}).join("")+'</span>';
 
-  var src = r.src.length>=3 ? 'Receptas sudarytas palyginus kelis šaltinius ir pasirinkus realiausias proporcijas: '+r.src.map(esc).join(", ")+'.' : (r.src.length ? 'Remtasi šaltiniais: '+r.src.map(esc).join(", ")+'. Su daugiau šaltinių receptas nesulygintas.' : 'Šis receptas parašytas pagal įprastas kulinarines proporcijas – su keliais šaltiniais jis nesulygintas.');
+  var st=status(r);
+  var src = r.src.length ? 'Šaltiniai, su kuriais lyginta (tekstas parašytas savais žodžiais): '+r.src.map(esc).join(", ")+'.' : 'Šaltinių nėra – receptas su kitais nesulygintas.';
+  var stBox='<p class="status '+st.cls+'" id="r-status"><span class="ico" aria-hidden="true">'+st.ico+'</span><span><b>'+esc(st.title)+'</b><small>'+esc(st.note)+'</small></span></p>';
   function nbl(x,cls,lab){ return '<a class="'+cls+'" href="#'+x.id+'"><span class="mini" aria-hidden="true">'+art(x)+'</span><span><small>'+lab+'</small>'+esc(x.name)+'</span></a>' }
   return '<div class="sheet-bar"><div class="wrap">'+backBtn()+'<span class="sp"></span><button class="pill-btn" type="button" data-act="fav" aria-pressed="'+favs.has(r.id)+'"><span class="heart" aria-hidden="true">♥</span><span>'+(favs.has(r.id)?"Įsiminta":"Įsiminti")+'</span></button></div></div>'
    +'<article class="wrap recipe"><div class="r-top"><div><p class="eyebrow">'+esc(c?c.label:"")+' · '+esc(r.origin)+'</p><h1 id="r-title" tabindex="-1">'+esc(r.name)+'</h1><p class="lead">'+esc(r.desc)+'</p>'
-   +'<dl class="facts"><div><dt>Iš viso</dt><dd>'+mins(r.total)+'</dd></div><div><dt>Aktyvaus darbo</dt><dd>'+mins(r.prep)+'</dd></div><div><dt>Išeiga</dt><dd>'+esc(r.serves)+'</dd></div><div><dt>Sudėtingumas</dt><dd>'+lvl+LV[r.level]+'</dd></div></dl><div class="r-actions"><button class="act primary" type="button" data-act="cook">▶ Gaminti žingsnis po žingsnio</button></div></div>'
+   +'<dl class="facts"><div><dt>Iš viso</dt><dd>'+mins(r.total)+'</dd></div><div><dt>Aktyvaus darbo</dt><dd>'+mins(r.prep)+'</dd></div><div><dt>Išeiga</dt><dd>'+esc(r.serves)+'</dd></div><div><dt>Sudėtingumas</dt><dd>'+lvl+LV[r.level]+'</dd></div></dl>'+stBox+'<div class="r-actions"><button class="act primary" type="button" data-act="cook">▶ Gaminti žingsnis po žingsnio</button></div></div>'
    +'<figure class="r-photo" aria-hidden="true">'+art(r)+'</figure></div>'
    +haveBox(r)
    +'<div class="r-body"><section class="ing" aria-labelledby="h-ing"><h2 id="h-ing">Ingredientai</h2>'+portionsHtml(r)+'<div id="inglist">'+ing+'</div></section>'
@@ -619,7 +642,7 @@ function route(first){
   else { hide(); inPage=0 }
 }
 window.addEventListener("hashchange",function(){route(false)});
-$("total").textContent=R.length;
+$("total").textContent=R.length; $("allN").textContent=R.length; $("verN").textContent=R.filter(function(r){return r.src.length>=2}).length;
 renderPanel(); renderMine(); apply(); updShop(); route(true); sync.start();
 })();
 </script>

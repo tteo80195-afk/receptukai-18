@@ -1,7 +1,7 @@
 # Skanaus! „Kas šaldytuve?“ – surinkimas ir testai
 PY ?= python3
 
-.PHONY: all build validate export zip test test-py test-art test-e2e
+.PHONY: all build validate export zip audit test test-py test-art test-e2e
 all: validate build export
 
 validate:        ## Duomenų patikra (receptai, produktai, piešinių specifikacijos)
@@ -9,6 +9,9 @@ validate:        ## Duomenų patikra (receptai, produktai, piešinių specifikac
 
 build:           ## data/*.json -> site/recipes.js
 	$(PY) build/build.py
+
+audit:           ## Automatinė receptų patikra -> docs/AUDITAS.md, data/audit.json
+	$(PY) build/audit.py --write
 
 export:          ## site/ -> dist/skanaus/ (savarankiška statinė svetainė)
 	$(PY) build/export.py

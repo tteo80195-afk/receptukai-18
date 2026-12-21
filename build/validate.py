@@ -13,6 +13,7 @@ GARNISH = set("herb dill dollop cream lemon egg cheese berries powder nuts chili
 HEX = re.compile(r"^#[0-9a-fA-F]{6}$")
 FIELDS = {"id", "name", "en", "cat", "desc", "origin", "prep", "total", "serves", "level", "veg",
           "ing", "steps", "tip", "src", "need"}
+OPTIONAL = {"chk"}   # chk: {d: data, n: pastaba} – sulyginta su >=2 šaltiniais šioje patikroje
 
 
 def load(name):
@@ -42,9 +43,16 @@ def validate():
         errs.append("recipes.json: pasikartojantys pavadinimai")
     for r in recipes:
         i = r.get("id", "?")
-        if set(r) != FIELDS:
-            errs.append(f"{i}: laukai {sorted(set(r) ^ FIELDS)}")
+        if not FIELDS <= set(r) or set(r) - FIELDS - OPTIONAL:
+            errs.append(f"{i}: laukai {sorted((set(r) ^ FIELDS) - OPTIONAL)}")
             continue
+        if "chk" in r:
+            c = r["chk"]
+            if not (isinstance(c, dict) and set(c) == {"d", "n"} and re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(c["d"]))
+                    and isinstance(c["n"], str) and 10 <= len(c["n"]) <= 400):
+                errs.append(f"{i}: chk turi būti {{d: 'YYYY-MM-DD', n: pastaba}}")
+            if len(r["src"]) < 2:
+                errs.append(f"{i}: pažymėtas sulygintu (chk), bet šaltinių mažiau nei 2")
         if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", i):
             errs.append(f"{i}: blogas id")
         if r["cat"] not in cats:
