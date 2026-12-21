@@ -168,4 +168,4 @@ Nepavykę receptai įrašomi į `data/verify_failed.json` ir kituose ratuose neb
   19 tikrų klaidų (kiekiai, laikai, temperatūros, saugos pastaba). Liko nesulyginti 89: 89 bandyti, bet nerasta
   2 nepriklausomų šaltinių su kiekiais (dažniausiai: lietuviški ar namų patiekalai, kuriems internete tik vienas receptas
   su kiekiais; tinklaraščių kopijos; šaltiniai su kitu būdu ar tik dalimi recepto), sąrašas su priežastimis – `data/verify_failed.json`;
-  0 – su 1 šaltiniu iš ankstesnių patikrų. Jie svetainėje pažymėti „Nesulygintas“ arba „Remtasi 1 šaltiniu“.
+  iš jų 2 turi po 1 šaltinį. Jie svetainėje pažymėti „Nesulygintas“ arba „Remtasi 1 šaltiniu“.
