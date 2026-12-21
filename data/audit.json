@@ -9,9 +9,9 @@
 "abrikosu-kukuliai": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 2
 },
 "affogato": {
 "exposure": 0.0,
@@ -198,9 +198,9 @@
 "arroz-con-leche": {
 "exposure": 0.02,
 "issues": [],
-"priority": 2.6,
+"priority": 0.78,
 "score": 0,
-"src": 0
+"src": 2
 },
 "arroz-de-pato": {
 "exposure": 0.0,
@@ -252,9 +252,9 @@
 "src": 2
 },
 "avinzirniu-salotos": {
-"exposure": 0.016,
+"exposure": 0.0,
 "issues": [],
-"priority": 0.48,
+"priority": 0.0,
 "score": 0,
 "src": 0
 },
@@ -275,9 +275,9 @@
 "baba-de-camelo": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 2
 },
 "baba-ganusas": {
 "exposure": 0.0,
@@ -317,9 +317,9 @@
 "bakewell-tarta": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 3
 },
 "baklava": {
 "exposure": 0.0,
@@ -387,9 +387,9 @@
 "banoffee-pyragas": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 3
 },
 "baravyku-sriuba": {
 "exposure": 0.08,
@@ -429,9 +429,9 @@
 "bavariskas-kremas": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 3
 },
 "bbq-sonkauliai": {
 "exposure": 0.0,
@@ -597,16 +597,16 @@
 "braskiu-ledai-be-masinos": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 3
 },
 "braskiu-tarta-su-vaniliniu-kremu": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 3
 },
 "brasku-kokteilis": {
 "exposure": 0.0,
@@ -639,9 +639,9 @@
 "briose": {
 "exposure": 0.012,
 "issues": [],
-"priority": 2.36,
+"priority": 0.71,
 "score": 0,
-"src": 0
+"src": 2
 },
 "briuselio-kopustai-su-sonine": {
 "exposure": 0.0,
@@ -695,9 +695,9 @@
 "buchteln": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 2
 },
 "buffalo-sparneliai": {
 "exposure": 0.0,
@@ -1101,9 +1101,9 @@
 "crepes-suzette": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 2
 },
 "croque-madame": {
 "exposure": 0.0,
@@ -1113,16 +1113,16 @@
 "src": 0
 },
 "cukinijos-alla-scapece": {
-"exposure": 0.0,
+"exposure": 0.008,
 "issues": [],
-"priority": 0.0,
+"priority": 0.24,
 "score": 0,
 "src": 0
 },
 "cukiniju-blyneliai": {
-"exposure": 0.0,
+"exposure": 0.008,
 "issues": [],
-"priority": 0.0,
+"priority": 0.24,
 "score": 0,
 "src": 0
 },
@@ -1157,9 +1157,9 @@
 "daniskas-svajoniu-pyragas": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 2
 },
 "danu-bulviu-kose-su-sonine": {
 "exposure": 0.0,
@@ -1171,9 +1171,9 @@
 "danu-obuoliu-desertas": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 2
 },
 "danu-ryziu-kose": {
 "exposure": 0.02,
@@ -1227,9 +1227,9 @@
 "dunojaus-bangos": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 3
 },
 "duona-be-minkymo": {
 "exposure": 0.0,
@@ -1248,9 +1248,9 @@
 "duonos-ir-sviesto-pudingas": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 2
 },
 "duonos-kukuliai": {
 "exposure": 0.012,
@@ -1414,16 +1414,16 @@
 "src": 2
 },
 "frittata-su-cukinijomis": {
-"exposure": 0.04,
+"exposure": 0.048,
 "issues": [],
-"priority": 1.2,
+"priority": 1.44,
 "score": 0,
 "src": 0
 },
 "ful-medames": {
-"exposure": 0.016,
+"exposure": 0.0,
 "issues": [],
-"priority": 0.14,
+"priority": 0.0,
 "score": 0,
 "src": 2
 },
@@ -1757,9 +1757,9 @@
 "src": 3
 },
 "idarytos-cukinijos-su-suriu": {
-"exposure": 0.0,
+"exposure": 0.016,
 "issues": [],
-"priority": 0.0,
+"priority": 0.48,
 "score": 0,
 "src": 0
 },
@@ -2039,9 +2039,9 @@
 "karaliaus-pyragas": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 3
 },
 "karbonadas": {
 "exposure": 0.0,
@@ -2088,16 +2088,16 @@
 "karstos-avietes-su-ledais": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 2
 },
 "kasespatzle": {
 "exposure": 0.072,
 "issues": [],
-"priority": 2.16,
+"priority": 0.65,
 "score": 0,
-"src": 0
+"src": 3
 },
 "kastinys": {
 "exposure": 0.064,
@@ -2123,9 +2123,9 @@
 "kavos-granita": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 3
 },
 "kedgeree": {
 "exposure": 0.0,
@@ -2501,9 +2501,9 @@
 "kladdkaka": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 3
 },
 "kleftiko": {
 "exposure": 0.0,
@@ -2977,9 +2977,9 @@
 "linco-tortas": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 2
 },
 "lioniskos-salotos": {
 "exposure": 0.0,
@@ -2991,9 +2991,9 @@
 "liptaueris": {
 "exposure": 0.064,
 "issues": [],
-"priority": 1.92,
+"priority": 0.58,
 "score": 0,
-"src": 0
+"src": 2
 },
 "liulia-kebabai": {
 "exposure": 0.0,
@@ -3019,9 +3019,9 @@
 "lukumades": {
 "exposure": 0.008,
 "issues": [],
-"priority": 2.24,
+"priority": 0.67,
 "score": 0,
-"src": 0
+"src": 2
 },
 "mac-and-cheese": {
 "exposure": 0.004,
@@ -3033,9 +3033,9 @@
 "macedonia-vaisiu-salotos": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 2
 },
 "madlenos": {
 "exposure": 0.172,
@@ -3194,9 +3194,9 @@
 "marmurinis-keksas": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 2
 },
 "marokietiska-metu-arbata": {
 "exposure": 0.0,
@@ -3334,23 +3334,23 @@
 "mielines-bandeles-su-varske": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 2
 },
 "mieliniai-kukuliai-su-aguonomis": {
 "exposure": 0.016,
 "issues": [],
-"priority": 2.48,
+"priority": 0.74,
 "score": 0,
-"src": 0
+"src": 3
 },
 "mielinis-slyvu-pyragas": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 3
 },
 "migas": {
 "exposure": 0.008,
@@ -3467,9 +3467,9 @@
 "morkos-korejietiskai": {
 "exposure": 0.072,
 "issues": [],
-"priority": 2.16,
+"priority": 0.65,
 "score": 0,
-"src": 0
+"src": 2
 },
 "morku-ir-obuoliu-salotos": {
 "exposure": 0.004,
@@ -3831,9 +3831,9 @@
 "pastel-de-nata": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 2
 },
 "pastitsio": {
 "exposure": 0.0,
@@ -3915,9 +3915,9 @@
 "persikai-melba": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 2
 },
 "pesto-genovese": {
 "exposure": 0.0,
@@ -3992,9 +3992,9 @@
 "pievagrybiu-kremine-sriuba": {
 "exposure": 0.08,
 "issues": [],
-"priority": 2.4,
+"priority": 0.72,
 "score": 0,
-"src": 0
+"src": 3
 },
 "pinchos-morunos": {
 "exposure": 0.06,
@@ -4132,16 +4132,16 @@
 "poru-bulviu-sriuba": {
 "exposure": 0.08,
 "issues": [],
-"priority": 2.4,
+"priority": 0.72,
 "score": 0,
-"src": 0
+"src": 2
 },
 "poru-tarta": {
 "exposure": 0.004,
 "issues": [],
-"priority": 2.12,
+"priority": 0.64,
 "score": 0,
-"src": 0
+"src": 2
 },
 "potage-crecy": {
 "exposure": 0.144,
@@ -4207,16 +4207,16 @@
 "src": 2
 },
 "pupeliu-burgeris": {
-"exposure": 0.008,
+"exposure": 0.0,
 "issues": [],
-"priority": 0.07,
+"priority": 0.0,
 "score": 0,
 "src": 4
 },
 "pupeliu-sriuba": {
-"exposure": 0.012,
+"exposure": 0.0,
 "issues": [],
-"priority": 1.61,
+"priority": 1.5,
 "score": 0,
 "src": 4
 },
@@ -4228,9 +4228,9 @@
 "src": 3
 },
 "rajma-raudonuju-pupeliu-karis": {
-"exposure": 0.012,
+"exposure": 0.0,
 "issues": [],
-"priority": 1.61,
+"priority": 1.5,
 "score": 0,
 "src": 2
 },
@@ -4279,9 +4279,9 @@
 "raudonuju-uogu-drebuciai": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 3
 },
 "raugintu-kopustu-salotos": {
 "exposure": 0.0,
@@ -4342,9 +4342,9 @@
 "risalamande": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 2
 },
 "risi-e-bisi": {
 "exposure": 0.0,
@@ -4377,9 +4377,9 @@
 "rugines-duonos-desertas": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 2
 },
 "rugstyniu-sriuba": {
 "exposure": 0.0,
@@ -4538,9 +4538,9 @@
 "sbitenis": {
 "exposure": 0.06,
 "issues": [],
-"priority": 1.8,
+"priority": 0.54,
 "score": 0,
-"src": 0
+"src": 2
 },
 "segedo-guliasas": {
 "exposure": 0.0,
@@ -4566,9 +4566,9 @@
 "serradura": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 3
 },
 "sicilietiskos-apelsinu-salotos": {
 "exposure": 0.0,
@@ -4685,9 +4685,9 @@
 "sokoladiniai-avizu-rutuliukai": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 2
 },
 "sokoladiniai-putesiai": {
 "exposure": 0.004,
@@ -4944,9 +4944,9 @@
 "surio-ir-kumpio-keksas": {
 "exposure": 0.004,
 "issues": [],
-"priority": 2.12,
+"priority": 0.64,
 "score": 0,
-"src": 0
+"src": 2
 },
 "surio-pyragas": {
 "exposure": 0.0,
@@ -5014,9 +5014,9 @@
 "svediskos-semlos": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 2
 },
 "sveicariskas-surio-fondiu": {
 "exposure": 0.004,
@@ -5119,9 +5119,9 @@
 "tarta-de-santiago": {
 "exposure": 0.012,
 "issues": [],
-"priority": 2.36,
+"priority": 0.71,
 "score": 0,
-"src": 0
+"src": 2
 },
 "tartaro-padazas": {
 "exposure": 0.0,
@@ -5224,9 +5224,9 @@
 "torta-caprese": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 2
 },
 "tortiliju-sriuba": {
 "exposure": 0.0,
@@ -5271,9 +5271,9 @@
 "src": 5
 },
 "trinta-cukiniju-sriuba": {
-"exposure": 0.0,
+"exposure": 0.016,
 "issues": [],
-"priority": 0.0,
+"priority": 0.48,
 "score": 0,
 "src": 0
 },
@@ -5287,9 +5287,9 @@
 "triufeliai": {
 "exposure": 0.004,
 "issues": [],
-"priority": 2.12,
+"priority": 0.64,
 "score": 0,
-"src": 0
+"src": 3
 },
 "troskinta-jautiena-su-slyvomis": {
 "exposure": 0.0,
@@ -5371,9 +5371,9 @@
 "uogienes-krostata": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 3
 },
 "uogu-glotnutis": {
 "exposure": 0.0,
@@ -5427,9 +5427,9 @@
 "vanilinis-pudingas": {
 "exposure": 0.012,
 "issues": [],
-"priority": 2.36,
+"priority": 0.71,
 "score": 0,
-"src": 0
+"src": 3
 },
 "varske-su-grietine-ir-ridikeliais": {
 "exposure": 0.0,
@@ -5462,16 +5462,16 @@
 "varskes-kremas-su-braskemis": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 3
 },
 "varskes-kukuliai-turogomboc": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 2
 },
 "varskes-spurgos": {
 "exposure": 0.0,
@@ -5483,9 +5483,9 @@
 "vasaros-uogu-pudingas": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 3
 },
 "vaterzojus": {
 "exposure": 0.02,
@@ -5609,9 +5609,9 @@
 "viktorijos-biskvitas": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 2
 },
 "vinegretas": {
 "exposure": 0.0,
@@ -5791,9 +5791,9 @@
 "vokiska-bulviu-sriuba-su-desrelemis": {
 "exposure": 0.072,
 "issues": [],
-"priority": 2.16,
+"priority": 0.65,
 "score": 0,
-"src": 0
+"src": 2
 },
 "vokiska-lesiu-sriuba-su-desrelemis": {
 "exposure": 0.0,
@@ -5833,16 +5833,16 @@
 "vysniu-klafutis": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 2
 },
 "vysniu-pyragas-su-trupineliais": {
 "exposure": 0.0,
 "issues": [],
-"priority": 2.0,
+"priority": 0.6,
 "score": 0,
-"src": 0
+"src": 3
 },
 "welsh-rarebit": {
 "exposure": 0.008,

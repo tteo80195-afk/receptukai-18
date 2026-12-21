@@ -154,3 +154,9 @@ jo dalijimosi nustatymai nekeičiami.
       pagrindinis patiekalas, kad 7 dienų vegetariškas planas būtų įmanomas). Naršyklės testas: 7 dienų planai, ir vegetariški.
 - [x] Įrankiai: `build/add_recipes.py`, instrukcija `docs/briefs/NEW_BRIEF.md`. Automatinė patikra: 0 radinių; `make test` – OK.
 - Liko be šaltinių 316 receptų (iš jų 22 bandyti šioje užduotyje, bet 2 šaltinių su kiekiais nerasta).
+
+## Savininko užduotis 3 (2026-12-21): sulyginti likusius ratais po ~80
+
+Nepavykę receptai įrašomi į `data/verify_failed.json` ir kituose ratuose nebandomi (`build/verify_round.py`).
+
+- 6 ratas: 80 receptų – 54 sulyginti, 26 nepavyko; tikrų klaidų pataisyta 7 (ryžių pudingo ryžių kiekis, Santjago tortos ir varškės bandelių kepimo laikas, Bakewell įdaro kiaušiniai, baba de camelo šaldymas ir žalių kiaušinių pastaba, persikų sirupo cukrus, Caprese tortos migdolai). Iš viso su ≥2 šaltiniais 595, nepavyko 48.

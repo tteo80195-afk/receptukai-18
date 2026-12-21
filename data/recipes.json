@@ -1831,7 +1831,10 @@
    "Supilstykite į lėkštes ir pabarstykite smulkintais laiškais."
   ],
   "tip": "Porų nekepkite ant stiprios ugnies – parudavę jie suteikia kartumo ir sriuba praranda švelnią spalvą. Tamsiai žalių lapų neišmeskite: jie puikiai tinka sultiniui virti.",
-  "src": [],
+  "src": [
+   "kitchensanctuary.com",
+   "olivemagazine.com"
+  ],
   "need": [
    [
     "porai",
@@ -1879,7 +1882,11 @@
     "svogunu-laiskai",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 receptais: porų, bulvių, sultinio ir grietinėlės santykis bei būdas atitinka; pakeitimų nereikėjo."
+  }
  },
  {
   "id": "tom-yum",
@@ -5326,7 +5333,10 @@
    "Pagardinkite druska, pipirais ir muskatu. Patiekite apibarstę smulkintomis petražolėmis."
   ],
   "tip": "Rinkitės miltingas bulves – jos išverda ir natūraliai sutirština sriubą, tad miltų nereikia.",
-  "src": [],
+  "src": [
+   "berliner-kurier.de",
+   "lecker.de"
+  ],
   "need": [
    [
     "bulves",
@@ -5410,7 +5420,11 @@
     "petrazoles",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 vokiškais receptais: bulvių, saliero, poro, sultinio, dešrelių ir mairūno santykis atitinka; pakeitimų nereikėjo."
+  }
  },
  {
   "id": "vokiska-lesiu-sriuba-su-desrelemis",
@@ -7030,7 +7044,11 @@
    "Patiekite su atidėtais grybų griežinėliais ir smulkintomis petražolėmis."
   ],
   "tip": "Grybų nekraukite į puodą per storu sluoksniu – kitaip jie troškinsis savo sultyse ir neapskrus. Sauja džiovintų baravykų dar labiau sustiprins aromatą. Nevegetariškai sriubai tinka ir vištienos sultinys – skonis bus sodresnis.",
-  "src": [],
+  "src": [
+   "abeautifulmess.com",
+   "deliciousmagazine.co.uk",
+   "ilovecooking.ie"
+  ],
   "need": [
    [
     "pievagrybiai",
@@ -7090,7 +7108,11 @@
     "petrazoles",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 3 receptais: 500 g grybų, 2 v. š. miltų, apie 1 l sultinio ir grietinėlė atitinka; pakeitimų nereikėjo."
+  }
  },
  {
   "id": "kreveciu-biskas",
@@ -12854,7 +12876,10 @@
    "Uždenkite ir šaldytuve palaikykite bent 1 val. Prieš patiekdami pabarstykite svogūnų laiškais ir tepkite ant ruginės duonos."
   ],
   "tip": "Tradiciškai naudojamas avių sūris brynza, tad jei rasite, pusę varškės pakeiskite juo ar sutrupinta feta – skonis bus aštresnis ir sūresnis.",
-  "src": [],
+  "src": [
+   "extra.orf.at",
+   "kuechengoetter.de"
+  ],
   "need": [
    [
     "varske",
@@ -12910,7 +12935,11 @@
      "duona"
     ]
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 austriškais receptais: 250 g varškės su 100 g sviesto, paprika, kmynai, garstyčios, kaparėliai ir agurkėliai, atšaldymas sutampa, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "lasisos-tartaras",
@@ -17401,7 +17430,10 @@
    "Morkas perdėkite į stiklainį ar indą su dangčiu, suspauskite ir palaikykite šaldytuve bent 4 val., o geriausia per naktį. Prieš patiekdami išmaišykite."
   ],
   "tip": "Ryškiausią skonį suteikia ne malti prieskoniai iš pakelio, o ką tik sausoje keptuvėje paskrudintos ir grūstuvėje sutrintos kalendrų sėklos. Sandariame inde šaldytuve morkos išsilaiko iki savaitės.",
-  "src": [],
+  "src": [
+   "news.ru",
+   "profile.ru"
+  ],
   "need": [
    [
     "morkos",
@@ -17439,7 +17471,11 @@
     "aliejus",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 receptais 1 kg morkų: aliejaus, acto, cukraus ir prieskonių kiekiai neišeina iš šaltinių ribų; pakeitimų nereikėjo."
+  }
  },
  {
   "id": "burokeliu-salotos",
@@ -52259,7 +52295,11 @@
    "Ant viršaus paskleiskite keptus svogūnus, pabarstykite laiškais ir patiekite karštus, su žaliomis salotomis."
   ],
   "tip": "Neturint kukulių tarkos, tinka trintuvė bulvėms arba didelė tarka stambiomis skylėmis: padėkite ją ant puodo ir mentele perspauskite tešlą.",
-  "src": [],
+  "src": [
+   "gaumenfreundin.de",
+   "rewe.de",
+   "schmeck-den-sueden.de"
+  ],
   "need": [
    [
     "kvietiniai-miltai",
@@ -52303,7 +52343,11 @@
     "pipirai",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 3 vokiškais receptais: 400 g miltų, 4 kiaušiniai, 100–250 ml vandens ir sūrio kiekis atitinka; pakeitimų nereikėjo."
+  }
  },
  {
   "id": "krautfleckerl",
@@ -72990,7 +73034,11 @@
    "Kakavą persijokite į gilią lėkštę ir apvoliokite joje kiekvieną rutuliuką. Sudėkite į dėžutę ir dar 30 min. palaikykite šaldytuve, o prieš patiekdami 10–15 min. palaikykite kambario temperatūroje."
   ],
   "tip": "Triufelių skonis priklauso beveik vien nuo šokolado, todėl rinkitės tokį, kurį mielai valgytumėte vieną. Vietoj kakavos juos galima apvolioti smulkintuose riešutuose ar kokosų drožlėse; sandariame inde šaldytuve išsilaiko apie savaitę.",
-  "src": [],
+  "src": [
+   "food.com",
+   "jamieoliver.com",
+   "waitrose.com"
+  ],
   "need": [
    [
     "juodasis-sokoladas",
@@ -73020,7 +73068,11 @@
      "lazdyno-riesutai"
     ]
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 3 receptais: šokolado ir grietinėlės santykis apie 2:1 su trupučiu sviesto bei šaldymas atitinka; pakeitimų nereikėjo."
+  }
  },
  {
   "id": "cannoli",
@@ -73254,7 +73306,10 @@
    "Jei norite flambiruoti, konjaką pašildykite samtyje, keptuvę nukelkite nuo ugnies, užpilkite konjaką ir atsargiai uždekite ilgu degtuku. Palaukite, kol liepsna užges, ir patiekite lietinius iškart, apšlakstytus padažu."
   ],
   "tip": "Flambiruodami išjunkite gartraukį, laikykitės atokiau nuo keptuvės ir niekada nepilkite alkoholio tiesiai iš butelio. Lietinius galima iškepti iš vakaro, o padaže pašildyti prieš pat patiekiant.",
-  "src": [],
+  "src": [
+   "falstaff.com",
+   "sbs.com.au"
+  ],
   "need": [
    [
     "kvietiniai-miltai",
@@ -73295,7 +73350,11 @@
     "romas",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 receptais (tešlos miltų, pieno ir kiaušinių santykis, apelsinų ir sviesto padažas): atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "pastel-de-nata",
@@ -73348,7 +73407,10 @@
    "Patiekite dar šiltus arba kambario temperatūros, pabarstytus cinamonu ir cukraus pudra."
   ],
   "tip": "Tamsios dėmės ant kremo – ne klaida, o šio kepinio požymis; joms reikia labai karštos orkaitės, tad kaitinkite ją iš anksto bent 20 min. Skaniausi pyragaičiai būna kepimo dieną, kol tešla dar traški.",
-  "src": [],
+  "src": [
+   "deliciousmagazine.co.uk",
+   "waitrose.com"
+  ],
   "need": [
    [
     "sluoksniuota-tesla",
@@ -73390,7 +73452,11 @@
     "cukraus-pudra",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 receptais: sirupo, pieno, miltų ir trynių santykis bei kepimas 250 °C atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "velykine-varskes-paska",
@@ -73529,7 +73595,11 @@
    "Patiekite šaltus, užpylę skysta grietinėle arba vaniliniu padažu."
   ],
   "tip": "Šaldytų uogų neatšildykite – berkite tiesiai į karštas sultis ir kaitinkite minute ilgiau, tada jos mažiau sutrūks ir neišleis per daug sulčių.",
-  "src": [],
+  "src": [
+   "germany.travel",
+   "t-online.de",
+   "utopia.de"
+  ],
   "need": [
    [
     "saldytos-uogos",
@@ -73565,7 +73635,11 @@
      "graikiskas-jogurtas"
     ]
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 3 vokiškais receptais: uogų, sulčių, cukraus ir krakmolo santykis bei būdas (krakmolas į verdančias sultis, tada uogos) atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "varskes-kremas-su-braskemis",
@@ -73603,7 +73677,11 @@
    "Prieš patiekdami palaikykite šaldytuve bent 30 min., kad kremas atvėstų ir sutvirtėtų."
   ],
   "tip": "Ne sezono metu tinka šaldytos braškės ar avietės: atšildykite jas sietelyje, o nuvarvėjusias sultis įmaišykite į tyrę.",
-  "src": [],
+  "src": [
+   "lecker.de",
+   "utopia.de",
+   "verbraucherzentrale.nrw"
+  ],
   "need": [
    [
     "varske",
@@ -73659,7 +73737,11 @@
     "cukrus",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 3 receptais: varškės, grietinėlės ir braškių santykis bei dalies varškės pakeitimas jogurtu sutampa, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "abrikosu-kukuliai",
@@ -73712,7 +73794,10 @@
    "Kiaurasamčiu išimkite kukulius, gerai nuvarvinkite ir apvoliokite džiūvėsėliuose. Patiekite šiltus, apibarstę cukraus pudra."
   ],
   "tip": "Pirmiausia išvirkite vieną bandomąjį kukulį: jei jis ištyžta, į tešlą įmaišykite dar 1–2 v. š. miltų. Vasaros pabaigoje tą patį galima daryti su slyvomis.",
-  "src": [],
+  "src": [
+   "orf.at",
+   "salzburgschmeckt.at"
+  ],
   "need": [
    [
     "varske",
@@ -73762,7 +73847,11 @@
     "cukraus-pudra",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 austriškais receptais (250 g varškės, 1 kiaušinis, apie 140 g miltų ir manų, poilsis šaldytuve 30 min.): proporcijos ir būdas atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "virtiniai-su-vysniomis",
@@ -74017,7 +74106,10 @@
    "Palaikykite šaldytuve 30 min., kad trupiniai šiek tiek suminkštėtų, ir patiekite."
   ],
   "tip": "Trupiniai lengvai pridega dėl cukraus, todėl paskutines minutes maišykite be sustojimo. Juos galima paruošti iš anksto ir laikyti sandariame inde savaitę.",
-  "src": [],
+  "src": [
+   "etop.lv",
+   "foodista.com"
+  ],
   "need": [
    [
     "rugine-duona",
@@ -74065,7 +74157,11 @@
      "saldytos-uogos"
     ]
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 receptais: ruginės duonos trupinių su cukrumi ir cinamonu skrudinimas, grietinėlės ir uogienės sluoksniai atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "risalamande",
@@ -74112,7 +74208,10 @@
    "Pudingą sudėkite į dubenėlius ir patiekite užpylę šiltu vyšnių padažu."
   ],
   "tip": "Ryžių košę išvirkite iš vakaro – kitą dieną liks tik įmaišyti grietinėlę. Danų tradicija: į pudingą paslepiamas vienas sveikas migdolas, o jį radęs gauna dovanėlę.",
-  "src": [],
+  "src": [
+   "loegismose.dk",
+   "scanpan.eu"
+  ],
   "need": [
    [
     "ryziai",
@@ -74161,7 +74260,11 @@
     "krakmolas",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 danų receptais: ryžių ir pieno santykis, migdolų ir grietinėlės kiekiai bei atvėsinta košė su plakta grietinėle atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "obuoliu-ziedai-tesloje",
@@ -74308,7 +74411,11 @@
    "Sviestą ištirpinkite, aguonas sumaišykite su cukraus pudra. Kukulius patiekite karštus, aplietus sviestu ir gausiai apibarstytus aguonomis."
   ],
   "tip": "Pirmąsias 10 min. dangčio nekelkite – staigus atvėsimas kukulius sutraukia ir jie lieka kieti. Iškeptą kukulį patikrinkite medine iešmele: ji turi išlįsti sausa.",
-  "src": [],
+  "src": [
+   "rewe.de",
+   "t-online.de",
+   "utopia.de"
+  ],
   "need": [
    [
     "kvietiniai-miltai",
@@ -74357,7 +74464,11 @@
      "cukrus"
     ]
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 3 receptais: tešlos santykis (miltai, pienas, kiaušinis, sviestas) ir garinimo laikas 12–15 min. atitinka; pakeitimų nereikėjo."
+  }
  },
  {
   "id": "varskes-kukuliai-turogomboc",
@@ -74408,7 +74519,10 @@
    "Kiaurasamčiu išimkite kukulius, apvoliokite džiūvėsėliuose ir patiekite karštus su grietine, apibarstę cukraus pudra."
   ],
   "tip": "Jei varškė drėgna, kukuliai virdami gali ištižti – tada įmaišykite dar 1–2 v. š. manų ir leiskite masei pastovėti ilgiau.",
-  "src": [],
+  "src": [
+   "penzcentrum.hu",
+   "telex.hu"
+  ],
   "need": [
    [
     "varske",
@@ -74463,7 +74577,11 @@
     "cukraus-pudra",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 vengriškais receptais: 500 g varškės, 2–3 kiaušiniai ir 70–100 g manų, poilsis ir apvoliojimas sviestiniuose džiūvėsėliuose sutampa, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "bavariskas-kremas",
@@ -74507,7 +74625,11 @@
    "Formeles 5 sek. panardinkite į karštą vandenį, apverskite ant lėkščių ir patiekite su aviečių padažu."
   ],
   "tip": "Plaktą grietinėlę įmaišykite tik tada, kai kremas jau tirštėja, bet dar nesustingęs – per anksti ji iškils į viršų, per vėlai liks gumulėlių.",
-  "src": [],
+  "src": [
+   "baldeneysee.ruhr",
+   "rewe.de",
+   "verpoorten.de"
+  ],
   "need": [
    [
     "pienas",
@@ -74548,7 +74670,11 @@
      "cukrus"
     ]
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 3 vokiškais receptais (250 ml pieno, 3–4 tryniai, želatina, plakta grietinėlė): proporcijos ir būdas atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "vanilinis-pudingas",
@@ -74585,7 +74711,11 @@
    "Atvėsinkite ir laikykite šaldytuve bent 2 val. Patiekite su šviežiomis uogomis arba uogų padažu."
   ],
   "tip": "Šokoladiniam pudingui pusę krakmolo pakeiskite 2 v. š. kakavos ir įmaišykite 50 g juodojo šokolado kartu su sviestu.",
-  "src": [],
+  "src": [
+   "berliner-kurier.de",
+   "lecker.de",
+   "oekotest.de"
+  ],
   "need": [
    [
     "pienas",
@@ -74625,7 +74755,11 @@
      "uogiene"
     ]
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 3 vokiškais receptais: 500 ml pieno, 2 tryniai, cukrus ir krakmolas neišeina iš šaltinių ribų; pakeitimų nereikėjo."
+  }
  },
  {
   "id": "glaistyti-varskes-sureliai",
@@ -74996,7 +75130,10 @@
    "Papuoškite uogienės taškeliais ir prieš patiekdami palaikykite šaldytuve 30 min."
   ],
   "tip": "Sudėkite sluoksnius likus ne daugiau kaip 2 val. iki patiekimo – taip trupiniai liks šiek tiek traškūs. Vietoj džiūvėsėlių tinka sutrupinti sausi sausainiai.",
-  "src": [],
+  "src": [
+   "madensverden.dk",
+   "skandibaking.com"
+  ],
   "need": [
    [
     "obuoliai",
@@ -75033,7 +75170,11 @@
     "uogiene",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 daniškais receptais (obuolių košė, sviestu ir cukrumi paskrudinti džiūvėsėliai, plakta grietinėlė): proporcijos atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "karstos-avietes-su-ledais",
@@ -75070,7 +75211,10 @@
    "Į taures dėkite po 2 rutuliukus ledų, užpilkite karštomis avietėmis, papuoškite plakta grietinėle bei mėtų lapeliais ir patiekite nedelsdami."
   ],
   "tip": "Ledus iš šaldiklio išimkite tik paskutinę minutę, o taures iš anksto atvėsinkite – kontrastas tarp karšto padažo ir šaltų ledų ir yra šio deserto esmė.",
-  "src": [],
+  "src": [
+   "berliner-kurier.de",
+   "wunderweib.de"
+  ],
   "need": [
    [
     "avietes",
@@ -75108,7 +75252,11 @@
     "metos",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 receptais: aviečių ir cukraus santykis bei tirštinimas krakmolu atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "sokoladiniai-avizu-rutuliukai",
@@ -75144,7 +75292,10 @@
    "Sudėkite į indą ir laikykite šaldytuve bent 30 min., kol sutvirtės. Laikykite šaldytuve iki savaitės."
   ],
   "tip": "Vaikams kavą pakeiskite tiek pat pieno. Jei dribsniai stambūs, trumpai susmulkinkite juos smulkintuve – rutuliukai bus glotnesni ir geriau laikysis.",
-  "src": [],
+  "src": [
+   "fooby.ch",
+   "thecinnamonjar.com"
+  ],
   "need": [
    [
     "sviestas",
@@ -75177,7 +75328,11 @@
     "kokosu-drozles",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 receptais: sviesto, cukraus, dribsnių ir kakavos santykis (100 g sviesto, 75–110 g cukraus, 120–150 g dribsnių, 3 v. š. kakavos) sutampa, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "kuciukai-su-aguonu-pienu",
@@ -75304,7 +75459,10 @@
    "Leiskite pastovėti 15–20 min. (jis šiek tiek nusileis – taip ir turi būti), pabarstykite cukraus pudra ir patiekite šiltą."
   ],
   "tip": "Tradiciškai Limuzine vyšnios dedamos su kauliukais – jie suteikia lengvą migdolų skonį. Jei kauliukus išimate, į tešlą įlašinkite kelis lašus migdolų ekstrakto.",
-  "src": [],
+  "src": [
+   "demotivateur.fr",
+   "grio.org"
+  ],
   "need": [
    [
     "vysnios",
@@ -75357,7 +75515,11 @@
     "cukraus-pudra",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 receptais: 500 g vyšnių, 3 kiaušiniai, 60–125 g miltų ir apie 250 ml pieno sutampa; kepimo temperatūra ir laikas realūs, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "obuoliu-trupininis",
@@ -75506,7 +75668,10 @@
    "Kepkite 35–40 min., kol kremas sustings (vidurys tik šiek tiek virpės), o viršutinės riekelės taps auksinės ir traškios. Prieš patiekdami leiskite pastovėti 10 min."
   ],
   "tip": "Geriausiai tinka vienos–dviejų dienų duona, briošė ar pyrago likučiai: šviežia duona sugeria kremą ir suminkštėja per daug.",
-  "src": [],
+  "src": [
+   "deliciousmagazine.co.uk",
+   "waitrose.com"
+  ],
   "need": [
    [
     "duona",
@@ -75563,7 +75728,11 @@
      "cukrus"
     ]
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 britiškais receptais (kiaušinių ir pieno kremas, razinos, muskatas, kepimas 30–40 min.): atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "zabaione-su-uogomis",
@@ -75819,7 +75988,11 @@
    "Į taures sluoksniais dėkite granitą ir plaktą grietinėlę, viršų baikite grietinėle. Patiekite iškart."
   ],
   "tip": "Jei granita šaldiklyje sukietėjo į vientisą luitą, palaikykite ją 10 min. kambaryje ir vėl sugrandykite šakute.",
-  "src": [],
+  "src": [
+   "blog.giallozafferano.it",
+   "gustoblog.it",
+   "quotidianodiragusa.it"
+  ],
   "need": [
    [
     "kava",
@@ -75840,7 +76013,11 @@
      "cukrus"
     ]
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 3 itališkais receptais: cukraus ir kavos santykis (apie 1:5) bei šaldymas su maišymu kas 30–45 min. atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "citrinu-sorbetas",
@@ -75994,7 +76171,7 @@
     "i": [
      "4 prinokę persikai",
      "500 ml vandens",
-     "150 g cukraus",
+     "250 g cukraus",
      "1 a. š. vanilės ekstrakto"
     ]
    },
@@ -76022,7 +76199,10 @@
    "Į kiekvieną dubenėlį dėkite po 2 kaušelius ledų, ant jų – dvi persiko puseles, užpilkite aviečių padažu ir pabarstykite migdolais."
   ],
   "tip": "Ne sezono metu tinka ir konservuoti persikai – tada jų nevirkite, tik gerai nusausinkite.",
-  "src": [],
+  "src": [
+   "nigella.com",
+   "sheknows.com"
+  ],
   "need": [
    [
     "persikai",
@@ -76066,7 +76246,11 @@
     "migdolai",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 receptais: virimo sirupas buvo per skystas – cukrus 500 ml vandens padidintas nuo 150 g iki 250 g; aviečių padažas atitinka."
+  }
  },
  {
   "id": "citrininis-posetas",
@@ -76166,7 +76350,11 @@
    "Apverskite pudingą ant lėkštės, šviesesnes vietas aptepkite likusiomis sultimis ir patiekite su grietinėle."
   ],
   "tip": "Duona turi būti paprasta, tvirtos struktūros ir bent dienos senumo – šviežia ir puri duona sulapsi ir pudingas sugrius.",
-  "src": [],
+  "src": [
+   "deliciousmagazine.co.uk",
+   "lavenderandlovage.com",
+   "waitrose.com"
+  ],
   "need": [
    [
     "avietes",
@@ -76196,7 +76384,11 @@
      "graikiskas-jogurtas"
     ]
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 3 receptais: 900 g uogų, apie 120–150 g cukraus, 8 riekelės duonos ir 1–1,2 l dubuo sutampa, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "keptas-pienas-leche-frita",
@@ -76313,7 +76505,7 @@
   "desc": "Portugalų namų desertas iš dviejų pagrindinių produktų: virtas kondensuotas pienas ir išplakti kiaušiniai virsta puriu karameliniu putėsiu.",
   "origin": "Portugalija",
   "prep": 15,
-  "total": 195,
+  "total": 255,
   "serves": "6 porcijos",
   "level": 1,
   "veg": true,
@@ -76333,10 +76525,13 @@
    "Dubenyje mentele ar mikseriu išsukite karamelinį kondensuotą pieną su tryniais, kol masė taps vientisa ir blizgi.",
    "Švariame dubenyje išplakite baltymus su druska iki standžių smailių.",
    "Baltymus į karamelės masę įmaišykite trimis kartais, švelniai maišydami iš apačios į viršų, kol neliks baltų dryžių.",
-   "Išpilstykite į 6 taures ar į vieną dubenį, uždenkite ir laikykite šaldytuve bent 3 val. Prieš patiekdami pabarstykite migdolais ar sausainių trupiniais."
+   "Išpilstykite į 6 taures ar į vieną dubenį, uždenkite ir laikykite šaldytuve bent 4 val., kol putėsis sustings. Prieš patiekdami pabarstykite migdolais ar sausainių trupiniais."
   ],
-  "tip": "Karamelinį pieną galima pasigaminti patiems: neatidarytą saldinto kondensuoto pieno skardinę virkite 2,5–3 val., visą laiką apsemtą vandeniu, ir atvėsinkite. Kadangi kiaušiniai nevirti, naudokite tik labai šviežius.",
-  "src": [],
+  "tip": "Karamelinį pieną galima pasigaminti patiems: neatidarytą saldinto kondensuoto pieno skardinę virkite 2,5–3 val., visą laiką apsemtą vandeniu, ir atvėsinkite. Kiaušiniai šiame deserte nevirti, todėl naudokite tik labai šviežius, o vaikams, nėščiosioms ir vyresnio amžiaus žmonėms geriau rinkitės pasterizuotus kiaušinius.",
+  "src": [
+   "foodfromportugal.com",
+   "saboreiaavida.nestle.pt"
+  ],
   "need": [
    [
     "kondensuotas-pienas",
@@ -76358,7 +76553,11 @@
      "lazdyno-riesutai"
     ]
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 portugališkais receptais: šaldymas pailgintas iki bent 4 val. (bendras laikas 255 min.), patarime pridėtas įspėjimas dėl žalių kiaušinių rizikos grupėms."
+  }
  },
  {
   "id": "serradura",
@@ -76391,7 +76590,11 @@
    "Laikykite šaldytuve bent 4 val., kad trupiniai sudrėktų ir sluoksniai susijungtų."
   ],
   "tip": "Vasarą serradurą galima patiekti pusiau sušaldytą: palaikykite taures šaldiklyje apie 1 val. prieš patiekdami.",
-  "src": [],
+  "src": [
+   "foodfromportugal.com",
+   "gulfnews.com",
+   "portugal.com"
+  ],
   "need": [
    [
     "sausainiai",
@@ -76409,7 +76612,11 @@
     "vanile",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 3 receptais: sausainių, grietinėlės ir kondensuoto pieno kiekiai bei sluoksniavimas su šaldymu atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "idaryti-kepti-persikai",
@@ -76547,7 +76754,10 @@
    "Dar karštas lukumades suverskite į šiltą sirupą, išmaišykite, sudėkite į lėkštę ir pabarstykite riešutais bei cinamonu. Patiekite iškart."
   ],
   "tip": "Jei aliejaus temperatūrą tikrinate be termometro, įmeskite lašą tešlos: jis turi iškart iškilti ir apsupti burbuliukais, bet ne akimirksniu paruduoti.",
-  "src": [],
+  "src": [
+   "coles.com.au",
+   "sbs.com.au"
+  ],
   "need": [
    [
     "kvietiniai-miltai",
@@ -76588,7 +76798,11 @@
     "cinamonas",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 receptais: miltų ir skysčio santykis 1:1, mielių kiekis ir medaus sirupas atitinka; pakeitimų nereikėjo."
+  }
  },
  {
   "id": "arroz-con-leche",
@@ -76599,14 +76813,14 @@
   "origin": "Ispanija",
   "prep": 15,
   "total": 70,
-  "serves": "6 porcijos",
+  "serves": "4–6 porcijos",
   "level": 1,
   "veg": true,
   "ing": [
    {
     "t": "",
     "i": [
-     "150 g apvaliųjų ryžių (desertinių arba rizoto)",
+     "100 g apvaliųjų ryžių (desertinių arba rizoto)",
      "250 ml vandens",
      "1 l nenugriebto pieno",
      "1 cinamono lazdelė",
@@ -76625,7 +76839,10 @@
    "Išpilstykite į dubenėlius, atvėsinkite ir patiekite kambario temperatūros arba atšaldytą, pabarstę maltu cinamonu."
   ],
   "tip": "Cukrų dėkite tik pabaigoje: įbertas anksčiau jis stabdo ryžių minkštėjimą, ir pudingas lengviau prisvyla prie dugno.",
-  "src": [],
+  "src": [
+   "directoalpaladar.com",
+   "eldiario.es"
+  ],
   "need": [
    [
     "ryziai",
@@ -76657,7 +76874,11 @@
     "sviestas",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 ispaniškais receptais: jie ima 100 g ryžių litrui pieno, todėl ryžių kiekis sumažintas nuo 150 g iki 100 g, o porcijų skaičius patikslintas."
+  }
  },
  {
   "id": "braskes-su-balzamiko-actu",
@@ -76771,7 +76992,11 @@
    "Prieš patiekdami palaikykite ledus kambario temperatūroje 10 min., kad būtų lengviau semti kaušeliu."
   ],
   "tip": "Jei braškės labai sultingos, tyrę 5 min. pavirkite ir atvėsinkite – mažiau vandens reiškia mažiau ledo kristalų ir kreminę tekstūrą.",
-  "src": [],
+  "src": [
+   "ocado.com",
+   "olivemagazine.com",
+   "waitrose.com"
+  ],
   "need": [
    [
     "braskes",
@@ -76797,7 +77022,11 @@
     "vanile",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 3 receptais (grietinėlė su kondensuotu pienu, šaldymas 5–6 val. ar per naktį): proporcijos ir laikas atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "macedonia-vaisiu-salotos",
@@ -76836,7 +77065,10 @@
    "Uždenkite ir palaikykite šaldytuve 30–60 min., vieną kartą pamaišykite. Patiekite su sultimis, papuošę mėtų lapeliais."
   ],
   "tip": "Vaisius rinkitės pagal sezoną – tinka persikai, abrikosai, melionas, mėlynės. Bananus dėkite paskutinius, nes jie greičiausiai suminkštėja.",
-  "src": [],
+  "src": [
+   "balarm.it",
+   "greenstyle.it"
+  ],
   "need": [
    [
     "citrinos",
@@ -76896,7 +77128,11 @@
     "metos",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 itališkais receptais: vaisių kiekiai, citrinos sultys ir nedaug cukraus bei brandinimas šaltai atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "graikiska-manu-chalva",
@@ -79811,7 +80047,7 @@
   "desc": "Minkštos mielinės bandelės su saldžiu vaniliniu varškės įdaru ir traškiais sviestiniais trupinėliais ant viršaus – kaip iš lenkiškos kepyklėlės.",
   "origin": "Lenkija",
   "prep": 50,
-  "total": 170,
+  "total": 175,
   "serves": "14 vnt.",
   "level": 2,
   "veg": true,
@@ -79856,10 +80092,13 @@
    "Įdarui varškę sutrinkite su tryniu, cukrumi, vaniliniu cukrumi ir krakmolu iki vientisos masės. Trupinėliams miltus, šaltą sviestą ir cukrų pirštais sutrinkite į stambius trupinius ir padėkite į šaldytuvą.",
    "Tešlą padalykite į 14 dalių, suformuokite rutuliukus ir sudėkite į popieriumi išklotas skardas. Suplokite iki 9–10 cm skersmens ir stiklinės dugnu viduryje įspauskite gilią duobutę, palikdami 1,5 cm kraštelį.",
    "Į kiekvieną duobutę dėkite po pilną šaukštą varškės įdaro. Kraštelius aptepkite baltymu, išplaktu su pienu, ir apibarstykite trupinėliais. Kelkite 20 min., o tuo metu įkaitinkite orkaitę iki 180 °C.",
-   "Kepkite 18–20 min., kol bandelės taps auksinės, o įdaras sustings. Atvėsinkite ant grotelių."
+   "Kepkite 20–25 min., kol bandelės taps auksinės, o įdaras sustings. Atvėsinkite ant grotelių."
   ],
   "tip": "Jei varškė labai drėgna, prieš gamindami įdarą ją nusunkite – kitaip įdaras kepdamas išbėgs. Galima ant varškės įspausti kelias vyšnias ar mėlynes.",
-  "src": [],
+  "src": [
+   "kalkulatorkalorii.net",
+   "radiokrakow.pl"
+  ],
   "need": [
    [
     "kvietiniai-miltai",
@@ -79907,7 +80146,11 @@
      "manai"
     ]
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 lenkiškais receptais: tešlos ir varškės kiekiai atitinka; kepimo laikas 180 °C pailgintas nuo 18–20 iki 20–25 min., kaip abiejuose šaltiniuose."
+  }
  },
  {
   "id": "mielinis-slyvu-pyragas",
@@ -79953,7 +80196,11 @@
    "Cukrų sumaišykite su cinamonu ir apibarstykite dar karštą pyragą. Atvėsinkite skardoje, supjaustykite kvadratėliais ir patiekite su standžiai išplakta grietinėle."
   ],
   "tip": "Slyvas cukrumi barstykite tik iškepus: barstytos iš anksto jos išleidžia per daug sulčių ir tešla tampa šlapia. Vietoj slyvų tinka abrikosai.",
-  "src": [],
+  "src": [
+   "desired.de",
+   "kuechengoetter.de",
+   "lecker.de"
+  ],
   "need": [
    [
     "kvietiniai-miltai",
@@ -80006,7 +80253,11 @@
      "graikiskas-jogurtas"
     ]
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 3 vokiškais receptais: miltų, pieno ir mielių santykis, slyvų kiekis ir kepimas 200 °C atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "bienenstich",
@@ -80169,7 +80420,11 @@
    "Atvėsinkite pyragą formoje bent 1 val., kad įdaras sustingtų, tada supjaustykite kvadratėliais."
   ],
   "tip": "Trupiniai bus stambūs ir traškūs, jei sviestas bus labai šaltas, o masę trinsite greitai ir neminkysite. Vietoj vyšnių tinka slyvos, serbentai ar rabarbarai.",
-  "src": [],
+  "src": [
+   "berliner-kurier.de",
+   "neff-home.com",
+   "rewe.de"
+  ],
   "need": [
    [
     "kvietiniai-miltai",
@@ -80212,7 +80467,11 @@
     "krakmolas",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 3 receptais: miltų, sviesto, cukraus ir kiaušinio santykis bei kepimas 175–180 °C 40–45 min. sutampa, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "marmurinis-keksas",
@@ -80252,7 +80511,10 @@
    "Kepkite 50–60 min., kol keksas iškils, viršus taps auksinis, o įsmeigtas iešmelis išsitrauks sausas. Palikite formoje 10 min., tada išverskite ant grotelių, atvėsinkite ir pabarstykite cukraus pudra."
   ],
   "tip": "Visi produktai turi būti kambario temperatūros, kitaip sviesto ir kiaušinių masė susiskirsto. Keksą galima aplieti ištirpintu šokoladu, jis išliks drėgnas 3–4 dienas.",
-  "src": [],
+  "src": [
+   "berliner-kurier.de",
+   "lecker.de"
+  ],
   "need": [
    [
     "sviestas",
@@ -80300,7 +80562,11 @@
     "cukraus-pudra",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 vokiškais receptais: 250 g sviesto, 4 kiaušiniai, miltų, pieno ir kakavos kiekiai bei kepimas 175 °C apie 60 min. atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "dunojaus-bangos",
@@ -80357,7 +80623,11 @@
    "Šokoladą su aliejumi ištirpinkite vandens vonelėje, šiek tiek atvėsinkite ir užpilkite ant kremo. Kai glaistas pradės stingti, šakute banguotais judesiais išraižykite raštą. Šaldykite dar 1 val. ir pjaustykite karštame vandenyje pašildytu peiliu."
   ],
   "tip": "Kremas nesusiskirsto tik tada, kai sviestas ir pudingas būna vienodos, kambario temperatūros. Jei vis dėlto susiskirstė, trumpai pašildykite dubens šonus ir išplakite dar kartą.",
-  "src": [],
+  "src": [
+   "decocino.com",
+   "lecker.de",
+   "rewe.de"
+  ],
   "need": [
    [
     "sviestas",
@@ -80420,7 +80690,11 @@
     "aliejus",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 3 vokiškais receptais (250 g sviesto, 5 kiaušiniai, 375 g miltų, kepimas 25–30 min., sviesto ir pudingo kremas): atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "citrininis-keksas-su-glaistu",
@@ -80682,7 +80956,10 @@
    "Visiškai atvėsinkite formoje, tada išimkite. Geriausia tortą suvynioti į foliją ir leisti pastovėti 1–2 dienas, kad tešla suminkštėtų ir susigertų aromatai."
   ],
   "tip": "Tešla labai trapi: jei juostelės lūžta, jas kelkite su popieriumi arba plona mentele, o įtrūkimus tiesiog užspauskite pirštais. Vietoj lazdyno riešutų tinka malti migdolai.",
-  "src": [],
+  "src": [
+   "extra.orf.at",
+   "zdfheute.de"
+  ],
   "need": [
    [
     "kvietiniai-miltai",
@@ -80738,7 +81015,11 @@
     "pienas",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 receptais: miltų, riešutų, sviesto, cukraus santykis, uogienės kiekis ir kepimas apie 180 °C 35–45 min. atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "vaniliniai-riestaineliai",
@@ -80864,7 +81145,10 @@
    "Kepkite 30–35 min., kol viršus taps tamsiai auksinis. Palikite formoje 10 min., tada išimkite, atplėšykite bandeles ir dar šiltas gausiai pabarstykite cukraus pudra."
   ],
   "tip": "Uogienė turi būti labai tiršta, kitaip ji kepant išbėga pro siūles. Austrijoje bandelės dažnai patiekiamos šiltos, užpiltos vaniliniu padažu.",
-  "src": [],
+  "src": [
+   "rewe.de",
+   "vienna-sunday.kitchen"
+  ],
   "need": [
    [
     "kvietiniai-miltai",
@@ -80910,7 +81194,11 @@
     "cukraus-pudra",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 receptais (500 g miltų, 250 ml pieno, šviežios mielės, kepimas 25–35 min.): kiekiai ir būdas atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "kladdkaka",
@@ -80950,7 +81238,11 @@
    "Atvėsinkite formoje bent 20 min. (pyragas kiek nusės – taip ir turi būti). Grietinėlę išplakite iki minkštų smailių ir patiekite pyragą su ja ir avietėmis."
   ],
   "tip": "Kuo trumpiau kepsite, tuo lipnesnis bus vidurys; išbandykite savo orkaitę – kai kurios iškepa jau per 13–14 min. Pyragas skanus ir šaltas, tiesiai iš šaldytuvo.",
-  "src": [],
+  "src": [
+   "arlafoods.co.uk",
+   "procook.co.uk",
+   "thelocal.se"
+  ],
   "need": [
    [
     "sviestas",
@@ -81003,7 +81295,11 @@
      "melynes"
     ]
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 3 receptais: sviesto, cukraus, kiaušinių, miltų ir kakavos santykis bei kepimas 175 °C apie 15–20 min. atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "svediskos-semlos",
@@ -81049,7 +81345,10 @@
    "Pripildykite bandeles migdolų mase. Likusią grietinėlę išplakite standžiai ir konditeriniu maišeliu išspauskite gražų sūkurį ant įdaro. Uždenkite dangteliais ir pabarstykite cukraus pudra. Patiekite tą pačią dieną."
   ],
   "tip": "Kardamono skonis bus ryškesnis, jei sėklas sumalsite patys grūstuvėje. Bandeles galima iškepti iš anksto ir užšaldyti – įdarykite atitirpusias.",
-  "src": [],
+  "src": [
+   "souschef.co.uk",
+   "tarasmulticulturaltable.com"
+  ],
   "need": [
    [
     "sviestas",
@@ -81098,7 +81397,11 @@
     "grietinele",
     1
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 receptais: 12 bandelių tešla (apie 440 g miltų, 240–250 ml pieno, sviestas, kardamonas) ir migdolų bei cukraus pudros įdaras 1:1 sutampa, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "daniskas-svajoniu-pyragas",
@@ -81144,7 +81447,10 @@
    "Ištraukite biskvitą, šaukštu tolygiai paskleiskite ant jo karštą kokosų masę ir kepkite dar 5–8 min., kol viršus išsiburbuliuos ir taps karamelinės rudos spalvos. Atvėsinkite formoje ir supjaustykite kvadratėliais."
   ],
   "tip": "Kokosų masę tepkite ant karšto biskvito atsargiai, nuo kraštų link vidurio – taip neprasiplėšys minkštas paviršius. Stebėkite paskutines minutes, nes cukrus greitai apdega.",
-  "src": [],
+  "src": [
+   "detsoteliv.no",
+   "kenwoodworld.com"
+  ],
   "need": [
    [
     "kiausiniai",
@@ -81188,7 +81494,11 @@
     "kokosu-drozles",
     1
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 receptais (3 kiaušiniai, 250 g cukraus, 250 g miltų, 200 ml pieno, kepimas 200 °C apie 20 min., kokosų viršus): atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "imbieriniai-sausainiai",
@@ -81336,7 +81646,10 @@
    "Grietinėlę su cukraus pudra išplakite iki minkštų smailių. Vieną biskvitą aptepkite uogiene, ant jos paskleiskite grietinėlę ir uždenkite antruoju biskvitu. Viršų pabarstykite cukraus pudra ir patiekite."
   ],
   "tip": "Sviestas ir kiaušiniai turi būti kambario temperatūros, kitaip masė susiskirstys ir biskvitas bus kietesnis. Tradiciškai sveriama taip: kiek sveria kiaušiniai su lukštais, tiek pat imama sviesto, cukraus ir miltų.",
-  "src": [],
+  "src": [
+   "asda.com",
+   "deliciousmagazine.co.uk"
+  ],
   "need": [
    [
     "sviestas",
@@ -81389,7 +81702,11 @@
      "cukrus"
     ]
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 receptais: po 225 g sviesto, cukraus ir miltų su 4 kiaušiniais, dvi 20 cm formos ir 180 °C sutampa, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "citrininis-keksas-su-sirupu",
@@ -81619,7 +81936,7 @@
     "i": [
      "125 g minkšto sviesto",
      "125 g cukraus",
-     "3 kiaušiniai",
+     "2 kiaušiniai",
      "125 g maltų migdolų",
      "30 g kvietinių miltų"
     ]
@@ -81641,7 +81958,11 @@
    "Kepkite 30–35 min., kol įdaras sustings, pakils ir paviršius taps auksinis. Palikite formoje atvėsti bent 20 min.; skaniausia šilta arba kambario temperatūros."
   ],
   "tip": "Jei migdolų drožlės ima per greitai ruduoti, paskutines 10 min. tartą laisvai uždenkite folija. Vietoj aviečių tinka bet kokia rūgštoka uogienė, pavyzdžiui, vyšnių ar serbentų.",
-  "src": [],
+  "src": [
+   "irishtimes.com",
+   "janespatisserie.com",
+   "tesco.com"
+  ],
   "need": [
    [
     "kvietiniai-miltai",
@@ -81674,7 +81995,11 @@
     "uogiene",
     1
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 3 britiškais receptais: migdolų įdare kiaušinių sumažinta nuo 3 iki 2 – šaltiniuose 125–150 g sviesto tenka 1–2 kiaušiniai, su 3 įdaras būna per skystas."
+  }
  },
  {
   "id": "banoffee-pyragas",
@@ -81716,7 +82041,11 @@
    "Pyragą šaldytuve palaikykite bent 2 val., kad karamelė sustingtų ir jį būtų lengva pjaustyti. Patiekite tą pačią dieną."
   ],
   "tip": "Jei turite tik paprasto kondensuoto pieno, supilkite jį į kepimo indą, uždenkite folija ir kepkite vandens vonelėje 220 °C orkaitėje apie 1,5 val., kol taps tiršta ruda karamelė. Bananus dėkite tik prieš pat surinkdami pyragą, kad nepatamsėtų.",
-  "src": [],
+  "src": [
+   "deliciousmagazine.co.uk",
+   "iceland.co.uk",
+   "woolworths.com.au"
+  ],
   "need": [
    [
     "sausainiai",
@@ -81752,7 +82081,11 @@
      "kakava"
     ]
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 3 receptais (250 g sausainių, 100 g sviesto, 397 g karamelės, 300 ml grietinėlės): kiekiai ir būdas atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "airiska-sodos-duona",
@@ -81978,7 +82311,11 @@
    "Abrikosų uogienę su 1 v. š. vandens pašildykite, perkoškite ir teptuku aptepkite braškes. Patiekite per 3–4 val., kol pagrindas dar traškus."
   ],
   "tip": "Kad pagrindas nesudrėktų nuo kremo, atvėsusį krepšelį iš vidaus plonai aptepkite ištirpintu baltuoju šokoladu ir leiskite sustingti. Vietoj braškių tinka avietės, mėlynės ar uogų mišinys.",
-  "src": [],
+  "src": [
+   "deliciousmagazine.co.uk",
+   "lakeland.co.uk",
+   "olivemagazine.com"
+  ],
   "need": [
    [
     "kvietiniai-miltai",
@@ -82034,7 +82371,11 @@
     "uogiene",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 3 receptais (200 g miltų ir 100 g sviesto tešlai, 400–500 ml pieno kremui, pagrindas kepamas su svareliais 180 °C): pakeitimų nereikėjo."
+  }
  },
  {
   "id": "madlenos",
@@ -82258,7 +82599,10 @@
    "Po 10 min. išimkite iš formos ir visiškai atvėsinkite ant grotelių."
   ],
   "tip": "Briošės tešla labai lipni – nepilkite papildomai miltų, o tiesiog atšaldykite ją. Pasenusi briošė puikiai tinka prancūziškiems skrebučiams arba duonos ir sviesto pudingui.",
-  "src": [],
+  "src": [
+   "bbcgoodfoodme.com",
+   "olivemagazine.com"
+  ],
   "need": [
    [
     "kvietiniai-miltai",
@@ -82288,7 +82632,11 @@
     "sviestas",
     1
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 receptais: 4 kiaušiniai, apie 200 g sviesto, 7 g mielių ir kepimas 180 °C 30–35 min. atitinka; pakeitimų nereikėjo."
+  }
  },
  {
   "id": "surio-ir-kumpio-keksas",
@@ -82330,7 +82678,10 @@
    "Palaikykite formoje 10 min., tada išimkite ir atvėsinkite ant grotelių bent 20 min. Patiekite šiltą arba šaltą, supjaustytą riekėmis."
   ],
   "tip": "Tai puikus būdas sunaudoti šaldytuvo likučius: kumpį galima pakeisti rūkyta šonine ar dešra, alyvuoges – džiovintais pomidorais ar keptomis paprikomis, o sūrį – bet kokiu kietuoju ar feta.",
-  "src": [],
+  "src": [
+   "cookidoo.thermomix.com",
+   "croq-kilos.com"
+  ],
   "need": [
    [
     "kvietiniai-miltai",
@@ -82398,7 +82749,11 @@
      "aliejus"
     ]
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 receptais: 180–200 g miltų, 3 kiaušiniai, po 100 ml pieno ir aliejaus, kumpis ir sūris, kepimas 180 °C 40–45 min. atitinka; pakeitimų nereikėjo."
+  }
  },
  {
   "id": "poru-tarta",
@@ -82445,7 +82800,10 @@
    "Įdarą supilkite į apkeptą pagrindą, apibarstykite likusiu sūriu ir sumažinę temperatūrą iki 180 °C kepkite 30–35 min., kol įdaras sustings (viduryje gali vos virpėti), o paviršius gražiai paruduos. Prieš pjaustydami palaikykite 10 min."
   ],
   "tip": "Porų tarpuose dažnai lieka smėlio – supjaustytus griežinėlius dar kartą pamerkite į dubenį vandens ir išgriebkite, kad smėlis liktų dugne. Vietoj grietinėlės galima naudoti riebią grietinę.",
-  "src": [],
+  "src": [
+   "croq-kilos.com",
+   "paperblog.fr"
+  ],
   "need": [
    [
     "kvietiniai-miltai",
@@ -82492,7 +82850,11 @@
     "pipirai",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 prancūziškais receptais: tešla (200 g miltų, 100 g sviesto), įdaras ir kepimas 180 °C 30–35 min. atitinka; pakeitimų nereikėjo."
+  }
  },
  {
   "id": "pomidoru-tarta-su-garstyciomis",
@@ -82742,7 +83104,11 @@
    "Kepkite 30–35 min., kol pyragas gerai išsipūs ir taps tamsiai auksinis. Patiekite šiltą arba kambario temperatūros."
   ],
   "tip": "Tešla turi likti šalta – tada sluoksniai gražiai išsipučia. Jei pupelę dedate, perspėkite valgančiuosius; vaikams saugiau ją pakeisti dideliu sveiku migdolu.",
-  "src": [],
+  "src": [
+   "americastestkitchen.com",
+   "nigella.com",
+   "pardonyourfrench.com"
+  ],
   "need": [
    [
     "sluoksniuota-tesla",
@@ -82779,7 +83145,11 @@
     "pienas",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 3 receptais: migdolų kremo santykis (sviestas, cukrus, migdolai, 2 kiaušiniai) ir kepimas 200 °C apie 30 min. atitinka, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "torta-caprese",
@@ -82801,7 +83171,7 @@
      "200 g sviesto ir dar šiek tiek formai patepti",
      "5 kiaušiniai",
      "180 g cukraus",
-     "200 g maltų migdolų",
+     "250 g maltų migdolų",
      "žiupsnelis druskos",
      "cukraus pudros pabarstyti"
     ]
@@ -82816,7 +83186,10 @@
    "Kepkite 40–45 min., kol viršus pasidengs plutele, o įsmeigtas iešmelis išeis su keliais drėgnais trupinėliais. Palikite formoje atvėsti bent 30 min., išimkite ir pabarstykite cukraus pudra."
   ],
   "tip": "Pyrago nekepkite per ilgai – vidurys turi likti drėgnas, nes atvėsdamas jis dar sutvirtėja. Kitą dieną skonis būna dar sodresnis; patiekite su plakta grietinėle ar vaniliniais ledais.",
-  "src": [],
+  "src": [
+   "cookidoo.co.uk",
+   "pressreader.com"
+  ],
   "need": [
    [
     "juodasis-sokoladas",
@@ -82849,7 +83222,11 @@
     "cukraus-pudra",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 receptais: šokolado, sviesto, cukraus ir kiaušinių kiekiai sutampa, o migdolų abu šaltiniai deda 250 g, todėl kiekis padidintas nuo 200 g iki 250 g."
+  }
  },
  {
   "id": "mociutes-tortas",
@@ -82996,7 +83373,11 @@
    "Kepkite 30–35 min., kol tešla taps auksinė, o uogienė ims burbuliuoti. Krostatą visiškai atvėsinkite formoje (apie 1 val.), kad uogienė sustingtų, tik tada pjaustykite."
   ],
   "tip": "Rinkitės tirštą uogienę su dideliu vaisių kiekiu – skysta išbėgs ir sudrėkins tešlą. Jei tešla kočiojant trupa, kočiokite ją tarp dviejų kepimo popieriaus lapų.",
-  "src": [],
+  "src": [
+   "recipesfromitaly.com",
+   "tg24.sky.it",
+   "tuscanrecipes.com"
+  ],
   "need": [
    [
     "kvietiniai-miltai",
@@ -83037,7 +83418,11 @@
     "pienas",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 3 receptais: trapios tešlos santykis (250 g miltų, 100 g cukraus, apie 120 g sviesto, kiaušinis ir trynys) ir kepimas 180 °C apie 30 min. sutampa, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "velyku-pyragas-su-spinatais-ir-rikota",
@@ -83232,11 +83617,14 @@
    "Įkaitinkite orkaitę iki 180 °C. 24 cm skersmens formą su nuimamais šonais patepkite sviestu ir dugną išklokite kepimo popieriumi.",
    "Kiaušinius su cukrumi plakite šluotele ar plaktuvu 3–4 min., kol masė pašviesės ir taps puri.",
    "Įmaišykite citrinos žievelę, cinamoną ir druską, tada suberkite maltus migdolus ir mentele maišykite iki vientisos masės.",
-   "Masę supilkite į formą ir kepkite 35–40 min., kol paviršius taps auksinis, spustelėtas atšoks atgal, o įsmeigtas medinis iešmelis liks sausas.",
+   "Masę supilkite į formą ir kepkite 30–35 min., kol paviršius taps auksinis, spustelėtas atšoks atgal, o įsmeigtas medinis iešmelis liks sausas.",
    "Pyragą visiškai atvėsinkite formoje (apie 1 val.), nes šiltas jis labai trapus. Iš popieriaus išsikirpkite Šv. Jokūbo kryžiaus trafaretą, padėkite pyrago viduryje ir aplink gausiai pabarstykite cukraus pudra, tada trafaretą atsargiai nuimkite."
   ],
   "tip": "Skaniausias pyragas būna iš patiems sumaltų blanširuotų migdolų – jie drėgnesni už pirktus miltus. Laikomas sandariai uždarytas, pyragas lieka drėgnas 4–5 dienas.",
-  "src": [],
+  "src": [
+   "cronista.com",
+   "hola.com"
+  ],
   "need": [
    [
     "migdolai",
@@ -83273,7 +83661,11 @@
     "cukraus-pudra",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 ispaniškais receptais: proporcija 250 g migdolų, 250 g cukraus ir 5 kiaušiniai atitinka, kepimo laikas sutrumpintas nuo 35–40 iki 30–35 min., kad pyragas neišsausėtų."
+  }
  },
  {
   "id": "limonadas",
@@ -84666,7 +85058,10 @@
    "Patiekite karštą puodeliuose; jei atvėso, pašildykite, bet nebevirinkite."
   ],
   "tip": "Gėrimą galima paruošti iš anksto ir laikyti šaldytuve iki 3 dienų – prieš geriant tik pašildykite. Tamsus grikių medus suteikia sodresnio skonio.",
-  "src": [],
+  "src": [
+   "mel.fm",
+   "rbc.ru"
+  ],
   "need": [
    [
     "medus",
@@ -84700,7 +85095,11 @@
     "citrinos",
     0
    ]
-  ]
+  ],
+  "chk": {
+   "d": "2026-12-21",
+   "n": "Sulyginta su 2 receptais: 1 l vandens ir 100–150 g medaus su imbieru, cinamonu, gvazdikėliais ir kvapiaisiais pipirais sutampa, pakeitimų nereikėjo."
+  }
  },
  {
   "id": "vietnamietiska-kiausiniu-kava",

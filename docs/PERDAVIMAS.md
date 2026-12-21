@@ -137,8 +137,8 @@ Nebeatkurta (nėra jokios kopijos):
 
 ## 7. Žinomos klaidos ir trūkumai
 
-- **Receptų patikimumas.** 541 iš 859 sulyginti su ≥2 šaltiniais (380 iš jų šioje patikroje, žr. docs/SULYGINIMAS.md;
-  sulyginti visi receptai su paukštiena, malta mėsa, kepenėlėmis ir žaliais / skystais kiaušiniais; visi 62 nauji receptai įdėti jau sulyginti), 2 – su 1 šaltiniu, 316 – be šaltinių (parašyti pagal kulinarines žinias, peržiūrėti redaktorių ir automatinės patikros).
+- **Receptų patikimumas.** 595 iš 859 sulyginti su ≥2 šaltiniais (434 iš jų šioje patikroje, žr. docs/SULYGINIMAS.md;
+  sulyginti visi receptai su paukštiena, malta mėsa, kepenėlėmis ir žaliais / skystais kiaušiniais; visi 62 nauji receptai įdėti jau sulyginti), 2 – su 1 šaltiniu, 262 – be šaltinių (parašyti pagal kulinarines žinias, peržiūrėti redaktorių ir automatinės patikros).
   Būsena rodoma prie kiekvieno recepto. Automatinė patikra (docs/AUDITAS.md) po peržiūros radinių nebeturi; 3 patikrinti
   rankiniu būdu (ACCEPTED audit.py). Testas tikrina, kad įterptos klaidos vis dar randamos ≥ 90 %.
 - **Alergenai** nustatomi pagal ingredientų sąrašą ir produktų žodyną – ne pagal etiketes; pakaitalai gali keisti alergenus.
