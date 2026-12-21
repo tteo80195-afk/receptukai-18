@@ -137,10 +137,10 @@ Nebeatkurta (nėra jokios kopijos):
 
 ## 7. Žinomos klaidos ir trūkumai
 
-- **Receptų patikimumas.** 315 iš 797 sulyginti su ≥2 šaltiniais (154 iš jų šioje patikroje, žr. docs/SULYGINIMAS.md;
-  sulyginti visi receptai su paukštiena, malta mėsa, kepenėlėmis ir žaliais / skystais kiaušiniais), 3 – su 1 šaltiniu, 479 – be šaltinių (parašyti pagal kulinarines žinias, peržiūrėti redaktorių ir automatinės patikros).
-  Būsena rodoma prie kiekvieno recepto. Automatinė patikra (docs/AUDITAS.md) turi daug klaidingų aliarmų vidutinės
-  svarbos kategorijoje; kritinių ir didelių radinių nebeliko arba jie patikrinti rankiniu būdu.
+- **Receptų patikimumas.** 391 iš 797 sulyginti su ≥2 šaltiniais (230 iš jų šioje patikroje, žr. docs/SULYGINIMAS.md;
+  sulyginti visi receptai su paukštiena, malta mėsa, kepenėlėmis ir žaliais / skystais kiaušiniais), 2 – su 1 šaltiniu, 404 – be šaltinių (parašyti pagal kulinarines žinias, peržiūrėti redaktorių ir automatinės patikros).
+  Būsena rodoma prie kiekvieno recepto. Automatinė patikra (docs/AUDITAS.md) po peržiūros radinių nebeturi; 3 patikrinti
+  rankiniu būdu (ACCEPTED audit.py). Testas tikrina, kad įterptos klaidos vis dar randamos ≥ 90 %.
 - **Alergenai** nustatomi pagal ingredientų sąrašą ir produktų žodyną – ne pagal etiketes; pakaitalai gali keisti alergenus.
 - **Savaitės planas** kiekių neskaičiuoja (nežino, kiek produkto turite) – mėsa / žuvis laikoma sunaudota po vieno patiekalo.
 - **Sinchronizacija nepatikrinta su tikra paskyra.** Kodas veikia per `claude.use("db")`, bet testuotas tik `localStorage` kelias. Patikrinti: claude.ai atidaryti artefaktą telefone ir kompiuteryje, pažymėti produktą, perkrauti kitame įrenginyje. Jei du įrenginiai keičia vienu metu, laimi paskutinis įrašas (nėra sujungimo).
@@ -158,7 +158,7 @@ Nebeatkurta (nėra jokios kopijos):
 ## 8. Kas nebaigta / siūlomi kiti žingsniai
 
 1. Toliau lyginti receptus su šaltiniais pagal prioritetą (docs/AUDITAS.md lentelė, docs/briefs/VERIFY_BRIEF.md,
-   `python3 build/apply.py --verify DATA rezultatai.json`): liko 479 nesulyginti ir 3 su 1 šaltiniu.
+   `python3 build/apply.py --verify DATA rezultatai.json`): liko 404 nesulyginti ir 2 su 1 šaltiniu. Kita 80 receptų eilė – pirmos AUDITAS.md lentelės eilutės.
 2. Patikrinti sinchronizaciją su tikra paskyra dviejuose įrenginiuose.
 3. Papildyti produktų žodyną trūkstamais produktais ir atitinkamai `need`.
 4. Pagerinti porcijų keitiklį (linksniai, trupmenos).

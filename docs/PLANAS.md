@@ -128,7 +128,11 @@ jo dalijimosi nustatymai nekeičiami.
       klaidingi aliarmai pašalinti tikslinant taisykles (bendriniai žodžiai „grybus / žoleles / prieskonius / mėsą“, priesagos,
       „kaip majonezas“, „grietinės tirštumo“, kepimo pupelės, „1 val. 20 min.“, „nuo 30 min. iki 2 val.“ ir kt.).
       Liko 0 radinių; 3 patikrinti rankiniu būdu ir aprašyti ataskaitoje. Testas: įterptos klaidos randamos ≥ 90 %.
-- [ ] Trečias sulyginimo ratas: 80 receptų pagal AUDITAS.md prioritetą (4 agentai, taupiai).
+- [x] Trečias sulyginimo ratas: 80 receptų pagal AUDITAS.md prioritetą (4 agentai, po 2 šaltinius, be pakartotinių
+      atidarymų): 76 sulyginti, 4 silpni (vienas šaltinis kitokio patiekalo, tas pats receptas dviejose svetainėse,
+      tinklaraščių platforma) nelaikomi sulygintais, bet jų pataisos pritaikytos. Iš viso su ≥2 šaltiniais – 391.
+      Svarbiausi pataisymai: obuolių sūris (cukraus per mažai), kepsniams ir žuviai iškepimo požymiai, plaukiojančios
+      salos ir citrininio keksio laikai, blanquette padažas, viskio padažo kiekiai, menkių bakalavas – mirkymas.
 - [x] Pirmas ekranas telefone: grįžusiam lankytojui – šaldytuvo santrauka viena eilute („🧊 Šaldytuve 5: … Keisti“),
       įžanga paslėpta (h1 lieka ekrano skaitytuvams), pirmi patiekalai ~330 px aukštyje; naujam lankytojui įžanga sutrumpinta.
-- [ ] Šaka suliejama į main.
+- [x] Šaka suliejama į main (fast-forward po žalių testų, po kiekvieno etapo).
