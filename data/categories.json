@@ -1,0 +1,54 @@
+[
+ {
+  "key": "sriubos",
+  "label": "Sriubos"
+ },
+ {
+  "key": "uzkandziai",
+  "label": "Užkandžiai"
+ },
+ {
+  "key": "salotos",
+  "label": "Salotos"
+ },
+ {
+  "key": "mesa",
+  "label": "Mėsos patiekalai"
+ },
+ {
+  "key": "paukstiena",
+  "label": "Paukštiena"
+ },
+ {
+  "key": "zuvis",
+  "label": "Žuvis ir jūros gėrybės"
+ },
+ {
+  "key": "makaronai",
+  "label": "Makaronai, pica ir ryžiai"
+ },
+ {
+  "key": "vegetariski",
+  "label": "Vegetariški patiekalai"
+ },
+ {
+  "key": "garnyrai",
+  "label": "Garnyrai"
+ },
+ {
+  "key": "pusryciai",
+  "label": "Pusryčiai"
+ },
+ {
+  "key": "desertai",
+  "label": "Desertai"
+ },
+ {
+  "key": "kepiniai",
+  "label": "Pyragai ir kepiniai"
+ },
+ {
+  "key": "gerimai",
+  "label": "Gėrimai"
+ }
+]

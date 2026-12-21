@@ -1,0 +1,11270 @@
+{
+ "saltibarsciai": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#e45d9c",
+   "#7bb661",
+   "#f4f0e6"
+  ],
+  "g": [
+   "dill",
+   "egg"
+  ]
+ },
+ "barsciai": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#b8263f",
+   "#e07b39",
+   "#f3ecd8"
+  ],
+  "g": [
+   "dollop",
+   "dill"
+  ],
+  "s": 1,
+  "bowl": "#8fa3b8"
+ },
+ "raugintu-kopustu-sriuba": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#e8d9a0",
+   "#c9b46a",
+   "#e08a3a"
+  ],
+  "g": [
+   "dollop",
+   "dill"
+  ],
+  "s": 1,
+  "bowl": "#a88a6a"
+ },
+ "vistienos-sultinys": {
+  "v": "bowl",
+  "t": "noodles",
+  "c": [
+   "#f2d36b",
+   "#f0d27a",
+   "#e8893a"
+  ],
+  "g": [
+   "dill"
+  ],
+  "s": 1
+ },
+ "baravyku-sriuba": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#d9c4a0",
+   "#7a5232",
+   "#f3ecd8"
+  ],
+  "g": [
+   "dill",
+   "dollop"
+  ],
+  "s": 1,
+  "bowl": "#7f8f6e"
+ },
+ "zirniu-sriuba": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#e3c14a",
+   "#a5552f",
+   "#e08a3a"
+  ],
+  "g": [
+   "herb",
+   "bread"
+  ],
+  "s": 1,
+  "bowl": "#6e8aa3"
+ },
+ "rugstyniu-sriuba": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#8fa646",
+   "#f0e6c4",
+   "#f6f1e1"
+  ],
+  "g": [
+   "egg",
+   "dollop"
+  ],
+  "s": 1
+ },
+ "agurkine-sriuba": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#e6d3a3",
+   "#7fa34a",
+   "#e08a3a"
+  ],
+  "g": [
+   "dill",
+   "dollop"
+  ],
+  "s": 1,
+  "bowl": "#9a8fb0"
+ },
+ "solianka": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#c9542e",
+   "#8a3a2a",
+   "#2e2a22"
+  ],
+  "g": [
+   "lemon",
+   "dollop",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#b07a5a"
+ },
+ "charco": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#c4502e",
+   "#f6f1e1",
+   "#6ea544"
+  ],
+  "g": [
+   "herb",
+   "nuts"
+  ],
+  "s": 1
+ },
+ "svogunu-sriuba": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#a0642e",
+   "#d9a45a",
+   "#f2d27a"
+  ],
+  "g": [
+   "cheese",
+   "bread"
+  ],
+  "s": 1,
+  "bowl": "#5f6f7f"
+ },
+ "minestrone": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#d0612f",
+   "#f0d27a",
+   "#7bb661"
+  ],
+  "g": [
+   "cheese",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#c9b48a"
+ },
+ "gaspacas": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#d9442e",
+   "#7bb661",
+   "#f3e0c0"
+  ],
+  "g": [
+   "herb",
+   "bread"
+  ],
+  "bowl": "#d8d0c0"
+ },
+ "pomidoru-sriuba": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#d64a2c",
+   "#e8a080",
+   "#f3ecd8"
+  ],
+  "g": [
+   "cream",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#7f9aa8"
+ },
+ "moliugu-sriuba": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#ec8a2a",
+   "#f3ecd8",
+   "#5a7a3a"
+  ],
+  "g": [
+   "cream",
+   "nuts"
+  ],
+  "s": 1,
+  "bowl": "#5f7f6f"
+ },
+ "brokoliu-sriuba": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#6e9a3a",
+   "#f3ecd8",
+   "#4a7a2a"
+  ],
+  "g": [
+   "cream",
+   "cheese"
+  ],
+  "s": 1,
+  "bowl": "#b8a88a"
+ },
+ "poru-bulviu-sriuba": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#ece3c0",
+   "#8fb860",
+   "#6ea544"
+  ],
+  "g": [
+   "herb",
+   "bread"
+  ],
+  "s": 1,
+  "bowl": "#8a7a9a"
+ },
+ "tom-yum": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#e8602a",
+   "#f08a5d",
+   "#7bb661"
+  ],
+  "g": [
+   "chili",
+   "herb",
+   "lemon"
+  ],
+  "s": 1,
+  "bowl": "#4a6a6a"
+ },
+ "tom-kha-gai": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#f2e6c2",
+   "#f5f0e0",
+   "#7bb661"
+  ],
+  "g": [
+   "herb",
+   "chili",
+   "lemon"
+  ],
+  "s": 1,
+  "bowl": "#a8b8a0"
+ },
+ "pho-bo": {
+  "v": "bowl",
+  "t": "noodles",
+  "c": [
+   "#c9874a",
+   "#f5eedc",
+   "#7a3a2a"
+  ],
+  "g": [
+   "herb",
+   "lemon",
+   "chili"
+  ],
+  "s": 1,
+  "bowl": "#3f5f7f"
+ },
+ "ramenas": {
+  "v": "bowl",
+  "t": "noodles",
+  "c": [
+   "#d9a45a",
+   "#f0d27a",
+   "#5a8a3a"
+  ],
+  "g": [
+   "egg",
+   "onion"
+  ],
+  "s": 1,
+  "bowl": "#2f2f3a"
+ },
+ "miso-sriuba": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#c8a060",
+   "#f5f0e0",
+   "#3a5a2a"
+  ],
+  "g": [
+   "onion"
+  ],
+  "s": 1,
+  "bowl": "#8a3a2a"
+ },
+ "lesiu-sriuba": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#e0782a",
+   "#f3ecd8",
+   "#6ea544"
+  ],
+  "g": [
+   "lemon",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#5a6a8a"
+ },
+ "gulaso-sriuba": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#a8381f",
+   "#d99a45",
+   "#e8893a"
+  ],
+  "g": [
+   "dollop",
+   "bread"
+  ],
+  "s": 1,
+  "bowl": "#c9b090"
+ },
+ "zuviene": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#efe0b0",
+   "#f3ecd8",
+   "#e8893a"
+  ],
+  "g": [
+   "dill",
+   "lemon"
+  ],
+  "s": 1,
+  "bowl": "#6f8fa8"
+ },
+ "lohikeitto": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#f3e8cf",
+   "#f08a5d",
+   "#6ea544"
+  ],
+  "g": [
+   "dill"
+  ],
+  "s": 1,
+  "bowl": "#3f6f8f"
+ },
+ "moliusku-sriuba": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#f2ead2",
+   "#d9c49a",
+   "#c9a06a"
+  ],
+  "g": [
+   "herb",
+   "bread"
+  ],
+  "s": 1,
+  "bowl": "#8fa0a8"
+ },
+ "bujabesas": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#d9602a",
+   "#f08a5d",
+   "#f5e6b0"
+  ],
+  "g": [
+   "bread",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#2f5f8f"
+ },
+ "avgolemono": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#f2dc7a",
+   "#f6f1e1",
+   "#6ea544"
+  ],
+  "g": [
+   "lemon",
+   "dill"
+  ],
+  "s": 1,
+  "bowl": "#a0b0c0"
+ },
+ "harira": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#b5562c",
+   "#e0b070",
+   "#5a8a3a"
+  ],
+  "g": [
+   "lemon",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#8a6a4a"
+ },
+ "laksa": {
+  "v": "bowl",
+  "t": "noodles",
+  "c": [
+   "#e8862a",
+   "#f5edd0",
+   "#d9442e"
+  ],
+  "g": [
+   "egg",
+   "chili",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#5a7a5a"
+ },
+ "frikadeliu-sriuba": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#efe2b0",
+   "#a87a50",
+   "#e8893a"
+  ],
+  "g": [
+   "dill"
+  ],
+  "s": 1,
+  "bowl": "#b0a0c0"
+ },
+ "pupeliu-sriuba": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#c98a5a",
+   "#f0e6d0",
+   "#7a3a2a"
+  ],
+  "g": [
+   "herb",
+   "bread"
+  ],
+  "s": 1,
+  "bowl": "#9a8a6a"
+ },
+ "tortiliju-sriuba": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#c8452a",
+   "#f0c050",
+   "#6ea544"
+  ],
+  "g": [
+   "cheese",
+   "chili",
+   "dollop"
+  ],
+  "s": 1,
+  "bowl": "#e0a040"
+ },
+ "taratoras": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#f4f2e8",
+   "#8fc070",
+   "#6ea544"
+  ],
+  "g": [
+   "dill",
+   "nuts"
+  ],
+  "bowl": "#7a9ab0"
+ },
+ "zurekas": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#ece2c8",
+   "#c97a5a",
+   "#f6f1e1"
+  ],
+  "g": [
+   "egg",
+   "bread"
+  ],
+  "s": 1,
+  "bowl": "#a07a5a"
+ },
+ "sviezu-kopustu-sriuba": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#e8e2b0",
+   "#e07a3a",
+   "#6ea544"
+  ],
+  "g": [
+   "dill"
+  ],
+  "s": 1
+ },
+ "griku-sriuba-su-vistiena": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#e8c878",
+   "#8a5a3a",
+   "#e07a3a"
+  ],
+  "g": [
+   "dill"
+  ],
+  "s": 1,
+  "bowl": "#8a9a7a"
+ },
+ "pieniska-sriuba-su-makaronais": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#f6f1e6",
+   "#f0d27a",
+   "#f6e8c8"
+  ],
+  "s": 1,
+  "bowl": "#7a9acc"
+ },
+ "lenkiska-perliniu-kruopu-sriuba": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#e8d8a0",
+   "#e0d0a8",
+   "#e07a3a"
+  ],
+  "g": [
+   "dill"
+  ],
+  "s": 1,
+  "bowl": "#a07a5a"
+ },
+ "cesnaku-sriuba-cesnecka": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#f0d890",
+   "#e8c676",
+   "#d99a45"
+  ],
+  "g": [
+   "cheese",
+   "bread"
+  ],
+  "s": 1,
+  "bowl": "#6a5a4a"
+ },
+ "kulajda": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#f3ecd8",
+   "#c79a5c",
+   "#6ea544"
+  ],
+  "g": [
+   "egg",
+   "dill"
+  ],
+  "s": 1,
+  "bowl": "#5f7f9a"
+ },
+ "cekiska-bulviu-sriuba-bramboracka": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#d8b878",
+   "#8a6a4a",
+   "#e07a3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#9a6a4a"
+ },
+ "vengriska-zveju-sriuba-halaszle": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#d0402a",
+   "#f0e8d8",
+   "#d9442e"
+  ],
+  "g": [
+   "chili"
+  ],
+  "s": 1,
+  "bowl": "#f0e8d8"
+ },
+ "salta-vysniu-sriuba": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#a8203a",
+   "#f3ecd8",
+   "#6a1428"
+  ],
+  "g": [
+   "dollop",
+   "berries"
+  ],
+  "bowl": "#d8d0c8"
+ },
+ "sultinys-su-blyneliu-juostelemis": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#e8c060",
+   "#f0d890",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#c8a070"
+ },
+ "kepenu-kukuliu-sriuba": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#e0b050",
+   "#7a4a30",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#6a8a8a"
+ },
+ "vokiska-bulviu-sriuba-su-desrelemis": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#e8d090",
+   "#c06a50",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#7a6a8a"
+ },
+ "vokiska-lesiu-sriuba-su-desrelemis": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#8a6a3a",
+   "#c06a50",
+   "#e07a3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#b0905a"
+ },
+ "sultinys-su-manu-kukuliais": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#e8c060",
+   "#f3ecd8",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#4f6a8a"
+ },
+ "norvegiska-zuvies-sriuba": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#f3ecd8",
+   "#f08a5d",
+   "#e07a3a"
+  ],
+  "g": [
+   "dill"
+  ],
+  "s": 1,
+  "bowl": "#5a7a9a"
+ },
+ "latviska-rugines-duonos-sriuba": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#6a3a2a",
+   "#8a2a3a",
+   "#f3ecd8"
+  ],
+  "g": [
+   "cream"
+  ],
+  "bowl": "#c8b890"
+ },
+ "lenkiska-krapu-sriuba": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#e8e0a8",
+   "#6ea544",
+   "#e8c676"
+  ],
+  "g": [
+   "dill",
+   "dollop"
+  ],
+  "s": 1,
+  "bowl": "#9a7a6a"
+ },
+ "jaunu-burokeliu-sriuba-botvinka": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#c8406a",
+   "#5f9a3c",
+   "#f3ecd8"
+  ],
+  "g": [
+   "dollop",
+   "egg",
+   "dill"
+  ],
+  "s": 1,
+  "bowl": "#7a9a7a"
+ },
+ "suomiska-vasaros-darzoviu-sriuba": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#f3ecd8",
+   "#ef8a2a",
+   "#6ea544"
+  ],
+  "g": [
+   "dill"
+  ],
+  "s": 1,
+  "bowl": "#d0b060"
+ },
+ "lenkiska-ziediniu-kopustu-sriuba": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#f0e8c8",
+   "#f5f2e0",
+   "#e07a3a"
+  ],
+  "g": [
+   "dill"
+  ],
+  "s": 1,
+  "bowl": "#6a7a9a"
+ },
+ "svabiska-jautienos-sriuba-gaisburger-marsch": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#c89a50",
+   "#f0d27a",
+   "#8a4a30"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#8a6a4a"
+ },
+ "vengriska-paloc-sriuba": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#e8c890",
+   "#8a5a3a",
+   "#4f9a3a"
+  ],
+  "g": [
+   "dollop",
+   "dill"
+  ],
+  "s": 1,
+  "bowl": "#a04a3a"
+ },
+ "ribolita": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#8a6a3a",
+   "#3f5a2a",
+   "#e8d8b0"
+  ],
+  "g": [
+   "bread",
+   "cheese"
+  ],
+  "s": 1,
+  "bowl": "#b0603a"
+ },
+ "straciatela": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#f0d070",
+   "#f8f0c8",
+   "#6ea544"
+  ],
+  "g": [
+   "cheese"
+  ],
+  "s": 1,
+  "bowl": "#5f8a7a"
+ },
+ "pasta-e-fagioli": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#b8603a",
+   "#f0d27a",
+   "#e8d8b8"
+  ],
+  "g": [
+   "cheese",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#d8c8a0"
+ },
+ "pappa-al-pomodoro": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#c8402c",
+   "#e8b878",
+   "#4f8f3a"
+  ],
+  "g": [
+   "herb",
+   "bread"
+  ],
+  "s": 1,
+  "bowl": "#6a7a8a"
+ },
+ "potage-crecy": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#ef8a2a",
+   "#f3ecd8",
+   "#6ea544"
+  ],
+  "g": [
+   "cream",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#4f6a8a"
+ },
+ "pievagrybiu-kremine-sriuba": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#c8b090",
+   "#8a6a4a",
+   "#f3ecd8"
+  ],
+  "g": [
+   "cream",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#7a8a7a"
+ },
+ "kreveciu-biskas": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#e88a5a",
+   "#f08a5d",
+   "#f3ecd8"
+  ],
+  "g": [
+   "cream",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#3f5a7a"
+ },
+ "sopa-de-ajo": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#c86a3a",
+   "#e8b878",
+   "#f6e8a0"
+  ],
+  "g": [
+   "egg",
+   "bread"
+  ],
+  "s": 1,
+  "bowl": "#9a5a3a"
+ },
+ "caldo-gallego": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#e8d8a8",
+   "#4f7a3a",
+   "#c84a3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#8a8a8a"
+ },
+ "caldo-verde": {
+  "v": "bowl",
+  "t": "creamy",
+  "p": "slice",
+  "n": 4,
+  "c": [
+   "#e8dca8",
+   "#3f7a2a",
+   "#b8402a"
+  ],
+  "s": 1,
+  "bowl": "#5f7f9a"
+ },
+ "revitija": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#e0c080",
+   "#e0b870",
+   "#f2d33c"
+  ],
+  "g": [
+   "lemon",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#d8c8a0"
+ },
+ "vaterzojus": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#f0e2b8",
+   "#e07a3a",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#6a6a8a"
+ },
+ "zirneliu-ir-metu-sriuba": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#7ab84a",
+   "#f3ecd8",
+   "#4f9a3a"
+  ],
+  "g": [
+   "mint",
+   "cream"
+  ],
+  "s": 1,
+  "bowl": "#d8d0c0"
+ },
+ "skotiska-avienos-sriuba": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#d8c088",
+   "#e07a3a",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#5a6a4a"
+ },
+ "cock-a-leekie": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#e8d890",
+   "#7aa84a",
+   "#4a2a3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#9a8a6a"
+ },
+ "pastarnoku-ir-obuoliu-sriuba": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#f0e2b8",
+   "#e8d8a0",
+   "#c83a3a"
+  ],
+  "g": [
+   "cream",
+   "nuts"
+  ],
+  "s": 1,
+  "bowl": "#7a5a8a"
+ },
+ "airiska-juros-gerybiu-sriuba": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#f3ecd8",
+   "#f08a5d",
+   "#e8c676"
+  ],
+  "g": [
+   "herb",
+   "bread"
+  ],
+  "s": 1,
+  "bowl": "#3f6a6a"
+ },
+ "groningeno-garstyciu-sriuba": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#e8c84a",
+   "#b8603a",
+   "#f3ecd8"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#5a5a6a"
+ },
+ "trinta-ziediniu-kopustu-sriuba": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#f3ecd8",
+   "#f5f2e0",
+   "#d99a45"
+  ],
+  "g": [
+   "nuts",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#8a6a5a"
+ },
+ "trinta-cukiniju-sriuba": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#a8c86a",
+   "#f3ecd8",
+   "#4f8f3a"
+  ],
+  "g": [
+   "cream",
+   "cheese"
+  ],
+  "s": 1,
+  "bowl": "#c8a070"
+ },
+ "kremine-spinatu-sriuba": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#4f8a3a",
+   "#f3ecd8",
+   "#f6e8a0"
+  ],
+  "g": [
+   "cream",
+   "egg"
+  ],
+  "s": 1,
+  "bowl": "#d8d0c0"
+ },
+ "keptu-papriku-ir-pomidoru-sriuba": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#d8502e",
+   "#f3ecd8",
+   "#4f8f3a"
+  ],
+  "g": [
+   "cream",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#5f6f5f"
+ },
+ "kremine-salieru-sriuba": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#e8e2c0",
+   "#c8d890",
+   "#8a7a5a"
+  ],
+  "g": [
+   "cream",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#8a5a4a"
+ },
+ "kepta-duona": {
+  "v": "board",
+  "p": "square",
+  "n": 7,
+  "c": [
+   "#c98a45",
+   "#f2d27a",
+   "#f3ecd8"
+  ],
+  "g": [
+   "sauce",
+   "cheese"
+  ],
+  "s": 1
+ },
+ "marinuota-silke": {
+  "v": "plate",
+  "p": "fillet",
+  "n": 3,
+  "c": [
+   "#c9c3b5",
+   "#f3ecd8",
+   "#b06a9a"
+  ],
+  "g": [
+   "onion",
+   "dill"
+  ],
+  "bowl": "#3f5f7f"
+ },
+ "brusketa": {
+  "v": "board",
+  "p": "square",
+  "n": 4,
+  "c": [
+   "#d9442e",
+   "#d9a45a",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ]
+ },
+ "humusas": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#e8d3a0",
+   "#d9a45a",
+   "#c9542e"
+  ],
+  "g": [
+   "sauce",
+   "herb"
+  ],
+  "bowl": "#c9b090"
+ },
+ "gvakamole": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#9ac04a",
+   "#d9442e",
+   "#f0d27a"
+  ],
+  "g": [
+   "lemon",
+   "chili"
+  ],
+  "bowl": "#4a4a4a"
+ },
+ "tzatziki": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#f2f0e6",
+   "#8fc070",
+   "#6ea544"
+  ],
+  "g": [
+   "dill",
+   "sauce"
+  ],
+  "bowl": "#5f8fb0"
+ },
+ "baba-ganusas": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#c9ae80",
+   "#8a6a4a",
+   "#d9442e"
+  ],
+  "g": [
+   "sauce",
+   "herb"
+  ],
+  "bowl": "#8a9a6a"
+ },
+ "falafeliai": {
+  "v": "plate",
+  "p": "ball",
+  "n": 6,
+  "c": [
+   "#8a6a30",
+   "#f2f0e6",
+   "#6ea544"
+  ],
+  "g": [
+   "sauce",
+   "herb"
+  ]
+ },
+ "pavasariniai-suktinukai": {
+  "v": "plate",
+  "p": "roll",
+  "n": 4,
+  "c": [
+   "#e0a850",
+   "#c9542e",
+   "#d9442e"
+  ],
+  "g": [
+   "sauce",
+   "chili"
+  ]
+ },
+ "sviezi-suktinukai": {
+  "v": "plate",
+  "p": "roll",
+  "n": 3,
+  "c": [
+   "#f2eee0",
+   "#f08a5d",
+   "#7bb661"
+  ],
+  "g": [
+   "herb",
+   "sauce"
+  ],
+  "bowl": "#7f9a8a"
+ },
+ "gyoza": {
+  "v": "plate",
+  "p": "crescent",
+  "n": 5,
+  "c": [
+   "#e8d4a8",
+   "#c98a45",
+   "#5a3a28"
+  ],
+  "g": [
+   "sauce",
+   "onion"
+  ],
+  "bowl": "#2f3f5f"
+ },
+ "samosos": {
+  "v": "plate",
+  "p": "triangle",
+  "n": 3,
+  "c": [
+   "#d9a045",
+   "#c98a45",
+   "#6ea544"
+  ],
+  "g": [
+   "sauce",
+   "herb"
+  ]
+ },
+ "empanados": {
+  "v": "board",
+  "p": "crescent",
+  "n": 3,
+  "c": [
+   "#d99a45",
+   "#c98a45",
+   "#d9442e"
+  ],
+  "g": [
+   "sauce"
+  ]
+ },
+ "arancini": {
+  "v": "plate",
+  "p": "ball",
+  "n": 3,
+  "c": [
+   "#c98a3a",
+   "#f0d27a",
+   "#d9442e"
+  ],
+  "g": [
+   "sauce",
+   "herb"
+  ],
+  "s": 1
+ },
+ "kroketai": {
+  "v": "plate",
+  "p": "oval",
+  "n": 5,
+  "c": [
+   "#d9a045",
+   "#f3ecd8",
+   "#6ea544"
+  ],
+  "g": [
+   "herb",
+   "dollop"
+  ],
+  "s": 1
+ },
+ "patatas-bravas": {
+  "v": "plate",
+  "p": "cube",
+  "n": 8,
+  "c": [
+   "#e0b050",
+   "#d9602a",
+   "#f3ecd8"
+  ],
+  "g": [
+   "sauce",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#b0603a"
+ },
+ "ispaniska-tortilija": {
+  "v": "pie",
+  "t": "plain",
+  "p": "triangle",
+  "n": 1,
+  "c": [
+   "#f0c860",
+   "#d9a045"
+  ],
+  "g": [
+   "herb"
+  ]
+ },
+ "svogunu-ziedai": {
+  "v": "plate",
+  "p": "slice",
+  "n": 6,
+  "c": [
+   "#d9a045",
+   "#c98a45",
+   "#d9442e"
+  ],
+  "g": [
+   "sauce"
+  ],
+  "s": 1
+ },
+ "buffalo-sparneliai": {
+  "v": "plate",
+  "p": "drumstick",
+  "n": 5,
+  "c": [
+   "#d4552a",
+   "#e8a080",
+   "#f3ecd8"
+  ],
+  "g": [
+   "sauce",
+   "herb"
+  ],
+  "s": 1
+ },
+ "mocarelos-lazdeles": {
+  "v": "plate",
+  "p": "oval",
+  "n": 5,
+  "c": [
+   "#d99a45",
+   "#f3ecd8",
+   "#d9442e"
+  ],
+  "g": [
+   "sauce"
+  ],
+  "s": 1,
+  "bowl": "#8a3a2a"
+ },
+ "nachos": {
+  "v": "plate",
+  "p": "triangle",
+  "n": 8,
+  "c": [
+   "#f0c050",
+   "#f2a020",
+   "#6ea544"
+  ],
+  "g": [
+   "cheese",
+   "chili",
+   "dollop"
+  ]
+ },
+ "kesadilija": {
+  "v": "board",
+  "p": "triangle",
+  "n": 3,
+  "c": [
+   "#e8b860",
+   "#f2c040",
+   "#d9442e"
+  ],
+  "g": [
+   "dollop",
+   "herb"
+  ],
+  "s": 1
+ },
+ "idaryti-kiausiniai": {
+  "v": "plate",
+  "p": "oval",
+  "n": 6,
+  "c": [
+   "#f2c63c",
+   "#f6f1e1",
+   "#c9542e"
+  ],
+  "g": [
+   "dill"
+  ]
+ },
+ "idaryti-pievagrybiai": {
+  "v": "plate",
+  "p": "ball",
+  "n": 6,
+  "c": [
+   "#c4ad94",
+   "#f0d27a",
+   "#6ea544"
+  ],
+  "g": [
+   "cheese",
+   "herb"
+  ],
+  "s": 1
+ },
+ "krevetes-su-cesnaku": {
+  "v": "skillet",
+  "p": "crescent",
+  "n": 8,
+  "c": [
+   "#f08a5d",
+   "#f0d27a",
+   "#d9442e"
+  ],
+  "g": [
+   "herb",
+   "chili",
+   "lemon"
+  ],
+  "s": 1
+ },
+ "jautienos-tartaras": {
+  "v": "plate",
+  "p": "patty",
+  "n": 1,
+  "c": [
+   "#b52a2a",
+   "#f2c63c",
+   "#6ea544"
+  ],
+  "g": [
+   "egg",
+   "onion",
+   "herb"
+  ]
+ },
+ "karpacas": {
+  "v": "plate",
+  "p": "slice",
+  "n": 7,
+  "c": [
+   "#c8384a",
+   "#7bb661",
+   "#f3ecd8"
+  ],
+  "g": [
+   "cheese",
+   "herb",
+   "sauce"
+  ]
+ },
+ "kibinai": {
+  "v": "board",
+  "p": "crescent",
+  "n": 3,
+  "c": [
+   "#d9a045",
+   "#c98a45",
+   "#6a4a3a"
+  ]
+ },
+ "ceburekai": {
+  "v": "plate",
+  "p": "crescent",
+  "n": 2,
+  "c": [
+   "#e0b050",
+   "#c98a45",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "chacapuri": {
+  "v": "board",
+  "p": "leaf",
+  "n": 1,
+  "c": [
+   "#f2c040",
+   "#d9a045",
+   "#f6f1e1"
+  ],
+  "g": [
+   "egg"
+  ],
+  "s": 1
+ },
+ "spanakopita": {
+  "v": "board",
+  "p": "triangle",
+  "n": 4,
+  "c": [
+   "#e0b060",
+   "#4a7a3a",
+   "#f6f1e1"
+  ]
+ },
+ "dolma": {
+  "v": "plate",
+  "p": "roll",
+  "n": 7,
+  "c": [
+   "#5a6a2a",
+   "#6e7a3a",
+   "#f3ecd8"
+  ],
+  "g": [
+   "lemon",
+   "dollop"
+  ]
+ },
+ "vistienos-kepeneliu-pastetas": {
+  "v": "board",
+  "p": "slice",
+  "n": 4,
+  "c": [
+   "#b88a6a",
+   "#d8a868",
+   "#b0283a"
+  ],
+  "g": [
+   "berries",
+   "herb"
+  ]
+ },
+ "saltiena": {
+  "v": "plate",
+  "p": "square",
+  "n": 3,
+  "c": [
+   "#d8b070",
+   "#c89a7a",
+   "#e07a3a"
+  ],
+  "g": [
+   "herb",
+   "lemon"
+  ]
+ },
+ "rukytos-skumbres-uztepele": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#e8d8b8",
+   "#c8904a",
+   "#6ea544"
+  ],
+  "g": [
+   "dill",
+   "bread"
+  ],
+  "bowl": "#5f7f9a"
+ },
+ "forsmakas": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#d8c8b0",
+   "#e8e0a0",
+   "#6ea544"
+  ],
+  "g": [
+   "onion",
+   "bread"
+  ],
+  "bowl": "#8a9a7a"
+ },
+ "sumustiniai-su-sprotais": {
+  "v": "board",
+  "p": "square",
+  "n": 3,
+  "c": [
+   "#a8642a",
+   "#d9a050",
+   "#6ea544"
+  ],
+  "g": [
+   "egg",
+   "dill"
+  ]
+ },
+ "skagen-skrebuciai": {
+  "v": "board",
+  "p": "square",
+  "n": 3,
+  "c": [
+   "#f0a8a0",
+   "#d9a050",
+   "#6ea544"
+  ],
+  "g": [
+   "dill",
+   "lemon"
+  ]
+ },
+ "smalecas": {
+  "v": "jar",
+  "t": "bits",
+  "c": [
+   "#f3ecd8",
+   "#c8803a",
+   "#d9a050"
+  ],
+  "g": [
+   "bread"
+  ]
+ },
+ "obatzda": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#f0b060",
+   "#f3ecd8",
+   "#e07a3a"
+  ],
+  "g": [
+   "onion",
+   "bread"
+  ],
+  "bowl": "#4f6a8a"
+ },
+ "liptaueris": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#f0a070",
+   "#f3ecd8",
+   "#d9442e"
+  ],
+  "g": [
+   "chili",
+   "bread"
+  ],
+  "bowl": "#c8b890"
+ },
+ "lasisos-tartaras": {
+  "v": "plate",
+  "p": "ball",
+  "n": 1,
+  "c": [
+   "#f08a5d",
+   "#f08a5d",
+   "#6ea544"
+  ],
+  "g": [
+   "dill",
+   "lemon"
+  ]
+ },
+ "marinuoti-grybai": {
+  "v": "jar",
+  "t": "bits",
+  "c": [
+   "#a8703a",
+   "#e8c890",
+   "#6ea544"
+  ],
+  "g": [
+   "dill"
+  ]
+ },
+ "kanapes-su-rukyta-lasisa": {
+  "v": "board",
+  "p": "square",
+  "n": 6,
+  "c": [
+   "#f08a5d",
+   "#d9a050",
+   "#f3ecd8"
+  ],
+  "g": [
+   "dill",
+   "dollop"
+  ]
+ },
+ "kumpio-suktinukai-su-suriu": {
+  "v": "plate",
+  "p": "roll",
+  "n": 5,
+  "c": [
+   "#e8a0a0",
+   "#f3ecd8",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ]
+ },
+ "cekiskos-marinuotos-desreles": {
+  "v": "jar",
+  "t": "bits",
+  "c": [
+   "#c08060",
+   "#f0e8c0",
+   "#8e3a6b"
+  ],
+  "g": [
+   "onion"
+  ]
+ },
+ "naminis-varskes-suris": {
+  "v": "board",
+  "p": "blob",
+  "n": 1,
+  "c": [
+   "#f6efcf",
+   "#e8d890",
+   "#6a5a3a"
+  ],
+  "g": [
+   "herb",
+   "bread"
+  ]
+ },
+ "ajvaras": {
+  "v": "jar",
+  "t": "plain",
+  "c": [
+   "#c8402a",
+   "#d8602e",
+   "#e8a040"
+  ]
+ },
+ "kastinys": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#f6efd8",
+   "#f3ecd8",
+   "#6ea544"
+  ],
+  "g": [
+   "herb",
+   "bread"
+  ],
+  "bowl": "#7a6a5a"
+ },
+ "mazai-sudyti-agurkai": {
+  "v": "jar",
+  "t": "bits",
+  "c": [
+   "#7aa84a",
+   "#a8c870",
+   "#4f8f3a"
+  ],
+  "g": [
+   "dill"
+  ]
+ },
+ "kiaulienos-kepenu-pastetas": {
+  "v": "loaf",
+  "n": 0,
+  "c": [
+   "#a87050",
+   "#c89070",
+   "#8a5a3a"
+  ],
+  "g": [
+   "herb"
+  ]
+ },
+ "burokeliu-uzkandis-su-cesnaku": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#b8305e",
+   "#e45d9c",
+   "#8a6a4a"
+  ],
+  "g": [
+   "nuts"
+  ],
+  "bowl": "#d8d0c0"
+ },
+ "chorizo-raudonajame-vyne": {
+  "v": "skillet",
+  "p": "slice",
+  "n": 8,
+  "c": [
+   "#b8402a",
+   "#7a1e2a",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#9a5a3a"
+ },
+ "kumpio-kroketai": {
+  "v": "plate",
+  "p": "oval",
+  "n": 5,
+  "c": [
+   "#d99a45",
+   "#f3ecd8",
+   "#e8c676"
+  ],
+  "g": [
+   "lemon"
+  ],
+  "s": 1
+ },
+ "cesnakiniai-pievagrybiai": {
+  "v": "skillet",
+  "p": "ball",
+  "n": 7,
+  "c": [
+   "#c8a070",
+   "#8a6a4a",
+   "#4f8f3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#b0603a"
+ },
+ "albondigas": {
+  "v": "dish",
+  "p": "ball",
+  "n": 6,
+  "c": [
+   "#c8402c",
+   "#9a5a3a",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#b0603a"
+ },
+ "pinchos-morunos": {
+  "v": "plate",
+  "p": "cube",
+  "n": 6,
+  "c": [
+   "#b86a30",
+   "#e8c676",
+   "#d9442e"
+  ],
+  "g": [
+   "lemon",
+   "herb"
+  ],
+  "s": 1
+ },
+ "kepti-baklazanai-su-medumi": {
+  "v": "plate",
+  "p": "slice",
+  "n": 6,
+  "c": [
+   "#d99a45",
+   "#5a3a5a",
+   "#b86a20"
+  ],
+  "g": [
+   "sauce"
+  ],
+  "s": 1
+ },
+ "kepta-feta-su-medumi": {
+  "v": "plate",
+  "p": "square",
+  "n": 1,
+  "c": [
+   "#f5f0e0",
+   "#e8b040",
+   "#e8a020"
+  ],
+  "g": [
+   "sauce",
+   "herb"
+  ],
+  "s": 1
+ },
+ "krostiniai-su-vistienos-kepenelemis": {
+  "v": "board",
+  "p": "slice",
+  "n": 4,
+  "c": [
+   "#8a5a3a",
+   "#d9a050",
+   "#4f8f3a"
+  ],
+  "g": [
+   "herb"
+  ]
+ },
+ "mozzarella-in-carrozza": {
+  "v": "plate",
+  "p": "triangle",
+  "n": 4,
+  "c": [
+   "#d99a45",
+   "#f5f2ea",
+   "#c8402c"
+  ],
+  "g": [
+   "sauce"
+  ],
+  "s": 1
+ },
+ "idarytos-alyvuoges-allascolana": {
+  "v": "plate",
+  "p": "ball",
+  "n": 8,
+  "c": [
+   "#c8903a",
+   "#6a7a3a",
+   "#f2d33c"
+  ],
+  "g": [
+   "lemon"
+  ],
+  "s": 1
+ },
+ "frico": {
+  "v": "skillet",
+  "t": "crumb",
+  "c": [
+   "#e0a840",
+   "#e8c676",
+   "#b86a2a"
+  ],
+  "s": 1
+ },
+ "gougeres": {
+  "v": "board",
+  "p": "bun",
+  "n": 6,
+  "c": [
+   "#e0a850",
+   "#d99a45",
+   "#f0d27a"
+  ],
+  "g": [
+   "cheese"
+  ]
+ },
+ "sveicariskas-surio-fondiu": {
+  "v": "skillet",
+  "t": "creamy",
+  "c": [
+   "#f2d880",
+   "#e8c060",
+   "#d9a050"
+  ],
+  "g": [
+   "bread"
+  ],
+  "s": 1,
+  "bowl": "#a8302a"
+ },
+ "orkaiteje-keptas-kamamberas": {
+  "v": "board",
+  "p": "blob",
+  "n": 1,
+  "c": [
+   "#f5ecd0",
+   "#e0c890",
+   "#4f8f3a"
+  ],
+  "g": [
+   "herb",
+   "bread",
+   "berries"
+  ],
+  "s": 1
+ },
+ "skotiski-kiausiniai": {
+  "v": "plate",
+  "p": "slice",
+  "n": 4,
+  "c": [
+   "#b8703a",
+   "#f6d24a",
+   "#f3ecd8"
+  ],
+  "g": [
+   "egg",
+   "herb"
+  ]
+ },
+ "mesos-vyniotiniai-sluoksniuotoje-tesloje": {
+  "v": "board",
+  "p": "roll",
+  "n": 6,
+  "c": [
+   "#e0a850",
+   "#9a5a3a",
+   "#e8c676"
+  ],
+  "g": [
+   "sauce"
+  ]
+ },
+ "desreles-sonineje": {
+  "v": "board",
+  "p": "roll",
+  "n": 7,
+  "c": [
+   "#a8402a",
+   "#e8a060",
+   "#d98a30"
+  ],
+  "g": [
+   "sauce"
+  ],
+  "s": 1
+ },
+ "bitterballen": {
+  "v": "plate",
+  "p": "ball",
+  "n": 6,
+  "c": [
+   "#c87a30",
+   "#e8c84a",
+   "#a86a2a"
+  ],
+  "g": [
+   "sauce"
+  ],
+  "s": 1
+ },
+ "tesloje-keptos-sparagines-pupeles": {
+  "v": "plate",
+  "p": "oval",
+  "n": 7,
+  "c": [
+   "#e8c070",
+   "#6ea544",
+   "#f3ecd8"
+  ],
+  "g": [
+   "sauce",
+   "lemon"
+  ]
+ },
+ "panzerotti": {
+  "v": "board",
+  "p": "crescent",
+  "n": 3,
+  "c": [
+   "#e0a850",
+   "#d9442e",
+   "#f5f2ea"
+  ],
+  "g": [
+   "sauce"
+  ],
+  "s": 1
+ },
+ "balta-misraine": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#f3ecd8",
+   "#e8893a",
+   "#7bb661"
+  ],
+  "g": [
+   "egg",
+   "dill"
+  ],
+  "bowl": "#b06a6a"
+ },
+ "silke-pataluose": {
+  "v": "cake",
+  "n": 5,
+  "c": [
+   "#c84068",
+   "#f3ecd8",
+   "#9a2a50"
+  ],
+  "g": [
+   "egg"
+  ],
+  "drip": false
+ },
+ "vinegretas": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#b8263f",
+   "#e8893a",
+   "#7bb661"
+  ],
+  "g": [
+   "dill"
+  ],
+  "bowl": "#7a8a9a"
+ },
+ "cezario-salotos": {
+  "v": "plate",
+  "t": "leaves",
+  "p": "slice",
+  "n": 4,
+  "c": [
+   "#8fc060",
+   "#d9a045",
+   "#f3ecd8"
+  ],
+  "g": [
+   "cheese",
+   "bread"
+  ]
+ },
+ "graikiskos-salotos": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#d9442e",
+   "#f6f6f0",
+   "#4a7a2a"
+  ],
+  "g": [
+   "cheese",
+   "onion",
+   "herb"
+  ],
+  "bowl": "#3f6fa8"
+ },
+ "caprese": {
+  "v": "plate",
+  "p": "slice",
+  "n": 6,
+  "c": [
+   "#d9442e",
+   "#f6f4ec",
+   "#4a8a3a"
+  ],
+  "g": [
+   "cheese",
+   "herb",
+   "sauce"
+  ]
+ },
+ "nicos-salotos": {
+  "v": "plate",
+  "t": "leaves",
+  "p": "wedge",
+  "n": 4,
+  "c": [
+   "#7bb661",
+   "#c9a05a",
+   "#3a3a2a"
+  ],
+  "g": [
+   "egg",
+   "herb"
+  ]
+ },
+ "valdorfo-salotos": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#e8e0b0",
+   "#c8d870",
+   "#d9442e"
+  ],
+  "g": [
+   "nuts",
+   "herb"
+  ],
+  "bowl": "#9ab07a"
+ },
+ "kobo-salotos": {
+  "v": "plate",
+  "t": "leaves",
+  "p": "cube",
+  "n": 8,
+  "c": [
+   "#7bb661",
+   "#d9442e",
+   "#f2c63c"
+  ],
+  "g": [
+   "egg",
+   "cheese"
+  ]
+ },
+ "tabule": {
+  "v": "bowl",
+  "t": "grains",
+  "c": [
+   "#5a9a3a",
+   "#f0e0b0",
+   "#d9442e"
+  ],
+  "g": [
+   "lemon",
+   "mint"
+  ],
+  "bowl": "#c9a070"
+ },
+ "fatusas": {
+  "v": "bowl",
+  "t": "leaves",
+  "c": [
+   "#7bb661",
+   "#d9442e",
+   "#d9a045"
+  ],
+  "g": [
+   "bread",
+   "mint",
+   "lemon"
+  ],
+  "bowl": "#a06a4a"
+ },
+ "kopustu-salotos": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#d8e8a8",
+   "#e8893a",
+   "#6ea544"
+  ],
+  "g": [
+   "dill"
+  ],
+  "bowl": "#6a8aa0"
+ },
+ "bulviu-salotos": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#efd9a0",
+   "#a5552f",
+   "#7bb661"
+  ],
+  "g": [
+   "onion",
+   "herb"
+  ],
+  "bowl": "#8a8a6a"
+ },
+ "panzanella": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#d9442e",
+   "#d9a045",
+   "#4a8a3a"
+  ],
+  "g": [
+   "herb",
+   "onion"
+  ],
+  "bowl": "#e0d0b0"
+ },
+ "sopu-salotos": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#d9442e",
+   "#8fc070",
+   "#f6f6f0"
+  ],
+  "g": [
+   "cheese"
+  ],
+  "bowl": "#4a7aa8"
+ },
+ "som-tam": {
+  "v": "plate",
+  "t": "noodles",
+  "c": [
+   "#b8d070",
+   "#e8893a",
+   "#d9442e"
+  ],
+  "g": [
+   "chili",
+   "nuts",
+   "lemon"
+  ]
+ },
+ "krabu-misraine": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#f3ecd8",
+   "#e8584a",
+   "#f2c63c"
+  ],
+  "g": [
+   "dill",
+   "egg"
+  ],
+  "bowl": "#a0b8c8"
+ },
+ "morkos-korejietiskai": {
+  "v": "bowl",
+  "t": "noodles",
+  "c": [
+   "#ec7a2a",
+   "#f09040",
+   "#6ea544"
+  ],
+  "g": [
+   "chili",
+   "herb"
+  ],
+  "bowl": "#5a5a6a"
+ },
+ "burokeliu-salotos": {
+  "v": "plate",
+  "t": "leaves",
+  "p": "cube",
+  "n": 7,
+  "c": [
+   "#9a2040",
+   "#7bb661",
+   "#f6f4ec"
+  ],
+  "g": [
+   "cheese",
+   "nuts"
+  ]
+ },
+ "agurku-salotos": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#a8d080",
+   "#f3ecd8",
+   "#6ea544"
+  ],
+  "g": [
+   "dill",
+   "dollop"
+  ],
+  "bowl": "#b0a0c8"
+ },
+ "tuno-salotos": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#d9b890",
+   "#7bb661",
+   "#d9442e"
+  ],
+  "g": [
+   "egg",
+   "onion"
+  ],
+  "bowl": "#6f8f9f"
+ },
+ "makaronu-salotos": {
+  "v": "bowl",
+  "t": "noodles",
+  "c": [
+   "#f0d27a",
+   "#d9442e",
+   "#7bb661"
+  ],
+  "g": [
+   "herb",
+   "cheese"
+  ],
+  "bowl": "#d0a060"
+ },
+ "kynvos-salotos": {
+  "v": "bowl",
+  "t": "grains",
+  "c": [
+   "#ede0c0",
+   "#d9442e",
+   "#7bb661"
+  ],
+  "g": [
+   "herb",
+   "lemon"
+  ],
+  "bowl": "#7a9a7a"
+ },
+ "spinatu-salotos": {
+  "v": "plate",
+  "t": "leaves",
+  "p": "slice",
+  "n": 5,
+  "c": [
+   "#4a8a3a",
+   "#d9304a",
+   "#f6f4ec"
+  ],
+  "g": [
+   "nuts",
+   "cheese"
+  ]
+ },
+ "arbuzu-salotos": {
+  "v": "plate",
+  "p": "cube",
+  "n": 9,
+  "c": [
+   "#e8445a",
+   "#f6f6f0",
+   "#6ea544"
+  ],
+  "g": [
+   "mint",
+   "cheese"
+  ]
+ },
+ "mimoza": {
+  "v": "cake",
+  "n": 4,
+  "c": [
+   "#f2d24a",
+   "#f3ecd8",
+   "#f2c63c"
+  ],
+  "g": [
+   "dill"
+  ],
+  "drip": false
+ },
+ "raudonuju-kopustu-salotos-su-obuoliais": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#8e3a6b",
+   "#e8e0a0",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "bowl": "#c8c0a8"
+ },
+ "raugintu-kopustu-salotos": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#e6dca0",
+   "#e07a3a",
+   "#6ea544"
+  ],
+  "g": [
+   "onion",
+   "herb"
+  ],
+  "bowl": "#6a7a5a"
+ },
+ "sillsallad": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#c43a6e",
+   "#e8a8b8",
+   "#6ea544"
+  ],
+  "g": [
+   "dollop",
+   "dill",
+   "egg"
+  ],
+  "bowl": "#5f7f9a"
+ },
+ "silkes-salotos-su-grietine-ir-obuoliais": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#f0e8d8",
+   "#9aa8b0",
+   "#6ea544"
+  ],
+  "g": [
+   "dill",
+   "onion"
+  ],
+  "bowl": "#4f6a8a"
+ },
+ "ridikeliu-salotos-su-grietine": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#e85a7a",
+   "#f3ecd8",
+   "#6ea544"
+  ],
+  "g": [
+   "dollop",
+   "dill"
+  ],
+  "bowl": "#a8b8a0"
+ },
+ "wurstsalat": {
+  "v": "plate",
+  "t": "chunks",
+  "p": "slice",
+  "n": 6,
+  "c": [
+   "#e8a090",
+   "#f2d890",
+   "#6ea544"
+  ],
+  "g": [
+   "onion",
+   "herb"
+  ]
+ },
+ "morku-ir-obuoliu-salotos": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#ef8a2a",
+   "#e8e0a0",
+   "#c83a3a"
+  ],
+  "g": [
+   "nuts"
+  ],
+  "bowl": "#7a9a6a"
+ },
+ "vistienos-salotos-su-ananasais": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#f3ecd8",
+   "#f2d34a",
+   "#6ea544"
+  ],
+  "g": [
+   "cheese",
+   "herb"
+  ],
+  "bowl": "#d0a050"
+ },
+ "salotos-su-kirieskais-ir-pupelemis": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#a83a2a",
+   "#d9a050",
+   "#f2d34a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "bowl": "#6a6a7a"
+ },
+ "gyros-salotos": {
+  "v": "glass",
+  "t": "layers",
+  "c": [
+   "#c88a4a",
+   "#e8e0a0",
+   "#d9442e"
+  ],
+  "g": [
+   "herb"
+  ],
+  "straw": false
+ },
+ "kiausiniu-salotos": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#f6e8a0",
+   "#f3ecd8",
+   "#6ea544"
+  ],
+  "g": [
+   "egg",
+   "dill"
+  ],
+  "bowl": "#8aaacc"
+ },
+ "rukytos-skumbres-salotos": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#c8904a",
+   "#f3ecd8",
+   "#6ea544"
+  ],
+  "g": [
+   "egg",
+   "dill"
+  ],
+  "bowl": "#9a8a6a"
+ },
+ "pekino-kopustu-salotos-su-kumpiu": {
+  "v": "bowl",
+  "t": "leaves",
+  "c": [
+   "#d8e8a0",
+   "#e8a0a0",
+   "#f2d34a"
+  ],
+  "g": [
+   "dill"
+  ],
+  "bowl": "#c8a080"
+ },
+ "tifani-salotos": {
+  "v": "plate",
+  "t": "chunks",
+  "p": "ball",
+  "n": 6,
+  "c": [
+   "#f3ecd8",
+   "#6aa04a",
+   "#e8d070"
+  ],
+  "g": [
+   "nuts",
+   "cheese"
+  ]
+ },
+ "surio-salotos-su-morkomis-ir-cesnaku": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#f2d34a",
+   "#ef8a2a",
+   "#f3ecd8"
+  ],
+  "g": [
+   "herb"
+  ],
+  "bowl": "#6a8a9a"
+ },
+ "kalmaru-salotos": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#f0ead8",
+   "#f6e8a0",
+   "#6ea544"
+  ],
+  "g": [
+   "egg",
+   "dill"
+  ],
+  "bowl": "#4f7a9a"
+ },
+ "brokoliu-salotos": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#4f8f3a",
+   "#f3ecd8",
+   "#8a7a5a"
+  ],
+  "g": [
+   "egg",
+   "nuts"
+  ],
+  "bowl": "#b8a080"
+ },
+ "prancuziskos-lesiu-salotos": {
+  "v": "bowl",
+  "t": "grains",
+  "c": [
+   "#5a5a3a",
+   "#e07a3a",
+   "#6ea544"
+  ],
+  "g": [
+   "onion",
+   "herb"
+  ],
+  "bowl": "#a0583c"
+ },
+ "lioniskos-salotos": {
+  "v": "plate",
+  "t": "leaves",
+  "p": "square",
+  "n": 5,
+  "c": [
+   "#c8d870",
+   "#b8603a",
+   "#f2c23a"
+  ],
+  "g": [
+   "egg"
+  ]
+ },
+ "siltos-salotos-su-ozkos-suriu": {
+  "v": "plate",
+  "t": "leaves",
+  "p": "slice",
+  "n": 3,
+  "c": [
+   "#f5f2ea",
+   "#5f9a3c",
+   "#d99a45"
+  ],
+  "g": [
+   "nuts",
+   "sauce"
+  ]
+ },
+ "siltos-salotos-su-vistienos-kepenelemis": {
+  "v": "plate",
+  "t": "leaves",
+  "p": "blob",
+  "n": 5,
+  "c": [
+   "#6a3a2a",
+   "#5f9a3c",
+   "#e8a040"
+  ],
+  "g": [
+   "sauce"
+  ],
+  "s": 1
+ },
+ "kuskuso-salotos": {
+  "v": "bowl",
+  "t": "grains",
+  "c": [
+   "#e8d090",
+   "#d9442e",
+   "#6ea544"
+  ],
+  "g": [
+   "mint",
+   "lemon"
+  ],
+  "bowl": "#5f8a7a"
+ },
+ "italiskos-ryziu-salotos": {
+  "v": "bowl",
+  "t": "grains",
+  "c": [
+   "#f6f1e1",
+   "#d9442e",
+   "#4f8f3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "bowl": "#c8402c"
+ },
+ "perliniu-kruopu-salotos": {
+  "v": "bowl",
+  "t": "grains",
+  "c": [
+   "#e0d0a8",
+   "#e85a7a",
+   "#6ea544"
+  ],
+  "g": [
+   "dill"
+  ],
+  "bowl": "#7a6a5a"
+ },
+ "avinzirniu-salotos": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#e0b870",
+   "#d9442e",
+   "#6ea544"
+  ],
+  "g": [
+   "herb",
+   "lemon"
+  ],
+  "bowl": "#d0b890"
+ },
+ "rukolos-salotos-su-parmezanu": {
+  "v": "plate",
+  "t": "leaves",
+  "c": [
+   "#4f8f3a",
+   "#4f8f3a",
+   "#e8d8a0"
+  ],
+  "g": [
+   "cheese",
+   "lemon"
+  ]
+ },
+ "sicilietiskos-apelsinu-salotos": {
+  "v": "plate",
+  "p": "slice",
+  "n": 6,
+  "c": [
+   "#f08a2a",
+   "#7a3a6a",
+   "#3a3a2a"
+  ],
+  "g": [
+   "onion",
+   "mint"
+  ]
+ },
+ "pipirana": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#d9442e",
+   "#6ea544",
+   "#e8c84a"
+  ],
+  "g": [
+   "onion"
+  ],
+  "bowl": "#4f6a8a"
+ },
+ "keptu-papriku-salotos": {
+  "v": "plate",
+  "p": "leaf",
+  "n": 6,
+  "c": [
+   "#c8302a",
+   "#e8a030",
+   "#6ea544"
+  ],
+  "g": [
+   "herb",
+   "sauce"
+  ]
+ },
+ "siltos-moliugu-salotos-su-feta": {
+  "v": "plate",
+  "t": "leaves",
+  "p": "wedge",
+  "n": 5,
+  "c": [
+   "#ef8a2a",
+   "#5f9a3c",
+   "#f5f2ea"
+  ],
+  "g": [
+   "cheese",
+   "nuts"
+  ]
+ },
+ "kriausiu-ir-pelesinio-surio-salotos": {
+  "v": "plate",
+  "t": "leaves",
+  "p": "wedge",
+  "n": 4,
+  "c": [
+   "#e8dc9a",
+   "#6aa04a",
+   "#c8c0a8"
+  ],
+  "g": [
+   "nuts",
+   "sauce"
+  ]
+ },
+ "siltos-jautienos-salotos-su-rukola": {
+  "v": "plate",
+  "t": "leaves",
+  "p": "slice",
+  "n": 5,
+  "c": [
+   "#a8524a",
+   "#4f8f3a",
+   "#d9442e"
+  ],
+  "g": [
+   "cheese"
+  ],
+  "s": 1
+ },
+ "siltos-salotos-su-pievagrybiais-ir-sonine": {
+  "v": "plate",
+  "t": "leaves",
+  "p": "slice",
+  "n": 5,
+  "c": [
+   "#a88060",
+   "#6aa04a",
+   "#b8603a"
+  ],
+  "g": [
+   "sauce"
+  ],
+  "s": 1
+ },
+ "sparaginiu-pupeliu-salotos": {
+  "v": "plate",
+  "t": "chunks",
+  "c": [
+   "#5f9a3c",
+   "#5f9a3c",
+   "#e8d0a0"
+  ],
+  "g": [
+   "nuts",
+   "lemon"
+  ]
+ },
+ "italiskos-juros-gerybiu-salotos": {
+  "v": "plate",
+  "t": "chunks",
+  "p": "slice",
+  "n": 6,
+  "c": [
+   "#f0a888",
+   "#f0e8d8",
+   "#4f8f3a"
+  ],
+  "g": [
+   "lemon",
+   "herb"
+  ]
+ },
+ "cepelinai": {
+  "v": "plate",
+  "p": "oval",
+  "n": 2,
+  "c": [
+   "#d8c59a",
+   "#f3ead8",
+   "#b35a2a"
+  ],
+  "g": [
+   "dollop",
+   "onion"
+  ],
+  "s": 1
+ },
+ "balandeliai": {
+  "v": "dish",
+  "t": "plain",
+  "p": "roll",
+  "n": 6,
+  "c": [
+   "#c8d090",
+   "#d9442e",
+   "#f3ecd8"
+  ],
+  "g": [
+   "dollop",
+   "dill"
+  ],
+  "s": 1
+ },
+ "maltinukai": {
+  "v": "plate",
+  "t": "creamy",
+  "p": "patty",
+  "n": 2,
+  "c": [
+   "#9a5a36",
+   "#f0d890",
+   "#6ea544"
+  ],
+  "g": [
+   "dill"
+  ],
+  "s": 1
+ },
+ "karbonadas": {
+  "v": "plate",
+  "t": "creamy",
+  "p": "steak",
+  "n": 1,
+  "c": [
+   "#c98a45",
+   "#f0d890",
+   "#6ea544"
+  ],
+  "g": [
+   "lemon",
+   "herb"
+  ],
+  "s": 1
+ },
+ "vienos-snicelis": {
+  "v": "plate",
+  "p": "steak",
+  "n": 1,
+  "c": [
+   "#e0b050",
+   "#c98a45",
+   "#f2e27a"
+  ],
+  "g": [
+   "lemon",
+   "herb"
+  ]
+ },
+ "saslykai": {
+  "v": "board",
+  "p": "cube",
+  "n": 8,
+  "c": [
+   "#a8582e",
+   "#7a3a1e",
+   "#f3ecd8"
+  ],
+  "g": [
+   "onion",
+   "herb"
+  ],
+  "s": 1
+ },
+ "kiaulienos-karka": {
+  "v": "board",
+  "p": "drumstick",
+  "n": 1,
+  "c": [
+   "#a8582a",
+   "#d9a045",
+   "#6ea544"
+  ],
+  "g": [
+   "herb",
+   "sauce"
+  ],
+  "s": 1
+ },
+ "bbq-sonkauliai": {
+  "v": "board",
+  "p": "square",
+  "n": 5,
+  "c": [
+   "#7a2e1a",
+   "#a8401e",
+   "#5a1e10"
+  ],
+  "g": [
+   "sauce",
+   "onion"
+  ],
+  "s": 1
+ },
+ "befstrogenas": {
+  "v": "plate",
+  "t": "noodles",
+  "p": "blob",
+  "n": 6,
+  "c": [
+   "#a8603a",
+   "#f0d27a",
+   "#6ea544"
+  ],
+  "g": [
+   "dollop",
+   "herb"
+  ],
+  "s": 1
+ },
+ "guliasas": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#9a2e1a",
+   "#c84a2a",
+   "#f3ecd8"
+  ],
+  "g": [
+   "dollop",
+   "bread"
+  ],
+  "s": 1,
+  "bowl": "#d9c09a"
+ },
+ "jautiena-burgundiskai": {
+  "v": "dish",
+  "t": "chunks",
+  "c": [
+   "#5a2a20",
+   "#8a3a2a",
+   "#e8893a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#3f3f5f"
+ },
+ "jautienos-didkepsnis": {
+  "v": "board",
+  "p": "steak",
+  "n": 1,
+  "c": [
+   "#7a3a22",
+   "#c8384a",
+   "#6ea544"
+  ],
+  "g": [
+   "herb",
+   "sauce"
+  ],
+  "s": 1
+ },
+ "velingtono-jautiena": {
+  "v": "loaf",
+  "n": 3,
+  "c": [
+   "#d9a045",
+   "#b52a3a",
+   "#5a3a20"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "mesainis": {
+  "v": "board",
+  "p": "bun",
+  "n": 1,
+  "c": [
+   "#d9a050",
+   "#7a3a22",
+   "#7bb661"
+  ],
+  "g": [
+   "cheese",
+   "onion"
+  ]
+ },
+ "cili-con-carne": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#a8301e",
+   "#7a2a1e",
+   "#f0c050"
+  ],
+  "g": [
+   "dollop",
+   "cheese",
+   "chili"
+  ],
+  "s": 1,
+  "bowl": "#c96a3a"
+ },
+ "musaka": {
+  "v": "dish",
+  "t": "crumb",
+  "c": [
+   "#e8c070",
+   "#6a3a5a",
+   "#a8401e"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#3f6f9f"
+ },
+ "svediski-kukuliai": {
+  "v": "plate",
+  "t": "creamy",
+  "p": "ball",
+  "n": 6,
+  "c": [
+   "#8a5a36",
+   "#e8d0a0",
+   "#b8264a"
+  ],
+  "g": [
+   "berries",
+   "herb"
+  ],
+  "s": 1
+ },
+ "avienos-sonkauliukai": {
+  "v": "board",
+  "p": "drumstick",
+  "n": 4,
+  "c": [
+   "#9a4a2a",
+   "#d9a045",
+   "#5a8a3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "plovas": {
+  "v": "skillet",
+  "t": "grains",
+  "c": [
+   "#e9b34f",
+   "#a5552f",
+   "#ef8a2a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "jautienos-tacos": {
+  "v": "board",
+  "p": "crescent",
+  "n": 3,
+  "c": [
+   "#f0d080",
+   "#8a3a22",
+   "#7bb661"
+  ],
+  "g": [
+   "onion",
+   "herb",
+   "lemon"
+  ]
+ },
+ "burrito": {
+  "v": "plate",
+  "p": "roll",
+  "n": 2,
+  "c": [
+   "#ecdaa8",
+   "#a85a30",
+   "#7bb661"
+  ],
+  "g": [
+   "dollop",
+   "sauce"
+  ]
+ },
+ "plesyta-kiauliena": {
+  "v": "board",
+  "p": "bun",
+  "n": 2,
+  "c": [
+   "#a8603a",
+   "#d9a050",
+   "#7bb661"
+  ],
+  "g": [
+   "sauce",
+   "onion"
+  ]
+ },
+ "saldziarugste-kiauliena": {
+  "v": "plate",
+  "t": "grains",
+  "p": "cube",
+  "n": 8,
+  "c": [
+   "#e0702a",
+   "#f6f1e1",
+   "#7bb661"
+  ],
+  "g": [
+   "onion"
+  ],
+  "s": 1
+ },
+ "bulgogi": {
+  "v": "plate",
+  "t": "grains",
+  "p": "blob",
+  "n": 7,
+  "c": [
+   "#7a3a20",
+   "#f6f1e1",
+   "#5a8a3a"
+  ],
+  "g": [
+   "onion",
+   "nuts"
+  ],
+  "s": 1,
+  "bowl": "#2f2f3f"
+ },
+ "tonkatsu": {
+  "v": "plate",
+  "p": "slice",
+  "n": 5,
+  "c": [
+   "#d99a45",
+   "#c8e0a0",
+   "#5a3a20"
+  ],
+  "g": [
+   "sauce",
+   "lemon"
+  ],
+  "s": 1
+ },
+ "liulia-kebabai": {
+  "v": "board",
+  "p": "oval",
+  "n": 3,
+  "c": [
+   "#8a4a2a",
+   "#e8d4a0",
+   "#7bb661"
+  ],
+  "g": [
+   "onion",
+   "herb"
+  ],
+  "s": 1
+ },
+ "suvlakis": {
+  "v": "plate",
+  "p": "cube",
+  "n": 8,
+  "c": [
+   "#c07a40",
+   "#f2f0e6",
+   "#d9442e"
+  ],
+  "g": [
+   "sauce",
+   "lemon",
+   "onion"
+  ],
+  "s": 1
+ },
+ "bigosas": {
+  "v": "skillet",
+  "t": "chunks",
+  "c": [
+   "#c8a85a",
+   "#8a3a22",
+   "#a8582e"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "airiskas-troskinys": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#b8784a",
+   "#e8893a",
+   "#6ea544"
+  ],
+  "g": [
+   "herb",
+   "bread"
+  ],
+  "s": 1,
+  "bowl": "#5a7a5a"
+ },
+ "piemenu-pyragas": {
+  "v": "dish",
+  "t": "crumb",
+  "c": [
+   "#f0d080",
+   "#d9a045",
+   "#8a4a2a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#b06a4a"
+ },
+ "ossobuco": {
+  "v": "plate",
+  "t": "creamy",
+  "p": "slice",
+  "n": 1,
+  "c": [
+   "#8a3a22",
+   "#f2d27a",
+   "#d9442e"
+  ],
+  "g": [
+   "herb",
+   "lemon"
+  ],
+  "s": 1
+ },
+ "vedarai": {
+  "v": "board",
+  "p": "oval",
+  "n": 2,
+  "c": [
+   "#b87a40",
+   "#e0b050",
+   "#f3ecd8"
+  ],
+  "g": [
+   "dollop",
+   "onion"
+  ],
+  "s": 1
+ },
+ "kugelis": {
+  "v": "dish",
+  "t": "crumb",
+  "p": "square",
+  "n": 4,
+  "c": [
+   "#d9a045",
+   "#c98a45",
+   "#f3ecd8"
+  ],
+  "g": [
+   "dollop",
+   "onion"
+  ],
+  "s": 1
+ },
+ "zemaiciu-blynai": {
+  "v": "plate",
+  "p": "patty",
+  "n": 3,
+  "c": [
+   "#e0a850",
+   "#8a4a2a",
+   "#f3ecd8"
+  ],
+  "g": [
+   "dollop",
+   "dill"
+  ],
+  "s": 1
+ },
+ "koldunai": {
+  "v": "plate",
+  "p": "crescent",
+  "n": 8,
+  "c": [
+   "#f3e6c8",
+   "#e8d4b0",
+   "#a8603a"
+  ],
+  "g": [
+   "dollop",
+   "dill",
+   "onion"
+  ],
+  "s": 1
+ },
+ "netikras-zuikis": {
+  "v": "loaf",
+  "n": 0,
+  "c": [
+   "#9a5a36",
+   "#c8884a",
+   "#f2c63c"
+  ],
+  "g": [
+   "egg",
+   "herb"
+  ],
+  "s": 1
+ },
+ "bavariskas-kiaulienos-kepsnys": {
+  "v": "plate",
+  "p": "slice",
+  "n": 3,
+  "c": [
+   "#b8743f",
+   "#f1e4c4",
+   "#7a3f1e"
+  ],
+  "g": [
+   "sauce",
+   "herb"
+  ],
+  "s": 1
+ },
+ "medziotojo-snicelis": {
+  "v": "plate",
+  "p": "steak",
+  "n": 1,
+  "c": [
+   "#d99a45",
+   "#c79a5c",
+   "#6b3f22"
+  ],
+  "g": [
+   "sauce",
+   "herb"
+  ],
+  "s": 1
+ },
+ "kiaulienos-isspjova-su-voveraitemis": {
+  "v": "plate",
+  "t": "creamy",
+  "p": "slice",
+  "n": 4,
+  "c": [
+   "#c98a5a",
+   "#e8b44a",
+   "#e8a93a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "kiaulienos-ritinys-su-slyvomis": {
+  "v": "plate",
+  "p": "slice",
+  "n": 3,
+  "c": [
+   "#c48552",
+   "#4a2a3a",
+   "#f3ecd8"
+  ],
+  "g": [
+   "herb",
+   "sauce"
+  ],
+  "s": 1
+ },
+ "kiauliena-alentezo-stiliumi": {
+  "v": "skillet",
+  "t": "chunks",
+  "c": [
+   "#c2703a",
+   "#e2c08a",
+   "#6ea544"
+  ],
+  "g": [
+   "herb",
+   "lemon"
+  ],
+  "s": 1,
+  "bowl": "#8a6a4a"
+ },
+ "moraviskas-zvirblis": {
+  "v": "plate",
+  "t": "chunks",
+  "p": "slice",
+  "n": 3,
+  "c": [
+   "#b06a38",
+   "#e6dca0",
+   "#f1e4c4"
+  ],
+  "g": [
+   "sauce"
+  ],
+  "s": 1
+ },
+ "segedo-guliasas": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#c85a35",
+   "#e6dca0",
+   "#f3ecd8"
+  ],
+  "g": [
+   "dollop"
+  ],
+  "s": 1,
+  "bowl": "#9b6b4e"
+ },
+ "kepta-sonine-su-petrazoliu-padazu": {
+  "v": "plate",
+  "t": "creamy",
+  "p": "square",
+  "n": 4,
+  "c": [
+   "#c0703f",
+   "#f0e7c8",
+   "#4f8f3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "daniskas-kiaulienos-kepsnys": {
+  "v": "plate",
+  "p": "slice",
+  "n": 3,
+  "c": [
+   "#d8a050",
+   "#8e3a6b",
+   "#7a3f1e"
+  ],
+  "g": [
+   "sauce"
+  ],
+  "s": 1
+ },
+ "kiaulienos-isspjova-su-viskiu": {
+  "v": "skillet",
+  "p": "slice",
+  "n": 5,
+  "c": [
+   "#b8703f",
+   "#8a4a24",
+   "#f2e6c8"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "kiauliena-pomidoru-padaze-ispaniskai": {
+  "v": "skillet",
+  "t": "chunks",
+  "c": [
+   "#c8402c",
+   "#a86a40",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#a0583c"
+ },
+ "rojoes": {
+  "v": "dish",
+  "t": "chunks",
+  "c": [
+   "#a8562e",
+   "#e8c676",
+   "#d9442e"
+  ],
+  "g": [
+   "lemon",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#8e5a3c"
+ },
+ "bifanos": {
+  "v": "board",
+  "p": "bun",
+  "n": 2,
+  "c": [
+   "#e3b878",
+   "#a8623a",
+   "#e8c34a"
+  ],
+  "g": [
+   "sauce"
+  ]
+ },
+ "stirijos-kiauliena-su-saknimis": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#e9d8b0",
+   "#e07a3a",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#6f8a7a"
+ },
+ "svediskas-blynas-su-sonine": {
+  "v": "dish",
+  "t": "crumb",
+  "c": [
+   "#f0cf7a",
+   "#b8603a",
+   "#c83a4a"
+  ],
+  "g": [
+   "berries"
+  ],
+  "s": 1,
+  "bowl": "#5f7f9a"
+ },
+ "svediskas-pyttipanna": {
+  "v": "skillet",
+  "t": "chunks",
+  "c": [
+   "#d9a050",
+   "#a8623a",
+   "#f6d24a"
+  ],
+  "g": [
+   "egg",
+   "herb"
+  ],
+  "s": 1
+ },
+ "sonkauliai-su-raugintais-kopustais": {
+  "v": "skillet",
+  "t": "chunks",
+  "p": "square",
+  "n": 3,
+  "c": [
+   "#e6dca0",
+   "#9a5233",
+   "#6b3f22"
+  ],
+  "s": 1,
+  "bowl": "#7a6a5a"
+ },
+ "sprandine-alaus-padaze": {
+  "v": "plate",
+  "t": "creamy",
+  "p": "steak",
+  "n": 2,
+  "c": [
+   "#a8623a",
+   "#8a4a24",
+   "#e9c46a"
+  ],
+  "g": [
+   "onion",
+   "herb"
+  ],
+  "s": 1
+ },
+ "kiaulienos-nugarine-su-obuoliais": {
+  "v": "plate",
+  "p": "slice",
+  "n": 4,
+  "c": [
+   "#c48552",
+   "#e8d39a",
+   "#d9a54a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "danu-bulviu-kose-su-sonine": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#f2e2b0",
+   "#b8603a",
+   "#d99a45"
+  ],
+  "g": [
+   "onion",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#b89a6a"
+ },
+ "vokiski-jautienos-vyniotiniai": {
+  "v": "plate",
+  "p": "roll",
+  "n": 2,
+  "c": [
+   "#7a4428",
+   "#6b3a24",
+   "#e8dcb0"
+  ],
+  "g": [
+   "sauce",
+   "herb"
+  ],
+  "s": 1
+ },
+ "marinuotas-jautienos-kepsnys": {
+  "v": "plate",
+  "p": "slice",
+  "n": 4,
+  "c": [
+   "#8a4a30",
+   "#f1e4c4",
+   "#5a2e1a"
+  ],
+  "g": [
+   "sauce"
+  ],
+  "s": 1
+ },
+ "flamandiskas-jautienos-troskinys": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#6e3420",
+   "#5a2a18",
+   "#d99a45"
+  ],
+  "g": [
+   "herb",
+   "bread"
+  ],
+  "s": 1,
+  "bowl": "#5b6b7a"
+ },
+ "provanso-jautienos-troskinys": {
+  "v": "dish",
+  "t": "chunks",
+  "c": [
+   "#7a2e2a",
+   "#e07a3a",
+   "#4f6a3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#b0603a"
+ },
+ "versiena-saltimbocca": {
+  "v": "plate",
+  "p": "fillet",
+  "n": 3,
+  "c": [
+   "#d9b080",
+   "#c97a7a",
+   "#7a9a5a"
+  ],
+  "g": [
+   "herb",
+   "sauce"
+  ],
+  "s": 1
+ },
+ "vitello-tonnato": {
+  "v": "plate",
+  "p": "slice",
+  "n": 5,
+  "c": [
+   "#e8d2c0",
+   "#efe3c2",
+   "#5a6a2a"
+  ],
+  "g": [
+   "sauce",
+   "lemon"
+  ]
+ },
+ "versienos-piccata": {
+  "v": "plate",
+  "p": "fillet",
+  "n": 3,
+  "c": [
+   "#e0b070",
+   "#f0e2a8",
+   "#f2d33c"
+  ],
+  "g": [
+   "lemon",
+   "herb"
+  ],
+  "s": 1
+ },
+ "jautienos-tagliata": {
+  "v": "plate",
+  "t": "leaves",
+  "p": "slice",
+  "n": 5,
+  "c": [
+   "#b8524a",
+   "#5f9a3c",
+   "#e8dcb0"
+  ],
+  "g": [
+   "cheese"
+  ]
+ },
+ "kepta-jautiena-su-jorksyro-pudingais": {
+  "v": "plate",
+  "p": "bun",
+  "n": 3,
+  "c": [
+   "#a8524a",
+   "#d9a050",
+   "#7a3f1e"
+  ],
+  "g": [
+   "sauce"
+  ],
+  "s": 1
+ },
+ "jautienos-ir-alaus-pyragas": {
+  "v": "pie",
+  "c": [
+   "#d99a45",
+   "#b8803a",
+   "#8a4a24"
+  ],
+  "s": 1,
+  "lattice": true
+ },
+ "versienos-paprikasas": {
+  "v": "plate",
+  "t": "creamy",
+  "p": "blob",
+  "n": 5,
+  "c": [
+   "#e07a4a",
+   "#f3e0a0",
+   "#f3ecd8"
+  ],
+  "g": [
+   "dollop"
+  ],
+  "s": 1
+ },
+ "tafelspitz": {
+  "v": "plate",
+  "p": "slice",
+  "n": 4,
+  "c": [
+   "#c8a080",
+   "#f0eadc",
+   "#e8dcb0"
+  ],
+  "g": [
+   "dollop",
+   "herb"
+  ],
+  "s": 1
+ },
+ "zwiebelrostbraten": {
+  "v": "plate",
+  "p": "steak",
+  "n": 1,
+  "c": [
+   "#8a4a30",
+   "#6b3a24",
+   "#c8873e"
+  ],
+  "g": [
+   "onion",
+   "sauce"
+  ],
+  "s": 1
+ },
+ "kalops": {
+  "v": "dish",
+  "t": "chunks",
+  "c": [
+   "#6e3420",
+   "#e07a3a",
+   "#8e3a6b"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#7a8a9a"
+ },
+ "biff-a-la-lindstrom": {
+  "v": "plate",
+  "p": "patty",
+  "n": 3,
+  "c": [
+   "#9a4a40",
+   "#8e3a6b",
+   "#6ea544"
+  ],
+  "g": [
+   "egg",
+   "herb"
+  ],
+  "s": 1
+ },
+ "musti-jautienos-kepsniai": {
+  "v": "skillet",
+  "p": "steak",
+  "n": 3,
+  "c": [
+   "#8a4a30",
+   "#d9a050",
+   "#e8c676"
+  ],
+  "g": [
+   "onion"
+  ],
+  "s": 1
+ },
+ "troskinta-jautiena-su-slyvomis": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#5e2a1c",
+   "#3a1e28",
+   "#e07a3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#a08050"
+ },
+ "steak-au-poivre": {
+  "v": "plate",
+  "p": "steak",
+  "n": 1,
+  "c": [
+   "#8a3a2a",
+   "#e8c080",
+   "#3a2a20"
+  ],
+  "g": [
+   "sauce"
+  ],
+  "s": 1
+ },
+ "blanquette-de-veau": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#f3ecd8",
+   "#e8d6b0",
+   "#e07a3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#5f7f6a"
+ },
+ "kornvalio-pyrageliai": {
+  "v": "board",
+  "p": "crescent",
+  "n": 2,
+  "c": [
+   "#d9a050",
+   "#b8803a",
+   "#e8c676"
+  ]
+ },
+ "kepenys-berlyniskai": {
+  "v": "plate",
+  "t": "creamy",
+  "p": "steak",
+  "n": 2,
+  "c": [
+   "#6a3a2a",
+   "#e8d39a",
+   "#f2e2b0"
+  ],
+  "g": [
+   "onion"
+  ],
+  "s": 1
+ },
+ "kepenu-blynai": {
+  "v": "plate",
+  "p": "patty",
+  "n": 5,
+  "c": [
+   "#7a4430",
+   "#f3ecd8",
+   "#e45d9c"
+  ],
+  "g": [
+   "dollop"
+  ],
+  "s": 1
+ },
+ "kepta-erienos-koja": {
+  "v": "plate",
+  "p": "slice",
+  "n": 4,
+  "c": [
+   "#9a5a3a",
+   "#d9a050",
+   "#4f8f3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "erienos-navarinas": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#8a4a30",
+   "#e07a3a",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#9a7a5a"
+ },
+ "kleftiko": {
+  "v": "dish",
+  "t": "chunks",
+  "c": [
+   "#b06a3a",
+   "#e8c676",
+   "#d9442e"
+  ],
+  "g": [
+   "lemon",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#c8b890"
+ },
+ "kasule": {
+  "v": "dish",
+  "t": "crumb",
+  "p": "slice",
+  "n": 4,
+  "c": [
+   "#c8945a",
+   "#f0dcb0",
+   "#8a3a2a"
+  ],
+  "s": 1,
+  "bowl": "#a0583c"
+ },
+ "farikal": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#e8e2b8",
+   "#b07a5a",
+   "#3a3a3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#4f6a8a"
+ },
+ "pastitsio": {
+  "v": "dish",
+  "t": "crumb",
+  "c": [
+   "#e8c070",
+   "#d9b050",
+   "#a8523a"
+  ],
+  "g": [
+   "cheese"
+  ],
+  "s": 1,
+  "bowl": "#6a7a8a"
+ },
+ "cevapciciai": {
+  "v": "plate",
+  "p": "oval",
+  "n": 6,
+  "c": [
+   "#8a4a30",
+   "#f3ecd8",
+   "#c8402c"
+  ],
+  "g": [
+   "onion",
+   "sauce"
+  ],
+  "s": 1
+ },
+ "karaliauciaus-kukuliai": {
+  "v": "plate",
+  "t": "creamy",
+  "p": "ball",
+  "n": 4,
+  "c": [
+   "#e8d6b0",
+   "#f2e6c8",
+   "#6a7a3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "desreles-tesloje": {
+  "v": "dish",
+  "t": "crumb",
+  "p": "oval",
+  "n": 4,
+  "c": [
+   "#e0a850",
+   "#8a4a30",
+   "#6b3f22"
+  ],
+  "s": 1,
+  "bowl": "#9a6a4a"
+ },
+ "desreles-su-bulviu-kose": {
+  "v": "plate",
+  "t": "creamy",
+  "p": "oval",
+  "n": 3,
+  "c": [
+   "#a8603a",
+   "#f2e2b0",
+   "#7a3f1e"
+  ],
+  "g": [
+   "sauce",
+   "onion"
+  ],
+  "s": 1
+ },
+ "currywurst": {
+  "v": "plate",
+  "p": "slice",
+  "n": 7,
+  "c": [
+   "#b86a3a",
+   "#e8c676",
+   "#c8402c"
+  ],
+  "g": [
+   "sauce",
+   "chili"
+  ],
+  "s": 1
+ },
+ "desreles-su-lesiais": {
+  "v": "skillet",
+  "t": "grains",
+  "p": "oval",
+  "n": 3,
+  "c": [
+   "#6a5a3a",
+   "#b8603a",
+   "#4f8f3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "boerenkool-stamppot": {
+  "v": "bowl",
+  "t": "creamy",
+  "p": "slice",
+  "n": 4,
+  "c": [
+   "#c8cc8a",
+   "#9a4a30",
+   "#4f7a3a"
+  ],
+  "s": 1,
+  "bowl": "#8a9aaa"
+ },
+ "lankasyro-apkepas": {
+  "v": "dish",
+  "t": "crumb",
+  "p": "slice",
+  "n": 7,
+  "c": [
+   "#e0b060",
+   "#6e3420",
+   "#b8803a"
+  ],
+  "s": 1,
+  "bowl": "#5f6f7f"
+ },
+ "juvecis": {
+  "v": "dish",
+  "t": "grains",
+  "c": [
+   "#d9442e",
+   "#f0d27a",
+   "#8a4a30"
+  ],
+  "g": [
+   "cheese",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#b07a4a"
+ },
+ "provanso-idarytos-darzoves": {
+  "v": "dish",
+  "p": "ball",
+  "n": 5,
+  "c": [
+   "#d9442e",
+   "#6ea544",
+   "#e8a040"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#d8c8a0"
+ },
+ "baeckeoffe": {
+  "v": "dish",
+  "t": "chunks",
+  "c": [
+   "#e8c676",
+   "#a8603a",
+   "#e07a3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#9a5a3a"
+ },
+ "bosniskas-puodas": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#c8703a",
+   "#6ea544",
+   "#e8c676"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#7a5a4a"
+ },
+ "kijevo-kotletas": {
+  "v": "plate",
+  "t": "creamy",
+  "p": "oval",
+  "n": 1,
+  "c": [
+   "#e0a045",
+   "#f0e0a0",
+   "#6ea544"
+  ],
+  "g": [
+   "herb",
+   "sauce"
+  ],
+  "s": 1
+ },
+ "kepta-vista": {
+  "v": "dish",
+  "t": "plain",
+  "p": "drumstick",
+  "n": 2,
+  "c": [
+   "#c8802e",
+   "#e8b060",
+   "#6ea544"
+  ],
+  "g": [
+   "lemon",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#5a5a5a"
+ },
+ "butter-chicken": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#e8782a",
+   "#f6f1e1",
+   "#f3ecd8"
+  ],
+  "g": [
+   "cream",
+   "herb",
+   "bread"
+  ],
+  "s": 1,
+  "bowl": "#2f5f5f"
+ },
+ "tikka-masala": {
+  "v": "plate",
+  "t": "grains",
+  "p": "cube",
+  "n": 7,
+  "c": [
+   "#d9502a",
+   "#f6f1e1",
+   "#f3ecd8"
+  ],
+  "g": [
+   "cream",
+   "herb"
+  ],
+  "s": 1
+ },
+ "tandoori-vistiena": {
+  "v": "plate",
+  "p": "drumstick",
+  "n": 3,
+  "c": [
+   "#c8381e",
+   "#f2f0e6",
+   "#7bb661"
+  ],
+  "g": [
+   "lemon",
+   "onion",
+   "herb"
+  ],
+  "s": 1
+ },
+ "vistiena-parmigiana": {
+  "v": "dish",
+  "t": "plain",
+  "p": "fillet",
+  "n": 2,
+  "c": [
+   "#d9442e",
+   "#f2d27a",
+   "#5a8a3a"
+  ],
+  "g": [
+   "cheese",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#a8a8a8"
+ },
+ "coq-au-vin": {
+  "v": "dish",
+  "t": "chunks",
+  "p": "drumstick",
+  "n": 3,
+  "c": [
+   "#6a2a30",
+   "#a8582e",
+   "#e8893a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#2f2f2f"
+ },
+ "teriyaki-vistiena": {
+  "v": "plate",
+  "t": "grains",
+  "p": "slice",
+  "n": 6,
+  "c": [
+   "#8a4a1e",
+   "#f6f1e1",
+   "#6ea544"
+  ],
+  "g": [
+   "nuts",
+   "onion"
+  ],
+  "s": 1
+ },
+ "kung-pao": {
+  "v": "skillet",
+  "t": "chunks",
+  "c": [
+   "#b84a20",
+   "#d9442e",
+   "#d9a060"
+  ],
+  "g": [
+   "nuts",
+   "chili",
+   "onion"
+  ],
+  "s": 1
+ },
+ "general-tso": {
+  "v": "plate",
+  "t": "grains",
+  "p": "blob",
+  "n": 7,
+  "c": [
+   "#b8401e",
+   "#f6f1e1",
+   "#6ea544"
+  ],
+  "g": [
+   "nuts",
+   "onion"
+  ],
+  "s": 1
+ },
+ "traski-vistiena": {
+  "v": "board",
+  "p": "drumstick",
+  "n": 4,
+  "c": [
+   "#d08a30",
+   "#e0a850",
+   "#f3ecd8"
+  ],
+  "g": [
+   "sauce"
+  ],
+  "s": 1
+ },
+ "cordon-bleu": {
+  "v": "plate",
+  "p": "slice",
+  "n": 2,
+  "c": [
+   "#e0a850",
+   "#f2d27a",
+   "#e8a090"
+  ],
+  "g": [
+   "lemon",
+   "herb"
+  ],
+  "s": 1
+ },
+ "fajitos": {
+  "v": "skillet",
+  "t": "chunks",
+  "c": [
+   "#c88040",
+   "#d9442e",
+   "#f2c63c"
+  ],
+  "g": [
+   "onion",
+   "dollop",
+   "herb"
+  ],
+  "s": 1
+ },
+ "satay": {
+  "v": "plate",
+  "p": "oval",
+  "n": 4,
+  "c": [
+   "#c07a30",
+   "#b8783a",
+   "#f6f1e1"
+  ],
+  "g": [
+   "sauce",
+   "nuts",
+   "herb"
+  ]
+ },
+ "zaliasis-karis": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#9ac050",
+   "#f3eedc",
+   "#d9442e"
+  ],
+  "g": [
+   "herb",
+   "chili"
+  ],
+  "s": 1,
+  "bowl": "#5a4a7a"
+ },
+ "vistiena-marsala": {
+  "v": "skillet",
+  "p": "fillet",
+  "n": 3,
+  "c": [
+   "#d9a050",
+   "#8a5a30",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "antis-su-obuoliais": {
+  "v": "dish",
+  "t": "plain",
+  "p": "drumstick",
+  "n": 2,
+  "c": [
+   "#a8582a",
+   "#e8d070",
+   "#d9442e"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#6a4a3a"
+ },
+ "anties-krutinele": {
+  "v": "plate",
+  "p": "slice",
+  "n": 6,
+  "c": [
+   "#d07a6a",
+   "#e8893a",
+   "#f0902a"
+  ],
+  "g": [
+   "sauce",
+   "herb"
+  ],
+  "s": 1
+ },
+ "keptas-kalakutas": {
+  "v": "board",
+  "p": "drumstick",
+  "n": 2,
+  "c": [
+   "#c07a30",
+   "#e0a050",
+   "#d9304a"
+  ],
+  "g": [
+   "herb",
+   "berries"
+  ],
+  "s": 1
+ },
+ "paprikasas": {
+  "v": "plate",
+  "t": "noodles",
+  "p": "drumstick",
+  "n": 2,
+  "c": [
+   "#d8582a",
+   "#f0d27a",
+   "#f3ecd8"
+  ],
+  "g": [
+   "dollop",
+   "herb"
+  ],
+  "s": 1
+ },
+ "yakitori": {
+  "v": "plate",
+  "p": "roll",
+  "n": 3,
+  "c": [
+   "#b9662f",
+   "#7bb661",
+   "#5a2e1a"
+  ],
+  "g": [
+   "herb",
+   "sauce"
+  ],
+  "s": 1
+ },
+ "cachochbili": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#c0582f",
+   "#d9442e",
+   "#e6b04a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#8a6f5a"
+ },
+ "vistiena-cacciatore": {
+  "v": "skillet",
+  "t": "chunks",
+  "p": "drumstick",
+  "n": 3,
+  "c": [
+   "#c8402c",
+   "#d99a5a",
+   "#3a3a2a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "vistiena-piccata": {
+  "v": "plate",
+  "p": "fillet",
+  "n": 2,
+  "c": [
+   "#e8c080",
+   "#f0e2a8",
+   "#f2d33c"
+  ],
+  "g": [
+   "lemon",
+   "herb"
+  ],
+  "s": 1
+ },
+ "toskanos-stiliaus-vistiena": {
+  "v": "skillet",
+  "t": "creamy",
+  "p": "fillet",
+  "n": 3,
+  "c": [
+   "#e8c890",
+   "#f0dcb0",
+   "#c8402c"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "vistienos-frikase": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#f3ecd8",
+   "#e8d6a8",
+   "#e07a3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#7a9a8a"
+ },
+ "vistiena-garstyciu-padaze": {
+  "v": "plate",
+  "t": "creamy",
+  "p": "fillet",
+  "n": 2,
+  "c": [
+   "#e0b870",
+   "#e8c84a",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "medziotoju-vistiena": {
+  "v": "skillet",
+  "t": "chunks",
+  "p": "drumstick",
+  "n": 3,
+  "c": [
+   "#a85a30",
+   "#c79a5c",
+   "#4f8f3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "baskiska-vistiena": {
+  "v": "skillet",
+  "t": "chunks",
+  "p": "drumstick",
+  "n": 3,
+  "c": [
+   "#d9442e",
+   "#e8c84a",
+   "#4f9a3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#6a5a4a"
+ },
+ "vistiena-su-40-cesnako-skilteliu": {
+  "v": "dish",
+  "p": "drumstick",
+  "n": 4,
+  "c": [
+   "#d9a050",
+   "#f0e2c0",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#c8b890"
+ },
+ "pollo-en-pepitoria": {
+  "v": "bowl",
+  "t": "creamy",
+  "p": "drumstick",
+  "n": 2,
+  "c": [
+   "#e8c060",
+   "#f0d890",
+   "#c8a070"
+  ],
+  "g": [
+   "nuts",
+   "egg"
+  ],
+  "s": 1,
+  "bowl": "#a0583c"
+ },
+ "normandiska-vistiena-su-obuoliais": {
+  "v": "skillet",
+  "p": "drumstick",
+  "n": 3,
+  "c": [
+   "#d8a860",
+   "#f0e2b8",
+   "#c83a3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "vistiena-rieslinge": {
+  "v": "dish",
+  "t": "creamy",
+  "p": "drumstick",
+  "n": 3,
+  "c": [
+   "#e8d0a0",
+   "#f3ecd8",
+   "#c79a5c"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#5f7f9a"
+ },
+ "belgiska-vistiena-su-alumi": {
+  "v": "dish",
+  "t": "chunks",
+  "p": "drumstick",
+  "n": 3,
+  "c": [
+   "#a8602e",
+   "#8a4a24",
+   "#e8c676"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#7a6a5a"
+ },
+ "pollo-al-ajillo": {
+  "v": "skillet",
+  "p": "blob",
+  "n": 6,
+  "c": [
+   "#d99a45",
+   "#f0e2c0",
+   "#4f8f3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#8a6a4a"
+ },
+ "kotopoulo-kokkinisto": {
+  "v": "plate",
+  "t": "noodles",
+  "p": "drumstick",
+  "n": 2,
+  "c": [
+   "#c8402c",
+   "#f0d27a",
+   "#e8a040"
+  ],
+  "g": [
+   "cheese"
+  ],
+  "s": 1
+ },
+ "vistienos-strogonovas": {
+  "v": "plate",
+  "t": "grains",
+  "p": "blob",
+  "n": 6,
+  "c": [
+   "#e8c090",
+   "#f6f1e1",
+   "#c79a5c"
+  ],
+  "g": [
+   "dollop",
+   "herb"
+  ],
+  "s": 1
+ },
+ "vistienos-troskinys-su-bulvemis": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#f0dca0",
+   "#e8c676",
+   "#6ea544"
+  ],
+  "g": [
+   "dill"
+  ],
+  "s": 1,
+  "bowl": "#6a8aaa"
+ },
+ "vistienos-maltinukai-su-grybu-padazu": {
+  "v": "plate",
+  "p": "patty",
+  "n": 3,
+  "c": [
+   "#d99a45",
+   "#c79a5c",
+   "#f2e2b0"
+  ],
+  "g": [
+   "sauce",
+   "herb"
+  ],
+  "s": 1
+ },
+ "kalakutienos-kepsneliai-su-spanguolemis": {
+  "v": "plate",
+  "p": "fillet",
+  "n": 3,
+  "c": [
+   "#e0b070",
+   "#b0283a",
+   "#6ea544"
+  ],
+  "g": [
+   "sauce",
+   "berries"
+  ],
+  "s": 1
+ },
+ "graikiska-vistiena-su-citrina-ir-bulvemis": {
+  "v": "dish",
+  "p": "drumstick",
+  "n": 4,
+  "c": [
+   "#e8b860",
+   "#d99a45",
+   "#f2d33c"
+  ],
+  "g": [
+   "lemon",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#4f6a8a"
+ },
+ "vista-idaryta-grikiais-ir-grybais": {
+  "v": "plate",
+  "t": "grains",
+  "p": "blob",
+  "n": 1,
+  "c": [
+   "#c8803a",
+   "#8a6a4a",
+   "#4f8f3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "piri-piri-vistiena": {
+  "v": "plate",
+  "p": "drumstick",
+  "n": 3,
+  "c": [
+   "#c84a2a",
+   "#e8a040",
+   "#d9442e"
+  ],
+  "g": [
+   "chili",
+   "lemon"
+  ],
+  "s": 1
+ },
+ "medaus-garstyciu-vistienos-sparneliai": {
+  "v": "board",
+  "p": "drumstick",
+  "n": 6,
+  "c": [
+   "#d98a30",
+   "#e8b84a",
+   "#6a4a2a"
+  ],
+  "g": [
+   "sauce"
+  ],
+  "s": 1
+ },
+ "vistiena-prancuziskai": {
+  "v": "dish",
+  "t": "crumb",
+  "p": "square",
+  "n": 4,
+  "c": [
+   "#e8c060",
+   "#f0dcb0",
+   "#a8603a"
+  ],
+  "g": [
+   "cheese"
+  ],
+  "s": 1,
+  "bowl": "#8a9a7a"
+ },
+ "sonineje-ivyniotos-vistienos-krutineles": {
+  "v": "plate",
+  "p": "roll",
+  "n": 2,
+  "c": [
+   "#b8603a",
+   "#f3ecd8",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "kalakutienos-ritinys-su-spinatais-ir-feta": {
+  "v": "plate",
+  "p": "slice",
+  "n": 4,
+  "c": [
+   "#e8c898",
+   "#3f7a3a",
+   "#f5f2ea"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "kalakutienos-kukuliai-pomidoru-padaze": {
+  "v": "skillet",
+  "p": "ball",
+  "n": 6,
+  "c": [
+   "#c8402c",
+   "#e0b890",
+   "#4f8f3a"
+  ],
+  "g": [
+   "herb",
+   "cheese"
+  ],
+  "s": 1
+ },
+ "kaledine-zasis-su-obuoliais-ir-slyvomis": {
+  "v": "plate",
+  "p": "blob",
+  "n": 1,
+  "c": [
+   "#b8703a",
+   "#d9442e",
+   "#4a2a3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "anties-slauneliu-konfi": {
+  "v": "plate",
+  "p": "drumstick",
+  "n": 2,
+  "c": [
+   "#a85a30",
+   "#e8c676",
+   "#8e3a6b"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "arroz-de-pato": {
+  "v": "dish",
+  "t": "grains",
+  "p": "slice",
+  "n": 6,
+  "c": [
+   "#e8c88a",
+   "#a8603a",
+   "#a83a2a"
+  ],
+  "s": 1,
+  "bowl": "#9a5a3a"
+ },
+ "vistienos-kepeneles-su-obuoliais-ir-svogunais": {
+  "v": "skillet",
+  "p": "blob",
+  "n": 6,
+  "c": [
+   "#6a3a2a",
+   "#e8d39a",
+   "#d9a54a"
+  ],
+  "g": [
+   "onion"
+  ],
+  "s": 1
+ },
+ "vistienos-kepeneles-grietines-padaze": {
+  "v": "plate",
+  "t": "creamy",
+  "p": "blob",
+  "n": 6,
+  "c": [
+   "#7a4430",
+   "#f0e2c0",
+   "#f2e2b0"
+  ],
+  "g": [
+   "dill"
+  ],
+  "s": 1
+ },
+ "kepeneliu-tortas": {
+  "v": "cake",
+  "n": 5,
+  "c": [
+   "#8a5a3a",
+   "#f0e2c8",
+   "#e07a3a"
+  ],
+  "g": [
+   "dill"
+  ],
+  "drip": false
+ },
+ "vistienos-ir-poru-pyragas": {
+  "v": "pie",
+  "c": [
+   "#e8c070",
+   "#d99a45",
+   "#7a9a3a"
+  ],
+  "s": 1,
+  "lattice": true
+ },
+ "belgiski-vistienos-krepseliai-vol-au-vent": {
+  "v": "plate",
+  "p": "bun",
+  "n": 2,
+  "c": [
+   "#e8b860",
+   "#f3ecd8",
+   "#c79a5c"
+  ],
+  "g": [
+   "sauce",
+   "herb"
+  ],
+  "s": 1
+ },
+ "vistienos-suvlakis-su-tzatziki": {
+  "v": "plate",
+  "p": "roll",
+  "n": 2,
+  "c": [
+   "#c88a4a",
+   "#f0e8d8",
+   "#d9442e"
+  ],
+  "g": [
+   "sauce",
+   "onion"
+  ],
+  "s": 1
+ },
+ "kepta-lasisa": {
+  "v": "plate",
+  "p": "fillet",
+  "n": 2,
+  "c": [
+   "#f08a5d",
+   "#f3e2b0",
+   "#6ea544"
+  ],
+  "g": [
+   "lemon",
+   "dill"
+  ],
+  "s": 1
+ },
+ "gravlaksas": {
+  "v": "board",
+  "p": "slice",
+  "n": 5,
+  "c": [
+   "#f27d52",
+   "#f8b08a",
+   "#6ea544"
+  ],
+  "g": [
+   "dill",
+   "lemon",
+   "bread"
+  ]
+ },
+ "fish-and-chips": {
+  "v": "plate",
+  "p": "fillet",
+  "n": 2,
+  "c": [
+   "#d99a45",
+   "#f2c86a",
+   "#9cc36a"
+  ],
+  "g": [
+   "lemon",
+   "sauce"
+  ],
+  "s": 1
+ },
+ "paelija": {
+  "v": "skillet",
+  "t": "grains",
+  "p": "blob",
+  "n": 5,
+  "c": [
+   "#e9b938",
+   "#e86a4a",
+   "#f6d66c"
+  ],
+  "g": [
+   "lemon",
+   "herb"
+  ],
+  "s": 1
+ },
+ "midijos": {
+  "v": "bowl",
+  "t": "liquid",
+  "p": "oval",
+  "n": 6,
+  "c": [
+   "#2f2a3a",
+   "#f2c76a",
+   "#f3ecd8"
+  ],
+  "g": [
+   "herb",
+   "bread"
+  ],
+  "s": 1,
+  "bowl": "#7f9aa8"
+ },
+ "kepta-menke": {
+  "v": "dish",
+  "p": "fillet",
+  "n": 3,
+  "c": [
+   "#f4ecdc",
+   "#d9442e",
+   "#3d3a2e"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#b8644a"
+ },
+ "maki-susiai": {
+  "v": "board",
+  "p": "slice",
+  "n": 6,
+  "c": [
+   "#2c3b2a",
+   "#f6f1e1",
+   "#f08a5d"
+  ]
+ },
+ "poke": {
+  "v": "bowl",
+  "t": "grains",
+  "p": "cube",
+  "n": 6,
+  "c": [
+   "#ef6f5a",
+   "#f6f1e1",
+   "#8fc46a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "bowl": "#3e5f73"
+ },
+ "ceviche": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#f4efe2",
+   "#e0584a",
+   "#8ed05a"
+  ],
+  "g": [
+   "herb",
+   "chili",
+   "lemon"
+  ],
+  "bowl": "#e6e1d3"
+ },
+ "tuno-tataki": {
+  "v": "plate",
+  "p": "slice",
+  "n": 5,
+  "c": [
+   "#c23a4a",
+   "#5a3a2a",
+   "#eeeeee"
+  ],
+  "g": [
+   "herb",
+   "sauce"
+  ]
+ },
+ "kepta-dorada": {
+  "v": "plate",
+  "p": "fillet",
+  "n": 1,
+  "c": [
+   "#c9b8a0",
+   "#e8d4a8",
+   "#f2d33c"
+  ],
+  "g": [
+   "lemon",
+   "herb"
+  ],
+  "s": 1
+ },
+ "zuvies-kotletai": {
+  "v": "plate",
+  "t": "creamy",
+  "p": "patty",
+  "n": 3,
+  "c": [
+   "#d6a45e",
+   "#f3ecd8",
+   "#6ea544"
+  ],
+  "g": [
+   "dill",
+   "lemon"
+  ],
+  "s": 1
+ },
+ "krabu-pyrageliai": {
+  "v": "plate",
+  "p": "patty",
+  "n": 3,
+  "c": [
+   "#d89a4e",
+   "#f0b48a",
+   "#8fc46a"
+  ],
+  "g": [
+   "lemon",
+   "sauce"
+  ],
+  "s": 1
+ },
+ "kalmaru-ziedai": {
+  "v": "plate",
+  "p": "slice",
+  "n": 7,
+  "c": [
+   "#e5b465",
+   "#f3dca0",
+   "#f2d33c"
+  ],
+  "g": [
+   "lemon",
+   "sauce"
+  ],
+  "s": 1
+ },
+ "astuonkojis": {
+  "v": "board",
+  "p": "slice",
+  "n": 7,
+  "c": [
+   "#a8455a",
+   "#e8c98a",
+   "#d9442e"
+  ],
+  "g": [
+   "chili"
+  ],
+  "s": 1,
+  "bowl": "#b77d4f"
+ },
+ "kreveciu-tempura": {
+  "v": "plate",
+  "p": "oval",
+  "n": 5,
+  "c": [
+   "#efc879",
+   "#f08a5d",
+   "#5a3a2a"
+  ],
+  "g": [
+   "sauce",
+   "lemon"
+  ],
+  "s": 1
+ },
+ "zuvies-tacos": {
+  "v": "board",
+  "p": "crescent",
+  "n": 3,
+  "c": [
+   "#efd99a",
+   "#f4ecdc",
+   "#7bb661"
+  ],
+  "g": [
+   "lemon",
+   "chili",
+   "herb"
+  ]
+ },
+ "moqueca": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#e98a3a",
+   "#f4ecd8",
+   "#d9442e"
+  ],
+  "g": [
+   "herb",
+   "lemon"
+  ],
+  "s": 1,
+  "bowl": "#6f4e3a"
+ },
+ "sole-meuniere": {
+  "v": "plate",
+  "p": "fillet",
+  "n": 2,
+  "c": [
+   "#e8c98a",
+   "#f6eac4",
+   "#6ea544"
+  ],
+  "g": [
+   "lemon",
+   "herb"
+  ],
+  "s": 1
+ },
+ "upetakis-su-migdolais": {
+  "v": "plate",
+  "p": "fillet",
+  "n": 1,
+  "c": [
+   "#c8a88a",
+   "#e9d2a6",
+   "#d9b36a"
+  ],
+  "g": [
+   "nuts",
+   "lemon"
+  ],
+  "s": 1
+ },
+ "juros-sukutes": {
+  "v": "plate",
+  "p": "slice",
+  "n": 5,
+  "c": [
+   "#e7b673",
+   "#f3ecd8",
+   "#6ea544"
+  ],
+  "g": [
+   "herb",
+   "sauce"
+  ],
+  "s": 1
+ },
+ "keptas-karpis": {
+  "v": "dish",
+  "p": "fillet",
+  "n": 1,
+  "c": [
+   "#b88440",
+   "#e8c070",
+   "#6ea544"
+  ],
+  "g": [
+   "lemon",
+   "onion"
+  ],
+  "s": 1,
+  "bowl": "#5f6e7a"
+ },
+ "keptos-strimeles-su-bulviu-kose": {
+  "v": "plate",
+  "t": "creamy",
+  "p": "fillet",
+  "n": 3,
+  "c": [
+   "#c88a3a",
+   "#f3e6c0",
+   "#6ea544"
+  ],
+  "g": [
+   "dill",
+   "lemon"
+  ],
+  "s": 1
+ },
+ "keptos-marinuotos-silkes": {
+  "v": "jar",
+  "t": "bits",
+  "c": [
+   "#c8904a",
+   "#f3ecd8",
+   "#e8d8a0"
+  ],
+  "g": [
+   "onion",
+   "dill"
+  ]
+ },
+ "lasisa-grietineles-padaze-su-spinatais": {
+  "v": "skillet",
+  "t": "creamy",
+  "p": "fillet",
+  "n": 3,
+  "c": [
+   "#f08a5d",
+   "#f3ecd8",
+   "#3f7a35"
+  ],
+  "g": [
+   "herb",
+   "lemon"
+  ],
+  "s": 1
+ },
+ "svediskas-lasisos-ir-bulviu-apkepas": {
+  "v": "dish",
+  "t": "plain",
+  "p": "slice",
+  "n": 8,
+  "c": [
+   "#f2d48a",
+   "#f08a5d",
+   "#6ea544"
+  ],
+  "g": [
+   "dill"
+  ],
+  "s": 1
+ },
+ "kulebiaka-su-lasisa": {
+  "v": "loaf",
+  "n": 3,
+  "c": [
+   "#d99a45",
+   "#f08a5d",
+   "#f3ecd8"
+  ],
+  "g": [
+   "dill"
+  ],
+  "s": 1
+ },
+ "lasisa-su-medaus-ir-garstyciu-glazura": {
+  "v": "plate",
+  "p": "fillet",
+  "n": 2,
+  "c": [
+   "#e8804a",
+   "#d9a030",
+   "#6ea544"
+  ],
+  "g": [
+   "sauce",
+   "herb",
+   "lemon"
+  ],
+  "s": 1
+ },
+ "menke-garstyciu-padaze": {
+  "v": "plate",
+  "t": "creamy",
+  "p": "fillet",
+  "n": 2,
+  "c": [
+   "#f6f3ea",
+   "#e8c850",
+   "#6ea544"
+  ],
+  "g": [
+   "dill"
+  ],
+  "s": 1
+ },
+ "norvegiskas-zuvies-apkepas-su-makaronais": {
+  "v": "dish",
+  "t": "crumb",
+  "c": [
+   "#f0d48a",
+   "#f3ecd8",
+   "#d9a040"
+  ],
+  "g": [
+   "dill"
+  ],
+  "s": 1,
+  "bowl": "#8aa0b8"
+ },
+ "angliskas-zuvies-apkepas": {
+  "v": "dish",
+  "t": "creamy",
+  "c": [
+   "#f2dc9a",
+   "#e8c070",
+   "#c88a3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#5a7a9a"
+ },
+ "pleksne-su-sonine-hamburgo-stiliumi": {
+  "v": "plate",
+  "p": "fillet",
+  "n": 2,
+  "c": [
+   "#e8c890",
+   "#b8503a",
+   "#e8d890"
+  ],
+  "g": [
+   "herb",
+   "lemon"
+  ],
+  "s": 1
+ },
+ "hamburgo-zuvies-keptuve": {
+  "v": "skillet",
+  "p": "fillet",
+  "n": 3,
+  "c": [
+   "#e8c890",
+   "#d99a45",
+   "#e8c040"
+  ],
+  "g": [
+   "sauce",
+   "dill"
+  ],
+  "s": 1
+ },
+ "naminiai-zuvies-pirsteliai": {
+  "v": "plate",
+  "p": "oval",
+  "n": 6,
+  "c": [
+   "#d99a45",
+   "#f6f3ea",
+   "#f2d33c"
+  ],
+  "g": [
+   "lemon",
+   "sauce"
+  ],
+  "s": 1
+ },
+ "zuvis-graikiskai": {
+  "v": "plate",
+  "t": "chunks",
+  "p": "fillet",
+  "n": 2,
+  "c": [
+   "#d9a060",
+   "#e8803a",
+   "#c8402a"
+  ],
+  "g": [
+   "herb"
+  ]
+ },
+ "idaryta-lydeka": {
+  "v": "plate",
+  "p": "slice",
+  "n": 5,
+  "c": [
+   "#e8dcc0",
+   "#c8a080",
+   "#e88a3a"
+  ],
+  "g": [
+   "herb",
+   "lemon"
+  ]
+ },
+ "starkis-lenkiskai": {
+  "v": "plate",
+  "p": "fillet",
+  "n": 2,
+  "c": [
+   "#f6f3ea",
+   "#f5d460",
+   "#6ea544"
+  ],
+  "g": [
+   "egg",
+   "dill",
+   "sauce"
+  ],
+  "s": 1
+ },
+ "keptos-skumbres-file-su-obuoliu-ir-krienu-padazu": {
+  "v": "plate",
+  "p": "fillet",
+  "n": 3,
+  "c": [
+   "#9a8a7a",
+   "#f3ecd8",
+   "#d9a045"
+  ],
+  "g": [
+   "dollop",
+   "herb"
+  ],
+  "s": 1
+ },
+ "orkaiteje-kepta-skumbre-su-darzovemis": {
+  "v": "dish",
+  "t": "chunks",
+  "p": "fillet",
+  "n": 2,
+  "c": [
+   "#8a8a90",
+   "#e0a850",
+   "#c8402a"
+  ],
+  "g": [
+   "lemon",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#d8d2c4"
+ },
+ "upetakis-keptas-folijoje-su-darzovemis": {
+  "v": "plate",
+  "p": "fillet",
+  "n": 1,
+  "c": [
+   "#e89a8a",
+   "#c0c4c8",
+   "#6ea544"
+  ],
+  "g": [
+   "lemon",
+   "dill"
+  ],
+  "s": 1
+ },
+ "karpis-drebuciuose": {
+  "v": "plate",
+  "t": "plain",
+  "p": "slice",
+  "n": 4,
+  "c": [
+   "#e8dcc0",
+   "#e8d8a0",
+   "#e88a3a"
+  ],
+  "g": [
+   "herb",
+   "lemon"
+  ]
+ },
+ "karosai-grietineje": {
+  "v": "skillet",
+  "t": "creamy",
+  "p": "fillet",
+  "n": 3,
+  "c": [
+   "#c89050",
+   "#f3ecd8",
+   "#6ea544"
+  ],
+  "g": [
+   "dill"
+  ],
+  "s": 1
+ },
+ "zarzuela-su-juros-gerybemis": {
+  "v": "bowl",
+  "t": "liquid",
+  "p": "crescent",
+  "n": 4,
+  "c": [
+   "#c8442e",
+   "#e8805a",
+   "#2a2a3a"
+  ],
+  "g": [
+   "herb",
+   "bread"
+  ],
+  "s": 1,
+  "bowl": "#c96a4a"
+ },
+ "kreveciu-saganaki": {
+  "v": "skillet",
+  "t": "chunks",
+  "p": "crescent",
+  "n": 6,
+  "c": [
+   "#d9442e",
+   "#f08a5d",
+   "#f6f3ea"
+  ],
+  "g": [
+   "cheese",
+   "herb"
+  ],
+  "s": 1
+ },
+ "kreveciu-buzara": {
+  "v": "bowl",
+  "t": "liquid",
+  "p": "crescent",
+  "n": 5,
+  "c": [
+   "#d9542e",
+   "#f08a5d",
+   "#6ea544"
+  ],
+  "g": [
+   "herb",
+   "bread"
+  ],
+  "s": 1,
+  "bowl": "#5a7a9a"
+ },
+ "kreveciu-kokteilis": {
+  "v": "cup",
+  "t": "bits",
+  "c": [
+   "#f0a080",
+   "#f08a5d",
+   "#7ab648"
+  ],
+  "g": [
+   "lemon",
+   "herb"
+  ]
+ },
+ "troskinti-kalmarai-su-pomidorais": {
+  "v": "bowl",
+  "t": "chunks",
+  "p": "slice",
+  "n": 5,
+  "c": [
+   "#d0442e",
+   "#f3ecd8",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#e8dcc8"
+ },
+ "idaryti-kalmarai": {
+  "v": "plate",
+  "t": "creamy",
+  "p": "oval",
+  "n": 4,
+  "c": [
+   "#f3e6d8",
+   "#d0442e",
+   "#6ea544"
+  ],
+  "g": [
+   "herb",
+   "lemon"
+  ],
+  "s": 1
+ },
+ "kalmarai-a-la-plancha": {
+  "v": "plate",
+  "p": "oval",
+  "n": 5,
+  "c": [
+   "#e8c8a0",
+   "#f3ecd8",
+   "#4f8a2e"
+  ],
+  "g": [
+   "herb",
+   "lemon"
+  ],
+  "s": 1
+ },
+ "orkaiteje-keptos-midijos": {
+  "v": "plate",
+  "p": "crescent",
+  "n": 7,
+  "c": [
+   "#2a2a3a",
+   "#e0b060",
+   "#6ea544"
+  ],
+  "g": [
+   "lemon",
+   "herb"
+  ],
+  "s": 1
+ },
+ "marmitako": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#c8603a",
+   "#e8c070",
+   "#b8502a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#a88a6a"
+ },
+ "tuno-kotletai": {
+  "v": "plate",
+  "p": "ball",
+  "n": 6,
+  "c": [
+   "#c89a6a",
+   "#d9442e",
+   "#6ea544"
+  ],
+  "g": [
+   "sauce",
+   "herb"
+  ],
+  "s": 1
+ },
+ "keptos-sardines": {
+  "v": "plate",
+  "p": "fillet",
+  "n": 4,
+  "c": [
+   "#8a9098",
+   "#d0442e",
+   "#f2d33c"
+  ],
+  "g": [
+   "lemon",
+   "herb"
+  ],
+  "s": 1
+ },
+ "marinuoti-anciuviai": {
+  "v": "plate",
+  "p": "leaf",
+  "n": 7,
+  "c": [
+   "#e8e4dc",
+   "#a0a8b0",
+   "#4f8a2e"
+  ],
+  "g": [
+   "herb"
+  ]
+ },
+ "bacalhau-a-bras": {
+  "v": "skillet",
+  "t": "noodles",
+  "c": [
+   "#f2d468",
+   "#e8c070",
+   "#2a2a2a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "brandada": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#f3ecd8",
+   "#e8dcc0",
+   "#6ea544"
+  ],
+  "g": [
+   "bread",
+   "herb"
+  ],
+  "bowl": "#7a9aa8"
+ },
+ "psari-plaki": {
+  "v": "dish",
+  "t": "chunks",
+  "p": "fillet",
+  "n": 2,
+  "c": [
+   "#f3ecd8",
+   "#c8402a",
+   "#e8c070"
+  ],
+  "g": [
+   "herb",
+   "onion"
+  ],
+  "s": 1,
+  "bowl": "#c96a4a"
+ },
+ "lasisa-pergamente": {
+  "v": "plate",
+  "p": "fillet",
+  "n": 1,
+  "c": [
+   "#f08a5d",
+   "#d9c8a0",
+   "#d9442e"
+  ],
+  "g": [
+   "lemon",
+   "dill"
+  ],
+  "s": 1
+ },
+ "menke-zaliajame-padaze": {
+  "v": "skillet",
+  "t": "creamy",
+  "p": "fillet",
+  "n": 4,
+  "c": [
+   "#f6f3ea",
+   "#9ab860",
+   "#3f7a2e"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "zuvis-acqua-pazza": {
+  "v": "bowl",
+  "t": "liquid",
+  "p": "fillet",
+  "n": 2,
+  "c": [
+   "#eab088",
+   "#f3ecd8",
+   "#d9442e"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#d8d2c4"
+ },
+ "kaldeirada": {
+  "v": "dish",
+  "t": "liquid",
+  "p": "fillet",
+  "n": 3,
+  "c": [
+   "#d06a3a",
+   "#f3ecd8",
+   "#e8c070"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#8a5a3a"
+ },
+ "kataplana": {
+  "v": "skillet",
+  "t": "liquid",
+  "p": "crescent",
+  "n": 6,
+  "c": [
+   "#d9744a",
+   "#2a2a3a",
+   "#f08a5d"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "carbonara": {
+  "v": "plate",
+  "t": "noodles",
+  "c": [
+   "#f0d27a",
+   "#f0d27a",
+   "#c2733f"
+  ],
+  "g": [
+   "cheese"
+  ],
+  "s": 1
+ },
+ "bolognese": {
+  "v": "plate",
+  "t": "noodles",
+  "c": [
+   "#b8432c",
+   "#e8c46a",
+   "#8a3a22"
+  ],
+  "g": [
+   "cheese",
+   "herb"
+  ],
+  "s": 1
+ },
+ "lazanija": {
+  "v": "dish",
+  "t": "crumb",
+  "p": "square",
+  "n": 1,
+  "c": [
+   "#e8b85a",
+   "#c2442e",
+   "#f3ecd8"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#a9553a"
+ },
+ "fettuccine-alfredo": {
+  "v": "plate",
+  "t": "noodles",
+  "c": [
+   "#f5ebc8",
+   "#f2dc95",
+   "#6ea544"
+  ],
+  "g": [
+   "cheese",
+   "herb"
+  ],
+  "s": 1
+ },
+ "arrabbiata": {
+  "v": "bowl",
+  "t": "noodles",
+  "c": [
+   "#d9442e",
+   "#e9c26a",
+   "#b02a1e"
+  ],
+  "g": [
+   "chili",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#e4dcc8"
+ },
+ "cacio-e-pepe": {
+  "v": "bowl",
+  "t": "noodles",
+  "c": [
+   "#f4e8b8",
+   "#f0d27a",
+   "#3a3a3a"
+  ],
+  "g": [
+   "cheese"
+  ],
+  "s": 1,
+  "bowl": "#4a5a6a"
+ },
+ "pesto-genovese": {
+  "v": "plate",
+  "t": "noodles",
+  "c": [
+   "#7aa63c",
+   "#e8cf78",
+   "#d6b45a"
+  ],
+  "g": [
+   "cheese",
+   "herb",
+   "nuts"
+  ],
+  "s": 1
+ },
+ "aglio-e-olio": {
+  "v": "plate",
+  "t": "noodles",
+  "c": [
+   "#f2d98a",
+   "#f0d27a",
+   "#d9442e"
+  ],
+  "g": [
+   "chili",
+   "herb"
+  ],
+  "s": 1
+ },
+ "vongole": {
+  "v": "plate",
+  "t": "noodles",
+  "c": [
+   "#f1dc96",
+   "#f0d27a",
+   "#6a5a5a"
+  ],
+  "g": [
+   "herb",
+   "chili"
+  ],
+  "s": 1
+ },
+ "amatriciana": {
+  "v": "plate",
+  "t": "noodles",
+  "c": [
+   "#d04a2e",
+   "#e6bf68",
+   "#a5552f"
+  ],
+  "g": [
+   "cheese"
+  ],
+  "s": 1
+ },
+ "puttanesca": {
+  "v": "plate",
+  "t": "noodles",
+  "c": [
+   "#c9402c",
+   "#e8c46a",
+   "#2b2622"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "ravioli": {
+  "v": "plate",
+  "p": "square",
+  "n": 6,
+  "c": [
+   "#f2dc9a",
+   "#f2dc9a",
+   "#6ea544"
+  ],
+  "g": [
+   "cheese",
+   "herb"
+  ],
+  "s": 1
+ },
+ "gnocchi": {
+  "v": "plate",
+  "t": "chunks",
+  "p": "ball",
+  "n": 7,
+  "c": [
+   "#f0dfae",
+   "#d9442e",
+   "#6ea544"
+  ],
+  "g": [
+   "cheese",
+   "herb"
+  ],
+  "s": 1
+ },
+ "mac-and-cheese": {
+  "v": "dish",
+  "t": "crumb",
+  "c": [
+   "#f2c240",
+   "#e8a838",
+   "#c97a2a"
+  ],
+  "bowl": "#3f6e8a"
+ },
+ "pica-margarita": {
+  "v": "pie",
+  "t": "plain",
+  "p": "slice",
+  "n": 5,
+  "c": [
+   "#d9442e",
+   "#e8b86a",
+   "#f6f1e1"
+  ],
+  "g": [
+   "herb"
+  ]
+ },
+ "grybu-rizotas": {
+  "v": "bowl",
+  "t": "grains",
+  "c": [
+   "#e6d3a8",
+   "#8a5a36",
+   "#6ea544"
+  ],
+  "g": [
+   "cheese",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#e7e0cf"
+ },
+ "pad-thai": {
+  "v": "plate",
+  "t": "noodles",
+  "p": "blob",
+  "n": 3,
+  "c": [
+   "#f08a5d",
+   "#e9b878",
+   "#8fc46a"
+  ],
+  "g": [
+   "nuts",
+   "lemon",
+   "chili"
+  ],
+  "s": 1
+ },
+ "kepti-ryziai": {
+  "v": "skillet",
+  "t": "grains",
+  "c": [
+   "#f1dea0",
+   "#f2c94a",
+   "#7bb661"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "nasi-goreng": {
+  "v": "plate",
+  "t": "grains",
+  "c": [
+   "#b8612e",
+   "#f2a24a",
+   "#e8d0a0"
+  ],
+  "g": [
+   "egg",
+   "chili"
+  ],
+  "s": 1
+ },
+ "bibimbap": {
+  "v": "bowl",
+  "t": "grains",
+  "c": [
+   "#f6f1e1",
+   "#e84a2a",
+   "#7bb661"
+  ],
+  "g": [
+   "egg",
+   "chili"
+  ],
+  "s": 1,
+  "bowl": "#2f2f2f"
+ },
+ "biryani": {
+  "v": "dish",
+  "t": "grains",
+  "p": "drumstick",
+  "n": 2,
+  "c": [
+   "#eab84a",
+   "#f6efd8",
+   "#c86a2a"
+  ],
+  "g": [
+   "herb",
+   "onion"
+  ],
+  "s": 1,
+  "bowl": "#9a6a3a"
+ },
+ "jambalaya": {
+  "v": "skillet",
+  "t": "grains",
+  "p": "slice",
+  "n": 5,
+  "c": [
+   "#c8602e",
+   "#e9a24a",
+   "#7a3a2a"
+  ],
+  "g": [
+   "herb",
+   "onion"
+  ],
+  "s": 1
+ },
+ "makaronai-alla-norma": {
+  "v": "plate",
+  "t": "noodles",
+  "p": "cube",
+  "n": 6,
+  "c": [
+   "#5a2a4a",
+   "#d0452e",
+   "#f3f0e6"
+  ],
+  "g": [
+   "cheese",
+   "herb"
+  ],
+  "s": 1
+ },
+ "penne-su-lasisa": {
+  "v": "plate",
+  "t": "noodles",
+  "p": "blob",
+  "n": 4,
+  "c": [
+   "#f08a5d",
+   "#f3e0b0",
+   "#6ea544"
+  ],
+  "g": [
+   "dill"
+  ],
+  "s": 1
+ },
+ "spageciai-su-krevetemis": {
+  "v": "plate",
+  "t": "noodles",
+  "p": "crescent",
+  "n": 5,
+  "c": [
+   "#f08a5d",
+   "#f0d27a",
+   "#d9442e"
+  ],
+  "g": [
+   "chili",
+   "herb"
+  ],
+  "s": 1
+ },
+ "makaronai-su-tunu": {
+  "v": "plate",
+  "t": "noodles",
+  "p": "blob",
+  "n": 4,
+  "c": [
+   "#c9a88a",
+   "#d9442e",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "orecchiette-su-brokoliais": {
+  "v": "plate",
+  "t": "noodles",
+  "p": "slice",
+  "n": 5,
+  "c": [
+   "#b05a3a",
+   "#f0d890",
+   "#4f8a34"
+  ],
+  "g": [
+   "cheese",
+   "chili"
+  ],
+  "s": 1
+ },
+ "spageciai-al-limone": {
+  "v": "plate",
+  "t": "noodles",
+  "c": [
+   "#f5e07a",
+   "#f3e29a",
+   "#f2d33c"
+  ],
+  "g": [
+   "lemon",
+   "cheese"
+  ],
+  "s": 1
+ },
+ "rigatoni-alla-gricia": {
+  "v": "plate",
+  "t": "noodles",
+  "p": "cube",
+  "n": 6,
+  "c": [
+   "#c4604a",
+   "#f0d27a",
+   "#f3f0e6"
+  ],
+  "g": [
+   "cheese"
+  ],
+  "s": 1
+ },
+ "tagliatelle-su-baravykais": {
+  "v": "plate",
+  "t": "noodles",
+  "p": "slice",
+  "n": 5,
+  "c": [
+   "#9a6a3e",
+   "#f0d27a",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "kepti-makaronai-al-forno": {
+  "v": "dish",
+  "t": "crumb",
+  "c": [
+   "#d9a04a",
+   "#c8442e",
+   "#e8c070"
+  ],
+  "g": [
+   "cheese"
+  ],
+  "s": 1,
+  "bowl": "#b8503a"
+ },
+ "kanelonai-su-malta-mesa": {
+  "v": "dish",
+  "p": "roll",
+  "n": 5,
+  "c": [
+   "#f0dca0",
+   "#c8442e",
+   "#f3ecd8"
+  ],
+  "g": [
+   "sauce",
+   "cheese"
+  ],
+  "s": 1,
+  "bowl": "#5a7a9a"
+ },
+ "spageciai-su-mesos-kukuliais": {
+  "v": "plate",
+  "t": "noodles",
+  "p": "ball",
+  "n": 4,
+  "c": [
+   "#8a4a30",
+   "#f0d27a",
+   "#d9442e"
+  ],
+  "g": [
+   "sauce",
+   "cheese"
+  ],
+  "s": 1
+ },
+ "makaronai-primavera": {
+  "v": "plate",
+  "t": "noodles",
+  "p": "blob",
+  "n": 5,
+  "c": [
+   "#6ea544",
+   "#f0d890",
+   "#e8402e"
+  ],
+  "g": [
+   "cheese"
+  ],
+  "s": 1
+ },
+ "spageciai-alla-nerano": {
+  "v": "plate",
+  "t": "noodles",
+  "p": "slice",
+  "n": 6,
+  "c": [
+   "#9ab84a",
+   "#f0d890",
+   "#4f8a3a"
+  ],
+  "g": [
+   "cheese",
+   "herb"
+  ],
+  "s": 1
+ },
+ "spageciai-al-pomodoro": {
+  "v": "plate",
+  "t": "noodles",
+  "c": [
+   "#d9442e",
+   "#f0d27a",
+   "#d9442e"
+  ],
+  "g": [
+   "herb",
+   "sauce"
+  ],
+  "s": 1
+ },
+ "penne-alla-boscaiola": {
+  "v": "skillet",
+  "t": "noodles",
+  "c": [
+   "#e8b88a",
+   "#a06a3e",
+   "#c4604a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "spageciai-allo-scoglio": {
+  "v": "plate",
+  "t": "noodles",
+  "p": "crescent",
+  "n": 5,
+  "c": [
+   "#2a2a3a",
+   "#e8a070",
+   "#d9442e"
+  ],
+  "g": [
+   "herb",
+   "lemon"
+  ],
+  "s": 1
+ },
+ "makaronai-su-kumpiu-ir-zirneliais": {
+  "v": "plate",
+  "t": "noodles",
+  "p": "cube",
+  "n": 6,
+  "c": [
+   "#e49a9a",
+   "#f3e6c0",
+   "#7ab648"
+  ],
+  "g": [
+   "cheese"
+  ],
+  "s": 1
+ },
+ "penne-su-keturiu-suriu-padazu": {
+  "v": "plate",
+  "t": "noodles",
+  "c": [
+   "#f3e0a0",
+   "#f6e8b0",
+   "#e8c86a"
+  ],
+  "g": [
+   "cheese",
+   "herb"
+  ],
+  "s": 1
+ },
+ "makaronai-alla-genovese": {
+  "v": "plate",
+  "t": "noodles",
+  "p": "blob",
+  "n": 4,
+  "c": [
+   "#7a4a2e",
+   "#c89a5a",
+   "#f3f0e6"
+  ],
+  "g": [
+   "cheese"
+  ],
+  "s": 1
+ },
+ "makaronai-su-moliugu-ir-sonine": {
+  "v": "plate",
+  "t": "noodles",
+  "p": "cube",
+  "n": 6,
+  "c": [
+   "#ec9a3a",
+   "#f0c870",
+   "#b8503a"
+  ],
+  "g": [
+   "herb",
+   "cheese"
+  ],
+  "s": 1
+ },
+ "risi-e-bisi": {
+  "v": "bowl",
+  "t": "grains",
+  "c": [
+   "#7ab648",
+   "#efe6c4",
+   "#f3f0e6"
+  ],
+  "g": [
+   "cheese"
+  ],
+  "s": 1,
+  "bowl": "#e0d6c2"
+ },
+ "moliugu-rizotas": {
+  "v": "bowl",
+  "t": "grains",
+  "c": [
+   "#ec9a3a",
+   "#f3c56a",
+   "#4f8a3a"
+  ],
+  "g": [
+   "herb",
+   "cheese"
+  ],
+  "s": 1,
+  "bowl": "#7a8a9a"
+ },
+ "kreveciu-rizotas": {
+  "v": "plate",
+  "t": "grains",
+  "p": "crescent",
+  "n": 5,
+  "c": [
+   "#f08a5d",
+   "#f3ebd0",
+   "#f2d33c"
+  ],
+  "g": [
+   "lemon",
+   "herb"
+  ],
+  "s": 1
+ },
+ "milano-rizotas": {
+  "v": "plate",
+  "t": "grains",
+  "c": [
+   "#f2c230",
+   "#f2c440",
+   "#f3f0e6"
+  ],
+  "g": [
+   "cheese"
+  ],
+  "s": 1
+ },
+ "paelja-su-vistiena-ir-juros-gerybemis": {
+  "v": "skillet",
+  "t": "grains",
+  "c": [
+   "#e9b34f",
+   "#e8805a",
+   "#d9442e"
+  ],
+  "g": [
+   "lemon",
+   "herb"
+  ],
+  "s": 1
+ },
+ "spanakorizo": {
+  "v": "bowl",
+  "t": "grains",
+  "c": [
+   "#5a8f3a",
+   "#e8e0c0",
+   "#f3f0e6"
+  ],
+  "g": [
+   "lemon",
+   "dill"
+  ],
+  "s": 1,
+  "bowl": "#d8c7a6"
+ },
+ "pica-capricciosa": {
+  "v": "pie",
+  "t": "plain",
+  "p": "slice",
+  "n": 7,
+  "c": [
+   "#d9442e",
+   "#e6b46a",
+   "#3a3a3a"
+  ],
+  "g": [
+   "cheese",
+   "herb"
+  ],
+  "s": 1
+ },
+ "pica-keturi-suriai": {
+  "v": "pie",
+  "t": "crumb",
+  "c": [
+   "#f3dc8a",
+   "#dca660",
+   "#e8c060"
+  ],
+  "g": [
+   "cheese"
+  ],
+  "s": 1
+ },
+ "pica-diavola": {
+  "v": "pie",
+  "t": "plain",
+  "p": "slice",
+  "n": 9,
+  "c": [
+   "#c8302a",
+   "#d9a050",
+   "#8a1e1e"
+  ],
+  "g": [
+   "chili",
+   "cheese"
+  ],
+  "s": 1
+ },
+ "tarte-flambee": {
+  "v": "board",
+  "p": "square",
+  "n": 1,
+  "c": [
+   "#f3ead0",
+   "#d9a050",
+   "#c4604a"
+  ],
+  "g": [
+   "onion"
+  ],
+  "s": 1
+ },
+ "kalcone-su-kumpiu-ir-rikota": {
+  "v": "plate",
+  "p": "crescent",
+  "n": 1,
+  "c": [
+   "#dca660",
+   "#e8b878",
+   "#d9442e"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "piadina": {
+  "v": "board",
+  "p": "crescent",
+  "n": 2,
+  "c": [
+   "#ecd3a0",
+   "#e49a9a",
+   "#5a9a3a"
+  ],
+  "g": [
+   "herb",
+   "cheese"
+  ]
+ },
+ "grikiai-pirkliskai": {
+  "v": "skillet",
+  "t": "grains",
+  "c": [
+   "#8a5a36",
+   "#a5552f",
+   "#e88a3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "perliniu-kruopu-rizotas-su-porais": {
+  "v": "bowl",
+  "t": "grains",
+  "c": [
+   "#e8dcb8",
+   "#a8c070",
+   "#c4604a"
+  ],
+  "g": [
+   "cheese"
+  ],
+  "s": 1,
+  "bowl": "#a7b5a0"
+ },
+ "polenta-su-grybu-troskiniu": {
+  "v": "plate",
+  "t": "creamy",
+  "p": "blob",
+  "n": 5,
+  "c": [
+   "#8a5a3a",
+   "#f2cc5a",
+   "#6ea544"
+  ],
+  "g": [
+   "herb",
+   "cheese"
+  ],
+  "s": 1
+ },
+ "bulguro-pilavas-su-pomidorais": {
+  "v": "bowl",
+  "t": "grains",
+  "c": [
+   "#d98a4a",
+   "#c8a060",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#c96a4a"
+ },
+ "kasespatzle": {
+  "v": "skillet",
+  "t": "noodles",
+  "c": [
+   "#f0d27a",
+   "#e8b850",
+   "#b9782e"
+  ],
+  "g": [
+   "onion",
+   "cheese"
+  ],
+  "s": 1
+ },
+ "krautfleckerl": {
+  "v": "skillet",
+  "t": "noodles",
+  "c": [
+   "#e8d890",
+   "#d9b060",
+   "#a06a3e"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "turos-csusza": {
+  "v": "plate",
+  "t": "noodles",
+  "p": "cube",
+  "n": 6,
+  "c": [
+   "#b8573a",
+   "#f3e6c0",
+   "#f6f2e6"
+  ],
+  "g": [
+   "dollop",
+   "dill"
+  ],
+  "s": 1
+ },
+ "fideua": {
+  "v": "skillet",
+  "t": "noodles",
+  "p": "crescent",
+  "n": 4,
+  "c": [
+   "#e8805a",
+   "#d9944a",
+   "#f6f0d8"
+  ],
+  "g": [
+   "lemon",
+   "sauce"
+  ],
+  "s": 1
+ },
+ "bulviniai-blynai": {
+  "v": "plate",
+  "p": "patty",
+  "n": 4,
+  "c": [
+   "#c98a3e",
+   "#e8c88a",
+   "#f3ecd8"
+  ],
+  "g": [
+   "dollop"
+  ],
+  "s": 1
+ },
+ "virtiniai": {
+  "v": "plate",
+  "p": "crescent",
+  "n": 6,
+  "c": [
+   "#f4e8c8",
+   "#f4e8c8",
+   "#e8a84a"
+  ],
+  "g": [
+   "dollop",
+   "onion"
+  ],
+  "s": 1
+ },
+ "ratatouille": {
+  "v": "dish",
+  "p": "slice",
+  "n": 9,
+  "c": [
+   "#d9442e",
+   "#7aa04a",
+   "#6a3a6a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#c79a5a"
+ },
+ "saksuka": {
+  "v": "skillet",
+  "t": "chunks",
+  "p": "ball",
+  "n": 4,
+  "c": [
+   "#d03a26",
+   "#f6f1e1",
+   "#f2b52a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "baklazanai-parmigiana": {
+  "v": "dish",
+  "t": "crumb",
+  "c": [
+   "#d24a32",
+   "#f3e2b0",
+   "#e8b040"
+  ],
+  "g": [
+   "herb",
+   "cheese"
+  ],
+  "s": 1,
+  "bowl": "#6e7d5a"
+ },
+ "idarytos-paprikos": {
+  "v": "dish",
+  "p": "oval",
+  "n": 4,
+  "c": [
+   "#d9442e",
+   "#f2c13a",
+   "#6ea544"
+  ],
+  "g": [
+   "herb",
+   "dollop"
+  ],
+  "s": 1,
+  "bowl": "#c9b89a"
+ },
+ "chana-masala": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#c87a2e",
+   "#e4b85a",
+   "#7bb661"
+  ],
+  "g": [
+   "herb",
+   "dollop"
+  ],
+  "s": 1,
+  "bowl": "#2f5a6a"
+ },
+ "dal": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#f0a830",
+   "#e88a2a",
+   "#6ea544"
+  ],
+  "g": [
+   "herb",
+   "bread"
+  ],
+  "s": 1,
+  "bowl": "#8a4a3a"
+ },
+ "palak-paneer": {
+  "v": "bowl",
+  "t": "creamy",
+  "p": "cube",
+  "n": 5,
+  "c": [
+   "#4f8a3a",
+   "#f4ecd8",
+   "#d9a04a"
+  ],
+  "g": [
+   "dollop"
+  ],
+  "s": 1,
+  "bowl": "#d9cdb8"
+ },
+ "tofu-su-darzovemis": {
+  "v": "skillet",
+  "t": "chunks",
+  "p": "cube",
+  "n": 6,
+  "c": [
+   "#e8c890",
+   "#5aa03a",
+   "#e8462e"
+  ],
+  "g": [
+   "herb",
+   "sauce"
+  ],
+  "s": 1
+ },
+ "aloo-gobi": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#eab840",
+   "#f2e2a8",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#6b4d7a"
+ },
+ "imam-bayildi": {
+  "v": "dish",
+  "p": "oval",
+  "n": 4,
+  "c": [
+   "#5a2e4a",
+   "#d9442e",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "bowl": "#d8c8a8"
+ },
+ "cukiniju-blyneliai": {
+  "v": "plate",
+  "p": "patty",
+  "n": 5,
+  "c": [
+   "#c8b85a",
+   "#e8d898",
+   "#7bb661"
+  ],
+  "g": [
+   "dollop",
+   "dill"
+  ],
+  "s": 1
+ },
+ "grikiai-su-grybais": {
+  "v": "bowl",
+  "t": "grains",
+  "c": [
+   "#8a5a36",
+   "#b07a48",
+   "#6ea544"
+  ],
+  "g": [
+   "dill",
+   "onion"
+  ],
+  "s": 1,
+  "bowl": "#7a8a6a"
+ },
+ "kaponata": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#6a3a5a",
+   "#c8402e",
+   "#9cbf5a"
+  ],
+  "g": [
+   "herb",
+   "nuts"
+  ],
+  "bowl": "#e0d6c2"
+ },
+ "pupeliu-burgeris": {
+  "v": "board",
+  "p": "bun",
+  "n": 1,
+  "c": [
+   "#5a3a2a",
+   "#e0a85a",
+   "#7bb661"
+  ],
+  "g": [
+   "onion"
+  ],
+  "s": 1
+ },
+ "balandeliai-su-grybais-ir-ryziais": {
+  "v": "dish",
+  "p": "roll",
+  "n": 6,
+  "c": [
+   "#c8d090",
+   "#d9442e",
+   "#f3ecd8"
+  ],
+  "g": [
+   "dollop",
+   "dill"
+  ],
+  "s": 1,
+  "bowl": "#c8b8a0"
+ },
+ "virtiniai-su-kopustais-ir-grybais": {
+  "v": "plate",
+  "p": "crescent",
+  "n": 5,
+  "c": [
+   "#f1e4c4",
+   "#c8b870",
+   "#b8503a"
+  ],
+  "g": [
+   "onion",
+   "dollop"
+  ],
+  "s": 1
+ },
+ "tinginiai-varskes-virtinukai": {
+  "v": "plate",
+  "p": "cube",
+  "n": 9,
+  "c": [
+   "#f6eed6",
+   "#f3ecd8",
+   "#e8c070"
+  ],
+  "g": [
+   "dollop",
+   "powder"
+  ],
+  "s": 1
+ },
+ "bryndzove-halusky": {
+  "v": "plate",
+  "t": "creamy",
+  "p": "ball",
+  "n": 8,
+  "c": [
+   "#e8dcb0",
+   "#f6f3ea",
+   "#b8503a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "keptos-bulves-su-voveraitemis": {
+  "v": "skillet",
+  "t": "chunks",
+  "c": [
+   "#e8a830",
+   "#d99a45",
+   "#6ea544"
+  ],
+  "g": [
+   "dill",
+   "onion"
+  ],
+  "s": 1
+ },
+ "pievagrybiu-kotletai": {
+  "v": "plate",
+  "p": "patty",
+  "n": 4,
+  "c": [
+   "#8a6040",
+   "#f3ecd8",
+   "#6ea544"
+  ],
+  "g": [
+   "dollop",
+   "herb"
+  ],
+  "s": 1
+ },
+ "kopytka-su-grybu-padazu": {
+  "v": "plate",
+  "t": "creamy",
+  "p": "blob",
+  "n": 7,
+  "c": [
+   "#ecd8a0",
+   "#a07a52",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "kopustai-su-makaronais": {
+  "v": "skillet",
+  "t": "noodles",
+  "c": [
+   "#e6d890",
+   "#d9a050",
+   "#a8c070"
+  ],
+  "g": [
+   "onion"
+  ],
+  "s": 1
+ },
+ "bulviu-zrazai-su-grybais": {
+  "v": "plate",
+  "p": "oval",
+  "n": 3,
+  "c": [
+   "#d9a048",
+   "#f3ecd8",
+   "#8a6a4a"
+  ],
+  "g": [
+   "dollop",
+   "dill"
+  ],
+  "s": 1
+ },
+ "grybu-ziulienas": {
+  "v": "dish",
+  "t": "crumb",
+  "c": [
+   "#e8c070",
+   "#9a7050",
+   "#d9a040"
+  ],
+  "g": [
+   "cheese",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#8a5a3a"
+ },
+ "vengriskas-leco": {
+  "v": "skillet",
+  "t": "chunks",
+  "c": [
+   "#d9402a",
+   "#f2c230",
+   "#f5d860"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "rakott-krumpli": {
+  "v": "dish",
+  "t": "crumb",
+  "p": "slice",
+  "n": 6,
+  "c": [
+   "#e8c070",
+   "#f6f3ea",
+   "#c8402a"
+  ],
+  "g": [
+   "dollop"
+  ],
+  "s": 1,
+  "bowl": "#c96a4a"
+ },
+ "surio-specliai": {
+  "v": "dish",
+  "t": "noodles",
+  "c": [
+   "#f0d27a",
+   "#e8b040",
+   "#9a6030"
+  ],
+  "g": [
+   "onion",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#7a8a9a"
+ },
+ "grybu-paprikasas": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#c8603a",
+   "#9a6a4a",
+   "#f3ecd8"
+  ],
+  "g": [
+   "dollop",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#d8c7a6"
+ },
+ "bulviu-ir-grybu-apkepas": {
+  "v": "dish",
+  "t": "crumb",
+  "c": [
+   "#e0b060",
+   "#8a6a4a",
+   "#6ea544"
+  ],
+  "g": [
+   "dill",
+   "dollop"
+  ],
+  "s": 1
+ },
+ "cekiskas-keptas-suris": {
+  "v": "plate",
+  "p": "steak",
+  "n": 2,
+  "c": [
+   "#d99a45",
+   "#f3ecd0",
+   "#f3f0e6"
+  ],
+  "g": [
+   "lemon",
+   "sauce",
+   "herb"
+  ],
+  "s": 1
+ },
+ "grybu-strogonovas": {
+  "v": "plate",
+  "t": "grains",
+  "p": "blob",
+  "n": 6,
+  "c": [
+   "#9a7050",
+   "#f3eee0",
+   "#6ea544"
+  ],
+  "g": [
+   "dollop",
+   "herb"
+  ],
+  "s": 1
+ },
+ "lietiniai-su-grybais": {
+  "v": "plate",
+  "p": "roll",
+  "n": 3,
+  "c": [
+   "#ecc888",
+   "#8a6a4a",
+   "#f3ecd8"
+  ],
+  "g": [
+   "dollop",
+   "dill"
+  ],
+  "s": 1
+ },
+ "bulves-su-varske-ir-krapais": {
+  "v": "plate",
+  "t": "creamy",
+  "p": "ball",
+  "n": 5,
+  "c": [
+   "#f0d78e",
+   "#f6f3ea",
+   "#6ea544"
+  ],
+  "g": [
+   "dill",
+   "dollop"
+  ],
+  "s": 1
+ },
+ "kopustu-kotletai": {
+  "v": "plate",
+  "p": "patty",
+  "n": 4,
+  "c": [
+   "#c8a050",
+   "#f3ecd8",
+   "#a8c070"
+  ],
+  "g": [
+   "dollop",
+   "dill"
+  ],
+  "s": 1
+ },
+ "briam": {
+  "v": "dish",
+  "t": "chunks",
+  "c": [
+   "#d9a050",
+   "#c8402a",
+   "#6a9a3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#e8dcc8"
+ },
+ "gigantes-plaki": {
+  "v": "dish",
+  "t": "chunks",
+  "c": [
+   "#efe0c0",
+   "#c8402a",
+   "#4f8a3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#5a7a9a"
+ },
+ "avinzirniai-su-spinatais": {
+  "v": "skillet",
+  "t": "chunks",
+  "c": [
+   "#d9b05a",
+   "#3f7a35",
+   "#a8502a"
+  ],
+  "g": [
+   "bread"
+  ],
+  "s": 1
+ },
+ "pisto": {
+  "v": "skillet",
+  "t": "chunks",
+  "c": [
+   "#d0442e",
+   "#8ab04a",
+   "#f5c030"
+  ],
+  "g": [
+   "egg"
+  ],
+  "s": 1
+ },
+ "ispaniskas-lesiu-troskinys": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#8a5a36",
+   "#e88a3a",
+   "#6ea544"
+  ],
+  "g": [
+   "herb",
+   "bread"
+  ],
+  "s": 1,
+  "bowl": "#c96a4a"
+ },
+ "fasolakia": {
+  "v": "dish",
+  "t": "chunks",
+  "c": [
+   "#5f9a3a",
+   "#c8402a",
+   "#e8c070"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#d8d2c4"
+ },
+ "provanso-darzoviu-tianas": {
+  "v": "dish",
+  "t": "plain",
+  "p": "slice",
+  "n": 9,
+  "c": [
+   "#d9442e",
+   "#9ab84a",
+   "#5a2a4a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#c96a4a"
+ },
+ "ziediniu-kopustu-apkepas-su-suriu": {
+  "v": "dish",
+  "t": "crumb",
+  "c": [
+   "#f0d070",
+   "#f3ecd8",
+   "#d9a040"
+  ],
+  "g": [
+   "cheese",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#8aa0b8"
+ },
+ "baskiska-piperada": {
+  "v": "skillet",
+  "t": "chunks",
+  "c": [
+   "#c8302a",
+   "#4f8a3a",
+   "#f5c030"
+  ],
+  "g": [
+   "egg",
+   "herb"
+  ],
+  "s": 1
+ },
+ "kiausiniai-garstyciu-padaze": {
+  "v": "plate",
+  "t": "creamy",
+  "p": "ball",
+  "n": 4,
+  "c": [
+   "#f6f3ea",
+   "#e8c040",
+   "#6ea544"
+  ],
+  "g": [
+   "egg",
+   "herb"
+  ],
+  "s": 1
+ },
+ "neapolietiska-makaronu-frittata": {
+  "v": "pie",
+  "t": "noodles",
+  "c": [
+   "#f0c850",
+   "#e8b040",
+   "#c8402a"
+  ],
+  "g": [
+   "cheese",
+   "herb"
+  ]
+ },
+ "baklazanai-su-avinzirniais": {
+  "v": "dish",
+  "t": "chunks",
+  "c": [
+   "#5a2a4a",
+   "#d9b05a",
+   "#c8402a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#a88a6a"
+ },
+ "namines-pupeles-pomidoru-padaze": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#c8502e",
+   "#e0a070",
+   "#c8402a"
+  ],
+  "g": [
+   "bread"
+  ],
+  "s": 1,
+  "bowl": "#5a7a9a"
+ },
+ "menestra": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#6ea544",
+   "#8ac060",
+   "#f3ecd8"
+  ],
+  "g": [
+   "egg"
+  ],
+  "s": 1,
+  "bowl": "#d8c7a6"
+ },
+ "idarytos-cukinijos-su-suriu": {
+  "v": "dish",
+  "p": "oval",
+  "n": 4,
+  "c": [
+   "#7aa040",
+   "#e8c070",
+   "#d9a040"
+  ],
+  "g": [
+   "cheese"
+  ],
+  "s": 1
+ },
+ "lesiu-kotletai-su-jogurtiniu-padazu": {
+  "v": "plate",
+  "p": "patty",
+  "n": 4,
+  "c": [
+   "#d98a3a",
+   "#f6f3ea",
+   "#6ea544"
+  ],
+  "g": [
+   "sauce",
+   "herb"
+  ],
+  "s": 1
+ },
+ "baklazanu-suktinukai-su-rikota": {
+  "v": "dish",
+  "p": "roll",
+  "n": 6,
+  "c": [
+   "#6a3a4a",
+   "#c8402a",
+   "#f6f3ea"
+  ],
+  "g": [
+   "cheese",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#e8dcc8"
+ },
+ "kiausiniai-kokotese-su-spinatais": {
+  "v": "cup",
+  "t": "creamy",
+  "c": [
+   "#4f8a3a",
+   "#f5c030",
+   "#f3ecd8"
+  ],
+  "g": [
+   "egg",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#f3ecd8"
+ },
+ "poru-apkepas-su-suriu": {
+  "v": "dish",
+  "t": "crumb",
+  "p": "slice",
+  "n": 6,
+  "c": [
+   "#c8d890",
+   "#e8c070",
+   "#6ea544"
+  ],
+  "g": [
+   "cheese"
+  ],
+  "s": 1,
+  "bowl": "#7a9aa8"
+ },
+ "ryziais-idaryti-pomidorai": {
+  "v": "dish",
+  "p": "ball",
+  "n": 5,
+  "c": [
+   "#d9442e",
+   "#e0b060",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "bulviu-kose": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#f6e8b8",
+   "#f2dc95",
+   "#e8c04a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#a8b8c0"
+ },
+ "keptos-bulves": {
+  "v": "dish",
+  "p": "wedge",
+  "n": 8,
+  "c": [
+   "#e0a448",
+   "#f2d28a",
+   "#4f7a3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#3e4a5a"
+ },
+ "gruzdintos-bulvytes": {
+  "v": "board",
+  "p": "wedge",
+  "n": 9,
+  "c": [
+   "#f2c255",
+   "#e8a83a",
+   "#d9442e"
+  ],
+  "g": [
+   "sauce"
+  ]
+ },
+ "bulviu-gratinas": {
+  "v": "dish",
+  "t": "crumb",
+  "p": "slice",
+  "n": 6,
+  "c": [
+   "#ebc773",
+   "#f3ecd8",
+   "#c88a3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#e2d8c4"
+ },
+ "troskinti-kopustai": {
+  "v": "bowl",
+  "t": "noodles",
+  "c": [
+   "#d8c27a",
+   "#a85a3a",
+   "#6a4a2a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#8a5a3a"
+ },
+ "glazuruotos-morkos": {
+  "v": "plate",
+  "p": "oval",
+  "n": 6,
+  "c": [
+   "#ee8a2a",
+   "#e8a83a",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "keptos-darzoves": {
+  "v": "dish",
+  "t": "chunks",
+  "c": [
+   "#e8792e",
+   "#d9442e",
+   "#7aa04a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#4f6a5a"
+ },
+ "rosti": {
+  "v": "skillet",
+  "t": "crumb",
+  "c": [
+   "#e3b25a",
+   "#c88a3a",
+   "#f3ecd8"
+  ],
+  "g": [
+   "dollop",
+   "herb"
+  ],
+  "s": 1
+ },
+ "elote": {
+  "v": "plate",
+  "p": "oval",
+  "n": 3,
+  "c": [
+   "#f2c632",
+   "#f6f1e1",
+   "#d9442e"
+  ],
+  "g": [
+   "cheese",
+   "chili",
+   "lemon"
+  ]
+ },
+ "cesnakine-duona": {
+  "v": "board",
+  "p": "slice",
+  "n": 5,
+  "c": [
+   "#e0a85a",
+   "#f2dc95",
+   "#4f8a3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "hasselback-bulves": {
+  "v": "plate",
+  "p": "oval",
+  "n": 4,
+  "c": [
+   "#e0a65a",
+   "#f2d28a",
+   "#5a8a3a"
+  ],
+  "g": [
+   "herb",
+   "dollop"
+  ],
+  "s": 1
+ },
+ "naan": {
+  "v": "board",
+  "p": "oval",
+  "n": 2,
+  "c": [
+   "#ecd29a",
+   "#c88a4a",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "bulves-ana": {
+  "v": "pie",
+  "t": "plain",
+  "p": "slice",
+  "n": 9,
+  "c": [
+   "#e3b25a",
+   "#d99a45",
+   "#b9782e"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "bulviu-kose-duchesse": {
+  "v": "plate",
+  "p": "blob",
+  "n": 6,
+  "c": [
+   "#f0d48a",
+   "#e0b35a",
+   "#c58a3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "bulves-boulangere": {
+  "v": "dish",
+  "t": "crumb",
+  "p": "slice",
+  "n": 8,
+  "c": [
+   "#dcaa58",
+   "#a86a32",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "jaunos-bulves-su-krapais": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#f0d78e",
+   "#f3e2a8",
+   "#6ea544"
+  ],
+  "g": [
+   "dill"
+  ],
+  "s": 1
+ },
+ "vokiskos-keptos-bulves-su-sonine": {
+  "v": "skillet",
+  "p": "slice",
+  "n": 9,
+  "c": [
+   "#d99a45",
+   "#b8573a",
+   "#6ea544"
+  ],
+  "g": [
+   "onion",
+   "herb"
+  ],
+  "s": 1
+ },
+ "papas-arrugadas-su-mojo": {
+  "v": "plate",
+  "p": "ball",
+  "n": 7,
+  "c": [
+   "#b89060",
+   "#c8382a",
+   "#3f7f3a"
+  ],
+  "g": [
+   "sauce"
+  ]
+ },
+ "traiskytos-keptos-bulves": {
+  "v": "plate",
+  "p": "patty",
+  "n": 5,
+  "c": [
+   "#d9a048",
+   "#e8c070",
+   "#6ea544"
+  ],
+  "g": [
+   "herb",
+   "cheese"
+  ],
+  "s": 1
+ },
+ "salieru-ir-bulviu-piure": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#efe6cc",
+   "#e6dbb8",
+   "#9bb070"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#a7b5a0"
+ },
+ "troskinti-raudonieji-kopustai": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#7a2a5a",
+   "#9a3a6a",
+   "#c9b04a"
+  ],
+  "s": 1,
+  "bowl": "#c8b8a0"
+ },
+ "zirneliu-piure": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#7fae45",
+   "#93bd55",
+   "#5a9a3a"
+  ],
+  "g": [
+   "mint"
+  ],
+  "s": 1
+ },
+ "sparagines-pupeles-su-sonine": {
+  "v": "skillet",
+  "t": "chunks",
+  "c": [
+   "#5f9a3a",
+   "#c45a3e",
+   "#e9d3a0"
+  ],
+  "g": [
+   "onion"
+  ],
+  "s": 1
+ },
+ "brokoliai-su-cesnaku-ir-citrina": {
+  "v": "plate",
+  "p": "blob",
+  "n": 7,
+  "c": [
+   "#4f8a34",
+   "#6ea544",
+   "#f2d33c"
+  ],
+  "g": [
+   "lemon"
+  ],
+  "s": 1
+ },
+ "ziediniai-kopustai-su-suriu": {
+  "v": "dish",
+  "t": "crumb",
+  "c": [
+   "#e8c86a",
+   "#f3ecd8",
+   "#c98a3a"
+  ],
+  "g": [
+   "cheese"
+  ],
+  "s": 1,
+  "bowl": "#c96a4a"
+ },
+ "briuselio-kopustai-su-sonine": {
+  "v": "skillet",
+  "p": "ball",
+  "n": 9,
+  "c": [
+   "#6a9a3a",
+   "#b8503a",
+   "#d99a45"
+  ],
+  "s": 1
+ },
+ "grietineleje-troskinti-spinatai": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#3f7a35",
+   "#5d8f3d",
+   "#f3ecd8"
+  ],
+  "g": [
+   "sauce"
+  ],
+  "s": 1,
+  "bowl": "#e0d6c2"
+ },
+ "orkaiteje-kepti-burokeliai": {
+  "v": "plate",
+  "p": "wedge",
+  "n": 7,
+  "c": [
+   "#8a1e44",
+   "#a0325a",
+   "#7a9a4a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "troskinti-sviezi-kopustai": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#dcd8a0",
+   "#e88a3a",
+   "#6ea544"
+  ],
+  "g": [
+   "dill"
+  ],
+  "s": 1,
+  "bowl": "#9aa8b4"
+ },
+ "zirneliai-prancuziskai": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#7ab648",
+   "#b7d47a",
+   "#f3ecd8"
+  ],
+  "g": [
+   "onion"
+  ],
+  "s": 1,
+  "bowl": "#d8c7a6"
+ },
+ "cukinijos-alla-scapece": {
+  "v": "plate",
+  "p": "slice",
+  "n": 8,
+  "c": [
+   "#a8b84a",
+   "#d9a84a",
+   "#3f8a3a"
+  ],
+  "g": [
+   "mint"
+  ]
+ },
+ "ryziu-pilavas": {
+  "v": "bowl",
+  "t": "grains",
+  "c": [
+   "#f2e6c0",
+   "#e8d3a0",
+   "#d9a45a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#b7a28a"
+ },
+ "birus-grikiai-su-spirgais": {
+  "v": "bowl",
+  "t": "grains",
+  "c": [
+   "#8a5a36",
+   "#d99a45",
+   "#e8c87a"
+  ],
+  "g": [
+   "onion"
+  ],
+  "s": 1
+ },
+ "duonos-kukuliai": {
+  "v": "plate",
+  "t": "creamy",
+  "p": "ball",
+  "n": 3,
+  "c": [
+   "#e3c98e",
+   "#9a6a3e",
+   "#6ea544"
+  ],
+  "g": [
+   "herb",
+   "sauce"
+  ],
+  "s": 1
+ },
+ "bulviu-kukuliai": {
+  "v": "plate",
+  "t": "creamy",
+  "p": "ball",
+  "n": 3,
+  "c": [
+   "#efe2b8",
+   "#8a5530",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "olandinis-padazas": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#f3d36a",
+   "#f0c850",
+   "#6ea544"
+  ],
+  "g": [
+   "lemon"
+  ],
+  "bowl": "#dfe6ea"
+ },
+ "besamelio-padazas": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#f6f0dc",
+   "#f3ecd8",
+   "#b98a4a"
+  ],
+  "bowl": "#8a9aa8"
+ },
+ "bearnezo-padazas": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#efcd5e",
+   "#e8c050",
+   "#4f8a3a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "bowl": "#c9b49a"
+ },
+ "grybu-padazas-su-grietinele": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#d6c19a",
+   "#8a6a4a",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "spirgu-padazas": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#f3ecd8",
+   "#c46a3a",
+   "#d99a45"
+  ],
+  "g": [
+   "onion"
+  ],
+  "s": 1,
+  "bowl": "#a88a6a"
+ },
+ "italiskas-zaliasis-padazas": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#4f8a2e",
+   "#6ea544",
+   "#2f5a20"
+  ],
+  "g": [
+   "herb"
+  ],
+  "bowl": "#e8e0d0"
+ },
+ "romesco-padazas": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#c8502e",
+   "#d9744a",
+   "#c9a06a"
+  ],
+  "g": [
+   "nuts"
+  ],
+  "bowl": "#d8d2c4"
+ },
+ "tartaro-padazas": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#f3ecd0",
+   "#8aa84a",
+   "#5a8a3a"
+  ],
+  "g": [
+   "dill",
+   "lemon"
+  ],
+  "bowl": "#7a9aa8"
+ },
+ "varskeciai": {
+  "v": "plate",
+  "p": "patty",
+  "n": 4,
+  "c": [
+   "#e5b06a",
+   "#f6eedc",
+   "#c8324a"
+  ],
+  "g": [
+   "dollop",
+   "berries"
+  ],
+  "s": 1
+ },
+ "lietiniai-su-varske": {
+  "v": "plate",
+  "p": "roll",
+  "n": 3,
+  "c": [
+   "#f0d590",
+   "#f6eedc",
+   "#e0a84a"
+  ],
+  "g": [
+   "dollop",
+   "powder"
+  ]
+ },
+ "amerikietiski-blynai": {
+  "v": "plate",
+  "p": "stack",
+  "n": 4,
+  "c": [
+   "#e5ac5a",
+   "#f2d28a",
+   "#b8651e"
+  ],
+  "g": [
+   "berries",
+   "sauce"
+  ],
+  "s": 1
+ },
+ "belgiski-vafliai": {
+  "v": "plate",
+  "p": "square",
+  "n": 2,
+  "c": [
+   "#e8b860",
+   "#f6eedc",
+   "#c8324a"
+  ],
+  "g": [
+   "cream",
+   "berries",
+   "powder"
+  ]
+ },
+ "prancuziski-skrebuciai": {
+  "v": "plate",
+  "p": "square",
+  "n": 3,
+  "c": [
+   "#d99a45",
+   "#f6e0a8",
+   "#c8324a"
+  ],
+  "g": [
+   "powder",
+   "berries"
+  ]
+ },
+ "omletas": {
+  "v": "plate",
+  "p": "oval",
+  "n": 1,
+  "c": [
+   "#f6d96a",
+   "#f8e8a0",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "kiausiniai-benedikto": {
+  "v": "plate",
+  "p": "bun",
+  "n": 2,
+  "c": [
+   "#f6e0a0",
+   "#f2c84a",
+   "#e8b0a0"
+  ],
+  "g": [
+   "herb",
+   "sauce"
+  ],
+  "s": 1
+ },
+ "varskes-apkepas": {
+  "v": "dish",
+  "t": "crumb",
+  "p": "square",
+  "n": 1,
+  "c": [
+   "#f4e2a8",
+   "#e8b85a",
+   "#c8324a"
+  ],
+  "g": [
+   "dollop",
+   "berries"
+  ],
+  "bowl": "#b7c8c8"
+ },
+ "avizine-kose": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#e8d6b0",
+   "#4a5aa8",
+   "#c8324a"
+  ],
+  "g": [
+   "berries",
+   "nuts"
+  ],
+  "s": 1,
+  "bowl": "#e9e3d4"
+ },
+ "granola": {
+  "v": "bowl",
+  "t": "grains",
+  "c": [
+   "#c8904a",
+   "#f6f1e1",
+   "#a8324a"
+  ],
+  "g": [
+   "berries",
+   "nuts"
+  ],
+  "bowl": "#6a8aa0"
+ },
+ "avokado-skrebutis": {
+  "v": "board",
+  "p": "square",
+  "n": 2,
+  "c": [
+   "#8fbf4a",
+   "#c8904a",
+   "#f2c42a"
+  ],
+  "g": [
+   "egg",
+   "chili"
+  ]
+ },
+ "angliski-pusryciai": {
+  "v": "plate",
+  "p": "oval",
+  "n": 2,
+  "c": [
+   "#a5552f",
+   "#d9442e",
+   "#f2c42a"
+  ],
+  "g": [
+   "egg"
+  ],
+  "s": 1
+ },
+ "croque-madame": {
+  "v": "plate",
+  "p": "square",
+  "n": 1,
+  "c": [
+   "#e0a85a",
+   "#f3ecd8",
+   "#f2c42a"
+  ],
+  "g": [
+   "egg",
+   "cheese"
+  ],
+  "s": 1
+ },
+ "menemen": {
+  "v": "skillet",
+  "t": "chunks",
+  "c": [
+   "#d9442e",
+   "#f6d050",
+   "#6ea544"
+  ],
+  "g": [
+   "herb",
+   "bread"
+  ],
+  "s": 1
+ },
+ "bagelis-su-lasisa": {
+  "v": "board",
+  "p": "bun",
+  "n": 2,
+  "c": [
+   "#d8a868",
+   "#f08a5d",
+   "#f6f1e1"
+  ],
+  "g": [
+   "dill",
+   "onion"
+  ]
+ },
+ "sklindziai": {
+  "v": "plate",
+  "p": "patty",
+  "n": 5,
+  "c": [
+   "#e3a654",
+   "#f2d28a",
+   "#c8a050"
+  ],
+  "g": [
+   "powder",
+   "dollop"
+  ],
+  "s": 1
+ },
+ "kaiserschmarrn": {
+  "v": "skillet",
+  "p": "blob",
+  "n": 9,
+  "c": [
+   "#e0a050",
+   "#f3dca0",
+   "#6a2a4a"
+  ],
+  "g": [
+   "powder",
+   "berries"
+  ],
+  "s": 1
+ },
+ "poffertjes": {
+  "v": "plate",
+  "p": "ball",
+  "n": 9,
+  "c": [
+   "#d9a048",
+   "#f3e6c0",
+   "#f6f2e6"
+  ],
+  "g": [
+   "powder"
+  ],
+  "s": 1
+ },
+ "bananu-aviziniai-blyneliai": {
+  "v": "plate",
+  "p": "stack",
+  "n": 1,
+  "c": [
+   "#c8924a",
+   "#f3e08a",
+   "#f2c440"
+  ],
+  "g": [
+   "berries",
+   "sauce"
+  ]
+ },
+ "bretoniski-griku-blynai": {
+  "v": "plate",
+  "p": "square",
+  "n": 1,
+  "c": [
+   "#8a5a36",
+   "#f5c840",
+   "#e49a9a"
+  ],
+  "g": [
+   "egg",
+   "herb"
+  ],
+  "s": 1
+ },
+ "manu-kose": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#f6f1e1",
+   "#f3ecd8",
+   "#c0233a"
+  ],
+  "g": [
+   "sauce",
+   "berries"
+  ],
+  "s": 1,
+  "bowl": "#e8c4b0"
+ },
+ "danu-ryziu-kose": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#f6f1e1",
+   "#f3e8c8",
+   "#a0682e"
+  ],
+  "g": [
+   "powder"
+  ],
+  "s": 1,
+  "bowl": "#8aa0b8"
+ },
+ "soru-kose-su-moliugu": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#f0b04a",
+   "#f3d070",
+   "#e07a2a"
+  ],
+  "s": 1,
+  "bowl": "#a88a6a"
+ },
+ "bircher-musli": {
+  "v": "glass",
+  "t": "layers",
+  "c": [
+   "#e8dcc0",
+   "#d6283e",
+   "#c98a3a"
+  ],
+  "g": [
+   "berries",
+   "nuts"
+  ],
+  "straw": false
+ },
+ "grybu-skrebuciai": {
+  "v": "board",
+  "p": "square",
+  "n": 2,
+  "c": [
+   "#d9a050",
+   "#9a6a3e",
+   "#6ea544"
+  ],
+  "g": [
+   "dollop",
+   "dill"
+  ],
+  "s": 1
+ },
+ "varske-su-grietine-ir-ridikeliais": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#f6f3ea",
+   "#e0406a",
+   "#6ea544"
+  ],
+  "g": [
+   "dollop",
+   "herb"
+  ],
+  "bowl": "#7a9aa8"
+ },
+ "graikiskas-jogurtas-su-medumi": {
+  "v": "cup",
+  "t": "plain",
+  "c": [
+   "#f6f3ea",
+   "#e8a830",
+   "#e0a020"
+  ],
+  "g": [
+   "sauce",
+   "nuts"
+  ]
+ },
+ "skrebuciai-su-rikota-ir-braskemis": {
+  "v": "board",
+  "p": "square",
+  "n": 2,
+  "c": [
+   "#f6f2e6",
+   "#d9a050",
+   "#e8434f"
+  ],
+  "g": [
+   "berries",
+   "mint"
+  ]
+ },
+ "kedgeree": {
+  "v": "skillet",
+  "t": "grains",
+  "c": [
+   "#efc84a",
+   "#d9a060",
+   "#6ea544"
+  ],
+  "g": [
+   "egg",
+   "herb"
+  ],
+  "s": 1
+ },
+ "bubble-and-squeak": {
+  "v": "skillet",
+  "p": "patty",
+  "n": 1,
+  "c": [
+   "#d9a048",
+   "#a8b870",
+   "#e8c070"
+  ],
+  "g": [
+   "egg"
+  ],
+  "s": 1
+ },
+ "plakta-kiausiniene-su-lasisa": {
+  "v": "plate",
+  "t": "creamy",
+  "p": "leaf",
+  "n": 3,
+  "c": [
+   "#f08a5d",
+   "#f5d860",
+   "#6ea544"
+  ],
+  "g": [
+   "dill",
+   "bread"
+  ]
+ },
+ "revuelto-de-setas": {
+  "v": "skillet",
+  "t": "creamy",
+  "p": "blob",
+  "n": 5,
+  "c": [
+   "#8a6a4a",
+   "#f3d460",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "huevos-rotos": {
+  "v": "plate",
+  "t": "chunks",
+  "p": "leaf",
+  "n": 3,
+  "c": [
+   "#c8403a",
+   "#e0b060",
+   "#f5c030"
+  ],
+  "g": [
+   "egg"
+  ],
+  "s": 1
+ },
+ "pa-amb-tomaquet": {
+  "v": "board",
+  "p": "square",
+  "n": 3,
+  "c": [
+   "#d9442e",
+   "#e0b070",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ]
+ },
+ "welsh-rarebit": {
+  "v": "board",
+  "p": "square",
+  "n": 2,
+  "c": [
+   "#e89a3a",
+   "#d9a050",
+   "#c0602a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "cilbir": {
+  "v": "plate",
+  "t": "creamy",
+  "p": "ball",
+  "n": 2,
+  "c": [
+   "#f5c030",
+   "#f6f3ea",
+   "#c8402a"
+  ],
+  "g": [
+   "sauce",
+   "dill"
+  ]
+ },
+ "frittata-su-cukinijomis": {
+  "v": "skillet",
+  "t": "plain",
+  "p": "slice",
+  "n": 7,
+  "c": [
+   "#f2cc5a",
+   "#8ab04a",
+   "#e8c070"
+  ],
+  "g": [
+   "cheese",
+   "herb"
+  ],
+  "s": 1
+ },
+ "ukininko-pusryciai": {
+  "v": "skillet",
+  "p": "slice",
+  "n": 8,
+  "c": [
+   "#e0a850",
+   "#f5d460",
+   "#b8503a"
+  ],
+  "g": [
+   "egg",
+   "herb"
+  ],
+  "s": 1
+ },
+ "kiausinis-duonos-skyleje": {
+  "v": "plate",
+  "p": "square",
+  "n": 2,
+  "c": [
+   "#d99a45",
+   "#f6f3ea",
+   "#f5c030"
+  ],
+  "g": [
+   "egg",
+   "herb"
+  ],
+  "s": 1
+ },
+ "zapiekanka": {
+  "v": "board",
+  "p": "oval",
+  "n": 2,
+  "c": [
+   "#e0b050",
+   "#8a6a4a",
+   "#d9442e"
+  ],
+  "g": [
+   "sauce",
+   "cheese"
+  ],
+  "s": 1
+ },
+ "karsti-sumustiniai-su-kumpiu": {
+  "v": "board",
+  "p": "square",
+  "n": 4,
+  "c": [
+   "#e8b850",
+   "#d9442e",
+   "#e49a9a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "orkaiteje-keptas-omletas": {
+  "v": "dish",
+  "t": "plain",
+  "c": [
+   "#f5d870",
+   "#f0c050",
+   "#d9a040"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#5a7a9a"
+ },
+ "moliugu-blynai": {
+  "v": "plate",
+  "p": "patty",
+  "n": 5,
+  "c": [
+   "#e88a3a",
+   "#d9944a",
+   "#f3ecd8"
+  ],
+  "g": [
+   "dollop",
+   "powder"
+  ],
+  "s": 1
+ },
+ "migas": {
+  "v": "skillet",
+  "t": "crumb",
+  "p": "slice",
+  "n": 6,
+  "c": [
+   "#e0b060",
+   "#b8402a",
+   "#3f7f3a"
+  ],
+  "g": [
+   "chili"
+  ],
+  "s": 1
+ },
+ "sparagai-su-kiausiniu-ir-parmezanu": {
+  "v": "plate",
+  "p": "fillet",
+  "n": 6,
+  "c": [
+   "#5f9a3a",
+   "#f6f3ea",
+   "#f5c030"
+  ],
+  "g": [
+   "egg",
+   "cheese"
+  ],
+  "s": 1
+ },
+ "minksti-kiausiniai-su-skrebuciais": {
+  "v": "plate",
+  "p": "square",
+  "n": 5,
+  "c": [
+   "#d9a050",
+   "#f6f3ea",
+   "#f5c030"
+  ],
+  "g": [
+   "egg"
+  ]
+ },
+ "tiramisu": {
+  "v": "cake",
+  "c": [
+   "#e9d6b0",
+   "#5b3a28",
+   "#6b432c"
+  ],
+  "g": [
+   "powder"
+  ],
+  "n": 3,
+  "drip": false
+ },
+ "panna-cotta": {
+  "v": "cup",
+  "t": "plain",
+  "c": [
+   "#f6efdf",
+   "#c8324a",
+   "#e84a5a"
+  ],
+  "g": [
+   "berries",
+   "mint"
+  ]
+ },
+ "creme-brulee": {
+  "v": "cup",
+  "t": "plain",
+  "c": [
+   "#f2dfa0",
+   "#c98a2e",
+   "#a8601e"
+  ],
+  "g": [
+   "berries"
+  ],
+  "bowl": "#f2ede2"
+ },
+ "sokoladiniai-putesiai": {
+  "v": "glass",
+  "t": "plain",
+  "c": [
+   "#6a4030",
+   "#5b3a28",
+   "#f3ecd8"
+  ],
+  "g": [
+   "cream",
+   "mint"
+  ],
+  "straw": false
+ },
+ "sokoladinis-fondanas": {
+  "v": "plate",
+  "p": "bun",
+  "n": 1,
+  "c": [
+   "#4a2a1e",
+   "#3a1e14",
+   "#f6efdf"
+  ],
+  "g": [
+   "powder",
+   "berries",
+   "mint"
+  ],
+  "s": 1
+ },
+ "pavlova": {
+  "v": "plate",
+  "p": "blob",
+  "n": 1,
+  "c": [
+   "#f8f4ea",
+   "#f4e8d8",
+   "#c8324a"
+  ],
+  "g": [
+   "cream",
+   "berries",
+   "mint"
+  ]
+ },
+ "profiteroliai": {
+  "v": "plate",
+  "p": "bun",
+  "n": 5,
+  "c": [
+   "#e0a85a",
+   "#f3ecd8",
+   "#4a2a1e"
+  ],
+  "g": [
+   "sauce",
+   "powder"
+  ]
+ },
+ "eklerai": {
+  "v": "board",
+  "p": "oval",
+  "n": 3,
+  "c": [
+   "#e0aa5e",
+   "#4a2a1e",
+   "#f3ecd8"
+  ]
+ },
+ "makarunai": {
+  "v": "board",
+  "p": "patty",
+  "n": 6,
+  "c": [
+   "#f2a8b8",
+   "#b8d88a",
+   "#f6efdf"
+  ]
+ },
+ "braunis": {
+  "v": "board",
+  "p": "square",
+  "n": 4,
+  "c": [
+   "#4f2e1f",
+   "#3a2016",
+   "#6a4030"
+  ],
+  "g": [
+   "nuts",
+   "powder"
+  ]
+ },
+ "sokoladiniai-sausainiai": {
+  "v": "board",
+  "p": "patty",
+  "n": 5,
+  "c": [
+   "#d9a25e",
+   "#4a2a1e",
+   "#c88a4a"
+  ]
+ },
+ "ciurosai": {
+  "v": "plate",
+  "p": "oval",
+  "n": 5,
+  "c": [
+   "#d9a045",
+   "#f0dca0",
+   "#4a2a1e"
+  ],
+  "g": [
+   "powder",
+   "sauce"
+  ]
+ },
+ "baklava": {
+  "v": "board",
+  "p": "triangle",
+  "n": 6,
+  "c": [
+   "#d8a040",
+   "#7a9a3a",
+   "#e8b84a"
+  ],
+  "g": [
+   "nuts"
+  ]
+ },
+ "flanas": {
+  "v": "plate",
+  "p": "patty",
+  "n": 1,
+  "c": [
+   "#f2d06a",
+   "#b8651e",
+   "#a8501e"
+  ],
+  "g": [
+   "sauce"
+  ]
+ },
+ "mango-ryziai": {
+  "v": "plate",
+  "t": "grains",
+  "p": "slice",
+  "n": 5,
+  "c": [
+   "#f6b52e",
+   "#f6f1e1",
+   "#f2e8d0"
+  ],
+  "g": [
+   "mint",
+   "nuts"
+  ]
+ },
+ "kepti-obuoliai": {
+  "v": "dish",
+  "p": "ball",
+  "n": 4,
+  "c": [
+   "#c8402e",
+   "#e8c070",
+   "#a8701e"
+  ],
+  "g": [
+   "nuts",
+   "sauce"
+  ],
+  "s": 1,
+  "bowl": "#e6dcc6"
+ },
+ "tinginys": {
+  "v": "board",
+  "p": "square",
+  "n": 4,
+  "c": [
+   "#8a5a3a",
+   "#e8c89a",
+   "#5b3a28"
+  ],
+  "g": [
+   "nuts"
+  ]
+ },
+ "zagareliai": {
+  "v": "board",
+  "p": "blob",
+  "n": 7,
+  "c": [
+   "#ecc078",
+   "#f2d8a0",
+   "#f6f6f6"
+  ],
+  "g": [
+   "powder"
+  ]
+ },
+ "varskes-spurgos": {
+  "v": "plate",
+  "p": "ball",
+  "n": 6,
+  "c": [
+   "#d99a45",
+   "#e8b860",
+   "#f6f6f6"
+  ],
+  "g": [
+   "powder"
+  ]
+ },
+ "vaniliniai-ledai": {
+  "v": "glass",
+  "t": "bits",
+  "c": [
+   "#f6edd0",
+   "#f2e0b0",
+   "#5b3a28"
+  ],
+  "g": [
+   "cream",
+   "nuts",
+   "berries"
+  ],
+  "straw": false
+ },
+ "affogato": {
+  "v": "glass",
+  "t": "layers",
+  "c": [
+   "#f3e8cc",
+   "#6b432c",
+   "#3a2016"
+  ],
+  "g": [
+   "nuts"
+  ],
+  "straw": false
+ },
+ "triflis": {
+  "v": "glass",
+  "t": "layers",
+  "c": [
+   "#f3dca0",
+   "#c8324a",
+   "#f6f1e1"
+  ],
+  "g": [
+   "berries",
+   "cream"
+  ],
+  "straw": false
+ },
+ "eton-mess": {
+  "v": "glass",
+  "t": "bits",
+  "c": [
+   "#f6d6da",
+   "#e0384a",
+   "#6ea544"
+  ],
+  "g": [
+   "berries",
+   "cream",
+   "mint"
+  ],
+  "straw": false
+ },
+ "sokoladinis-sufle": {
+  "v": "cup",
+  "t": "crumb",
+  "c": [
+   "#5b3a28",
+   "#4a2a1e",
+   "#f6efdf"
+  ],
+  "g": [
+   "powder"
+  ],
+  "s": 1,
+  "bowl": "#f2ede2"
+ },
+ "morengai": {
+  "v": "board",
+  "p": "blob",
+  "n": 7,
+  "c": [
+   "#f8f4ea",
+   "#f2e8d8",
+   "#f2c8d0"
+  ]
+ },
+ "triufeliai": {
+  "v": "board",
+  "p": "ball",
+  "n": 7,
+  "c": [
+   "#4a2a1e",
+   "#6a4030",
+   "#3a2016"
+  ],
+  "g": [
+   "powder",
+   "nuts"
+  ]
+ },
+ "cannoli": {
+  "v": "board",
+  "p": "roll",
+  "n": 3,
+  "c": [
+   "#d9a050",
+   "#f6efdf",
+   "#4a2a1e"
+  ],
+  "g": [
+   "powder",
+   "nuts"
+  ]
+ },
+ "spanguoliu-kisielius": {
+  "v": "cup",
+  "t": "plain",
+  "c": [
+   "#b8203a",
+   "#d8304a",
+   "#f3ecd8"
+  ],
+  "g": [
+   "berries",
+   "cream"
+  ],
+  "bowl": "#e8e3d8"
+ },
+ "crepes-suzette": {
+  "v": "plate",
+  "p": "triangle",
+  "n": 4,
+  "c": [
+   "#e5a85a",
+   "#f08a2a",
+   "#f2c84a"
+  ],
+  "g": [
+   "sauce",
+   "powder"
+  ],
+  "s": 1
+ },
+ "pastel-de-nata": {
+  "v": "board",
+  "p": "patty",
+  "n": 4,
+  "c": [
+   "#f2c84a",
+   "#d9a04a",
+   "#5a3a22"
+  ],
+  "g": [
+   "powder"
+  ]
+ },
+ "velykine-varskes-paska": {
+  "v": "cake",
+  "n": 2,
+  "c": [
+   "#f6eed2",
+   "#f3e2a8",
+   "#c9a24a"
+  ],
+  "drip": false,
+  "g": [
+   "nuts",
+   "berries"
+  ]
+ },
+ "raudonuju-uogu-drebuciai": {
+  "v": "cup",
+  "t": "bits",
+  "c": [
+   "#b3202f",
+   "#d9443e",
+   "#f3ecd8"
+  ],
+  "g": [
+   "cream"
+  ]
+ },
+ "varskes-kremas-su-braskemis": {
+  "v": "glass",
+  "t": "layers",
+  "c": [
+   "#f6f0e0",
+   "#e8434f",
+   "#f7d0d0"
+  ],
+  "g": [
+   "berries",
+   "mint"
+  ],
+  "straw": false
+ },
+ "abrikosu-kukuliai": {
+  "v": "plate",
+  "p": "ball",
+  "n": 4,
+  "c": [
+   "#e2b874",
+   "#f0a245",
+   "#b07a3f"
+  ],
+  "g": [
+   "powder"
+  ]
+ },
+ "virtiniai-su-vysniomis": {
+  "v": "plate",
+  "p": "crescent",
+  "n": 5,
+  "c": [
+   "#f3e6c8",
+   "#8e1e2c",
+   "#9b1b30"
+  ],
+  "g": [
+   "dollop",
+   "berries"
+  ]
+ },
+ "kogel-mogel": {
+  "v": "glass",
+  "t": "plain",
+  "c": [
+   "#f6d867",
+   "#f3c94a",
+   "#8a5a3a"
+  ],
+  "g": [
+   "powder"
+  ],
+  "straw": false
+ },
+ "manu-putesiai-su-spanguolemis": {
+  "v": "cup",
+  "t": "plain",
+  "c": [
+   "#f3b8c4",
+   "#e88aa0",
+   "#c0233a"
+  ],
+  "g": [
+   "berries"
+  ]
+ },
+ "rugines-duonos-desertas": {
+  "v": "glass",
+  "t": "layers",
+  "c": [
+   "#5a3a2a",
+   "#f3ecd8",
+   "#b3202f"
+  ],
+  "g": [
+   "cream",
+   "berries"
+  ],
+  "straw": false
+ },
+ "risalamande": {
+  "v": "cup",
+  "t": "creamy",
+  "c": [
+   "#f6f1e1",
+   "#f3ecd8",
+   "#a81c2c"
+  ],
+  "g": [
+   "sauce",
+   "nuts"
+  ]
+ },
+ "obuoliu-ziedai-tesloje": {
+  "v": "plate",
+  "p": "slice",
+  "n": 5,
+  "c": [
+   "#e0a95a",
+   "#f3e6c8",
+   "#f3f0ea"
+  ],
+  "g": [
+   "powder"
+  ]
+ },
+ "mieliniai-kukuliai-su-aguonomis": {
+  "v": "plate",
+  "p": "bun",
+  "n": 1,
+  "c": [
+   "#f5ecd8",
+   "#3a3540",
+   "#7a2e4a"
+  ],
+  "g": [
+   "sauce",
+   "powder"
+  ],
+  "s": 1
+ },
+ "varskes-kukuliai-turogomboc": {
+  "v": "plate",
+  "p": "ball",
+  "n": 5,
+  "c": [
+   "#c98b46",
+   "#f3ecd8",
+   "#f3ecd8"
+  ],
+  "g": [
+   "dollop",
+   "powder"
+  ]
+ },
+ "bavariskas-kremas": {
+  "v": "cup",
+  "t": "plain",
+  "c": [
+   "#f4e6c0",
+   "#f3ecd8",
+   "#d22f4a"
+  ],
+  "g": [
+   "sauce",
+   "berries"
+  ],
+  "bowl": "#cfd8dc"
+ },
+ "vanilinis-pudingas": {
+  "v": "cup",
+  "t": "plain",
+  "c": [
+   "#f2d68a",
+   "#f3e2a8",
+   "#d3a84a"
+  ],
+  "g": [
+   "cream"
+  ],
+  "bowl": "#e8d9c4"
+ },
+ "glaistyti-varskes-sureliai": {
+  "v": "board",
+  "p": "oval",
+  "n": 4,
+  "c": [
+   "#5b3a28",
+   "#f6efd9",
+   "#3e2618"
+  ],
+  "g": []
+ },
+ "saltanosiai-su-melynemis": {
+  "v": "plate",
+  "p": "crescent",
+  "n": 6,
+  "c": [
+   "#f1e4c4",
+   "#3b3a7a",
+   "#f3ecd8"
+  ],
+  "g": [
+   "dollop",
+   "berries"
+  ],
+  "s": 1
+ },
+ "obuoliu-suris": {
+  "v": "board",
+  "p": "slice",
+  "n": 4,
+  "c": [
+   "#a8612e",
+   "#c98245",
+   "#6b3a1e"
+  ],
+  "g": [
+   "nuts"
+  ]
+ },
+ "grietines-drebuciai-su-uogomis": {
+  "v": "cup",
+  "t": "bits",
+  "c": [
+   "#f6f2e6",
+   "#d6283e",
+   "#3a3d80"
+  ],
+  "g": [
+   "berries",
+   "mint"
+  ]
+ },
+ "danu-obuoliu-desertas": {
+  "v": "glass",
+  "t": "layers",
+  "c": [
+   "#d9b36a",
+   "#a7763d",
+   "#f6f0e0"
+  ],
+  "g": [
+   "cream",
+   "berries"
+  ],
+  "straw": false
+ },
+ "karstos-avietes-su-ledais": {
+  "v": "cup",
+  "t": "bits",
+  "c": [
+   "#f6efd9",
+   "#c8213e",
+   "#e0405a"
+  ],
+  "g": [
+   "sauce",
+   "mint"
+  ]
+ },
+ "sokoladiniai-avizu-rutuliukai": {
+  "v": "board",
+  "p": "ball",
+  "n": 7,
+  "c": [
+   "#5b3a28",
+   "#f6f1e6",
+   "#f6f1e6"
+  ],
+  "g": []
+ },
+ "kuciukai-su-aguonu-pienu": {
+  "v": "bowl",
+  "t": "liquid",
+  "c": [
+   "#cfc8c4",
+   "#d9a45e",
+   "#3a3540"
+  ],
+  "bowl": "#7d8a9a"
+ },
+ "vysniu-klafutis": {
+  "v": "dish",
+  "t": "crumb",
+  "c": [
+   "#e8c47a",
+   "#8e1e2c",
+   "#f6f1e1"
+  ],
+  "g": [
+   "berries",
+   "powder"
+  ],
+  "bowl": "#c9b8a0"
+ },
+ "obuoliu-trupininis": {
+  "v": "dish",
+  "t": "crumb",
+  "c": [
+   "#d6a25a",
+   "#e9cf8a",
+   "#f3ecd8"
+  ],
+  "g": [
+   "cream"
+  ],
+  "bowl": "#a8b8a0",
+  "s": 1
+ },
+ "duonos-ir-sviesto-pudingas": {
+  "v": "dish",
+  "p": "triangle",
+  "n": 6,
+  "t": "crumb",
+  "c": [
+   "#e0b066",
+   "#f3e2b0",
+   "#7a4a2a"
+  ],
+  "g": [
+   "powder"
+  ],
+  "bowl": "#d8c8b0"
+ },
+ "zabaione-su-uogomis": {
+  "v": "glass",
+  "t": "layers",
+  "c": [
+   "#f3d67a",
+   "#d9443e",
+   "#4a5a9a"
+  ],
+  "g": [
+   "berries"
+  ],
+  "straw": false
+ },
+ "plaukiojancios-salos": {
+  "v": "bowl",
+  "p": "ball",
+  "n": 3,
+  "t": "creamy",
+  "c": [
+   "#f3e2a0",
+   "#fbf8f0",
+   "#c98a3a"
+  ],
+  "g": [
+   "sauce"
+  ],
+  "bowl": "#9fb3c8"
+ },
+ "semifredas-su-migdolais": {
+  "v": "cake",
+  "n": 2,
+  "c": [
+   "#f6efd8",
+   "#e9d2a0",
+   "#c99a5a"
+  ],
+  "drip": false,
+  "g": [
+   "nuts"
+  ]
+ },
+ "kavos-granita": {
+  "v": "glass",
+  "t": "ice",
+  "c": [
+   "#6b432c",
+   "#4a2e1e",
+   "#f6f1e1"
+  ],
+  "g": [
+   "cream"
+  ],
+  "straw": false
+ },
+ "citrinu-sorbetas": {
+  "v": "cup",
+  "t": "plain",
+  "c": [
+   "#f6ec9a",
+   "#f3e27a",
+   "#6ea544"
+  ],
+  "g": [
+   "mint",
+   "lemon"
+  ]
+ },
+ "kriauses-raudonajame-vyne": {
+  "v": "plate",
+  "p": "oval",
+  "n": 3,
+  "t": "creamy",
+  "c": [
+   "#9b2c4a",
+   "#6a1a30",
+   "#f3ecd8"
+  ],
+  "g": [
+   "dollop",
+   "sauce"
+  ]
+ },
+ "persikai-melba": {
+  "v": "cup",
+  "p": "ball",
+  "n": 2,
+  "t": "creamy",
+  "c": [
+   "#f4b06a",
+   "#f3ecd8",
+   "#c8203a"
+  ],
+  "g": [
+   "sauce",
+   "berries"
+  ]
+ },
+ "citrininis-posetas": {
+  "v": "glass",
+  "t": "plain",
+  "c": [
+   "#f6eaa8",
+   "#f3e2a0",
+   "#c8203a"
+  ],
+  "g": [
+   "berries"
+  ],
+  "straw": false
+ },
+ "vasaros-uogu-pudingas": {
+  "v": "cake",
+  "n": 2,
+  "c": [
+   "#a8203a",
+   "#7a1530",
+   "#c0233a"
+  ],
+  "drip": true,
+  "g": [
+   "berries",
+   "cream"
+  ]
+ },
+ "keptas-pienas-leche-frita": {
+  "v": "plate",
+  "p": "square",
+  "n": 4,
+  "c": [
+   "#e0a44e",
+   "#f6e6b0",
+   "#8a5a2a"
+  ],
+  "g": [
+   "powder"
+  ]
+ },
+ "baba-de-camelo": {
+  "v": "cup",
+  "t": "creamy",
+  "c": [
+   "#c98a4a",
+   "#e0b07a",
+   "#d6b080"
+  ],
+  "g": [
+   "nuts"
+  ]
+ },
+ "serradura": {
+  "v": "glass",
+  "t": "layers",
+  "c": [
+   "#f6eed8",
+   "#d9b47a",
+   "#c9a066"
+  ],
+  "straw": false
+ },
+ "idaryti-kepti-persikai": {
+  "v": "dish",
+  "p": "ball",
+  "n": 4,
+  "t": "plain",
+  "c": [
+   "#f0a04e",
+   "#7a4a2a",
+   "#e07a3a"
+  ],
+  "g": [
+   "nuts"
+  ],
+  "bowl": "#b8a890"
+ },
+ "lukumades": {
+  "v": "plate",
+  "p": "ball",
+  "n": 7,
+  "c": [
+   "#d99a45",
+   "#e0a830",
+   "#a8642a"
+  ],
+  "g": [
+   "sauce",
+   "nuts"
+  ]
+ },
+ "arroz-con-leche": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#f6f1e1",
+   "#f3ecd8",
+   "#a8642a"
+  ],
+  "g": [
+   "powder",
+   "lemon"
+  ],
+  "bowl": "#c88a6a"
+ },
+ "braskes-su-balzamiko-actu": {
+  "v": "cup",
+  "p": "blob",
+  "n": 5,
+  "t": "bits",
+  "c": [
+   "#e8343f",
+   "#f6f0e0",
+   "#4a2a22"
+  ],
+  "g": [
+   "dollop",
+   "mint",
+   "sauce"
+  ]
+ },
+ "braskiu-ledai-be-masinos": {
+  "v": "cup",
+  "p": "ball",
+  "n": 2,
+  "t": "plain",
+  "c": [
+   "#f2a0b0",
+   "#e8434f",
+   "#c8203a"
+  ],
+  "g": [
+   "berries",
+   "mint"
+  ]
+ },
+ "macedonia-vaisiu-salotos": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#f0a03a",
+   "#e8434f",
+   "#9ad06a"
+  ],
+  "g": [
+   "mint"
+  ],
+  "bowl": "#e0d8c0"
+ },
+ "graikiska-manu-chalva": {
+  "v": "plate",
+  "p": "wedge",
+  "n": 3,
+  "c": [
+   "#d9a75a",
+   "#c98a3a",
+   "#8a5a2a"
+  ],
+  "g": [
+   "nuts",
+   "powder"
+  ]
+ },
+ "obuoliu-pyragas": {
+  "v": "pie",
+  "t": "crumb",
+  "p": "slice",
+  "n": 7,
+  "c": [
+   "#e8b860",
+   "#d89a4e",
+   "#c8a050"
+  ],
+  "g": [
+   "powder"
+  ]
+ },
+ "surio-pyragas": {
+  "v": "cake",
+  "c": [
+   "#f6ecd2",
+   "#d8a868",
+   "#f6efdf"
+  ],
+  "g": [
+   "berries"
+  ],
+  "n": 2,
+  "drip": false
+ },
+ "medutis": {
+  "v": "cake",
+  "c": [
+   "#d9a04a",
+   "#f3ecd8",
+   "#c88a3a"
+  ],
+  "g": [
+   "nuts"
+  ],
+  "n": 6,
+  "drip": false
+ },
+ "napoleonas": {
+  "v": "cake",
+  "c": [
+   "#f2d8a0",
+   "#f6efdf",
+   "#f6f6f6"
+  ],
+  "g": [
+   "powder"
+  ],
+  "n": 5,
+  "drip": false
+ },
+ "sacher-tortas": {
+  "v": "cake",
+  "c": [
+   "#5b3a28",
+   "#f2a030",
+   "#3a2016"
+  ],
+  "g": [
+   "cream"
+  ],
+  "n": 2
+ },
+ "morku-pyragas": {
+  "v": "cake",
+  "c": [
+   "#d8883e",
+   "#f6efdf",
+   "#f6efdf"
+  ],
+  "g": [
+   "nuts"
+  ],
+  "n": 3,
+  "drip": false
+ },
+ "raudonojo-aksomo-tortas": {
+  "v": "cake",
+  "c": [
+   "#b8203a",
+   "#f6efdf",
+   "#f6efdf"
+  ],
+  "g": [
+   "berries"
+  ],
+  "n": 3,
+  "drip": false
+ },
+ "juodojo-misko-tortas": {
+  "v": "cake",
+  "c": [
+   "#4a2a1e",
+   "#f6efdf",
+   "#3a2016"
+  ],
+  "g": [
+   "cream",
+   "berries"
+  ],
+  "n": 4
+ },
+ "citrinu-tarta": {
+  "v": "pie",
+  "t": "plain",
+  "c": [
+   "#f4dc5a",
+   "#e0a85a",
+   "#f6f1e1"
+  ],
+  "g": [
+   "cream",
+   "lemon"
+  ]
+ },
+ "tarte-tatin": {
+  "v": "pie",
+  "t": "plain",
+  "p": "slice",
+  "n": 8,
+  "c": [
+   "#c87a2a",
+   "#e0a85a",
+   "#a8501e"
+  ],
+  "g": [
+   "cream"
+  ]
+ },
+ "obuoliu-strudelis": {
+  "v": "loaf",
+  "c": [
+   "#e8bf78",
+   "#e8c070",
+   "#f6f6f6"
+  ],
+  "g": [
+   "powder",
+   "cream"
+  ],
+  "n": 0
+ },
+ "cinamonines-bandeles": {
+  "v": "board",
+  "p": "bun",
+  "n": 4,
+  "c": [
+   "#d8a05a",
+   "#8a4a22",
+   "#f6efdf"
+  ],
+  "g": [
+   "powder"
+  ]
+ },
+ "kruasanai": {
+  "v": "board",
+  "p": "bun",
+  "n": 3,
+  "c": [
+   "#dc9a44",
+   "#f2c878",
+   "#b8651e"
+  ]
+ },
+ "bananu-duona": {
+  "v": "loaf",
+  "c": [
+   "#9a6232",
+   "#e8c890",
+   "#d8b048"
+  ],
+  "g": [
+   "nuts"
+  ],
+  "n": 1
+ },
+ "melyniu-mafinai": {
+  "v": "board",
+  "p": "bun",
+  "n": 3,
+  "c": [
+   "#e0b060",
+   "#4a5aa8",
+   "#f6efdf"
+  ],
+  "g": [
+   "berries"
+  ]
+ },
+ "aguonu-vyniotinis": {
+  "v": "loaf",
+  "c": [
+   "#d8a05a",
+   "#2e2a30",
+   "#f6efdf"
+  ],
+  "g": [
+   "powder"
+  ],
+  "n": 0
+ },
+ "kuciukai": {
+  "v": "board",
+  "p": "ball",
+  "n": 9,
+  "c": [
+   "#d89a50",
+   "#c88a3a",
+   "#3a3a3a"
+  ]
+ },
+ "fokaca": {
+  "v": "board",
+  "p": "square",
+  "n": 1,
+  "c": [
+   "#e8b860",
+   "#5a8a3a",
+   "#d9442e"
+  ],
+  "g": [
+   "herb"
+  ]
+ },
+ "duona-be-minkymo": {
+  "v": "loaf",
+  "c": [
+   "#d9a860",
+   "#e8cfa0",
+   "#f2e8d0"
+  ],
+  "n": 3
+ },
+ "kisas-lorraine": {
+  "v": "pie",
+  "t": "plain",
+  "c": [
+   "#f2d06a",
+   "#d9a04a",
+   "#c8603a"
+  ],
+  "g": [
+   "herb"
+  ]
+ },
+ "skruzdelynas": {
+  "v": "cake",
+  "n": 2,
+  "c": [
+   "#e0a84e",
+   "#c98a3a",
+   "#9a5a2a"
+  ],
+  "drip": true,
+  "g": [
+   "nuts"
+  ]
+ },
+ "sausainiai-grybukai": {
+  "v": "board",
+  "p": "bun",
+  "n": 5,
+  "c": [
+   "#f3eee2",
+   "#b8763a",
+   "#5b3a28"
+  ]
+ },
+ "lasiniuociai": {
+  "v": "board",
+  "p": "crescent",
+  "n": 5,
+  "c": [
+   "#d99a45",
+   "#e8c88a",
+   "#b3503a"
+  ]
+ },
+ "kefyrinis-pyragas-su-uogomis": {
+  "v": "board",
+  "p": "square",
+  "n": 4,
+  "c": [
+   "#eac888",
+   "#4a5a9a",
+   "#f6f1e1"
+  ],
+  "g": [
+   "berries",
+   "powder"
+  ]
+ },
+ "varskes-ausytes": {
+  "v": "board",
+  "p": "triangle",
+  "n": 6,
+  "c": [
+   "#e0a84e",
+   "#f3dca0",
+   "#f6f1e1"
+  ],
+  "g": [
+   "powder"
+  ]
+ },
+ "sernikas": {
+  "v": "cake",
+  "n": 2,
+  "c": [
+   "#c98a46",
+   "#f6eed2",
+   "#e8d6a0"
+  ],
+  "drip": false
+ },
+ "paczki": {
+  "v": "board",
+  "p": "bun",
+  "n": 4,
+  "c": [
+   "#c98a46",
+   "#e8b060",
+   "#f6f1e1"
+  ],
+  "g": [
+   "powder"
+  ]
+ },
+ "mieline-velyku-boba": {
+  "v": "cake",
+  "n": 4,
+  "c": [
+   "#e8c060",
+   "#f3d67a",
+   "#f6f1e1"
+  ],
+  "drip": true,
+  "g": [
+   "powder"
+  ]
+ },
+ "mielines-bandeles-su-varske": {
+  "v": "board",
+  "p": "bun",
+  "n": 4,
+  "c": [
+   "#d99a45",
+   "#f6eed2",
+   "#b3702a"
+  ]
+ },
+ "mielinis-slyvu-pyragas": {
+  "v": "board",
+  "p": "square",
+  "n": 4,
+  "c": [
+   "#5a2a5a",
+   "#e0b066",
+   "#f6f1e1"
+  ],
+  "g": [
+   "powder"
+  ]
+ },
+ "bienenstich": {
+  "v": "cake",
+  "n": 3,
+  "c": [
+   "#e8c070",
+   "#f6eed2",
+   "#c98a3a"
+  ],
+  "drip": false,
+  "g": [
+   "nuts"
+  ]
+ },
+ "vysniu-pyragas-su-trupineliais": {
+  "v": "board",
+  "p": "square",
+  "n": 4,
+  "c": [
+   "#8e1e2c",
+   "#e8c47a",
+   "#f3dca0"
+  ],
+  "g": [
+   "powder"
+  ]
+ },
+ "marmurinis-keksas": {
+  "v": "cake",
+  "n": 4,
+  "c": [
+   "#e8c070",
+   "#5b3a28",
+   "#5b3a28"
+  ],
+  "drip": false,
+  "g": [
+   "powder"
+  ]
+ },
+ "dunojaus-bangos": {
+  "v": "cake",
+  "n": 3,
+  "c": [
+   "#f3e2a8",
+   "#6b432c",
+   "#3a2418"
+  ],
+  "drip": false,
+  "g": [
+   "berries"
+  ]
+ },
+ "citrininis-keksas-su-glaistu": {
+  "v": "loaf",
+  "n": 0,
+  "c": [
+   "#f0d27a",
+   "#f6f1e1",
+   "#f3e27a"
+  ],
+  "g": [
+   "lemon"
+  ]
+ },
+ "vokiskas-svogunu-pyragas": {
+  "v": "pie",
+  "t": "crumb",
+  "c": [
+   "#eccf8a",
+   "#d99a45",
+   "#8a5a2a"
+  ],
+  "g": [
+   "onion",
+   "herb"
+  ],
+  "s": 1
+ },
+ "linco-tortas": {
+  "v": "pie",
+  "t": "plain",
+  "c": [
+   "#b8203a",
+   "#a8642a",
+   "#f6f1e1"
+  ],
+  "lattice": true,
+  "g": [
+   "powder"
+  ]
+ },
+ "vaniliniai-riestaineliai": {
+  "v": "board",
+  "p": "crescent",
+  "n": 6,
+  "c": [
+   "#f3e2b0",
+   "#e8c888",
+   "#f6f1e1"
+  ],
+  "g": [
+   "powder"
+  ]
+ },
+ "buchteln": {
+  "v": "dish",
+  "p": "bun",
+  "n": 6,
+  "t": "crumb",
+  "c": [
+   "#d99a45",
+   "#f6e0a8",
+   "#9b1b30"
+  ],
+  "g": [
+   "powder"
+  ],
+  "bowl": "#a8b8c8"
+ },
+ "kladdkaka": {
+  "v": "pie",
+  "t": "plain",
+  "c": [
+   "#4a2a1e",
+   "#3a2418",
+   "#f6f1e1"
+  ],
+  "g": [
+   "cream",
+   "berries",
+   "powder"
+  ]
+ },
+ "svediskos-semlos": {
+  "v": "board",
+  "p": "bun",
+  "n": 2,
+  "c": [
+   "#d99a45",
+   "#f6f1e1",
+   "#e8c888"
+  ],
+  "g": [
+   "cream",
+   "powder"
+  ]
+ },
+ "daniskas-svajoniu-pyragas": {
+  "v": "board",
+  "p": "square",
+  "n": 4,
+  "c": [
+   "#a8642a",
+   "#f0d690",
+   "#c98a3a"
+  ],
+  "g": [
+   "nuts"
+  ]
+ },
+ "imbieriniai-sausainiai": {
+  "v": "board",
+  "p": "blob",
+  "n": 6,
+  "c": [
+   "#a8542a",
+   "#8a4520",
+   "#f6f1e1"
+  ]
+ },
+ "viktorijos-biskvitas": {
+  "v": "cake",
+  "n": 2,
+  "c": [
+   "#f0d690",
+   "#c8203a",
+   "#f6f1e1"
+  ],
+  "drip": false,
+  "g": [
+   "powder"
+  ]
+ },
+ "citrininis-keksas-su-sirupu": {
+  "v": "loaf",
+  "n": 0,
+  "c": [
+   "#e8c060",
+   "#f3e27a",
+   "#f6f1e1"
+  ],
+  "g": [
+   "lemon",
+   "powder"
+  ]
+ },
+ "angliski-skonai": {
+  "v": "board",
+  "p": "bun",
+  "n": 4,
+  "c": [
+   "#e0b066",
+   "#c8203a",
+   "#f6f1e1"
+  ],
+  "g": [
+   "cream"
+  ]
+ },
+ "bakewell-tarta": {
+  "v": "pie",
+  "t": "plain",
+  "c": [
+   "#f6f1e1",
+   "#d99a45",
+   "#c8203a"
+  ],
+  "g": [
+   "berries",
+   "nuts"
+  ]
+ },
+ "banoffee-pyragas": {
+  "v": "pie",
+  "t": "creamy",
+  "c": [
+   "#f6f1e1",
+   "#a8642a",
+   "#f3e27a"
+  ],
+  "g": [
+   "cream",
+   "sauce"
+  ]
+ },
+ "airiska-sodos-duona": {
+  "v": "loaf",
+  "n": 2,
+  "c": [
+   "#b8803a",
+   "#e8d0a0",
+   "#8a5a2a"
+  ]
+ },
+ "kriausiu-ir-migdolu-tarta": {
+  "v": "pie",
+  "p": "slice",
+  "n": 6,
+  "t": "crumb",
+  "c": [
+   "#e8d6a0",
+   "#d99a45",
+   "#c8a060"
+  ],
+  "g": [
+   "nuts"
+  ]
+ },
+ "braskiu-tarta-su-vaniliniu-kremu": {
+  "v": "pie",
+  "p": "blob",
+  "n": 8,
+  "t": "creamy",
+  "c": [
+   "#f6e6a8",
+   "#e0a84e",
+   "#e8343f"
+  ],
+  "g": [
+   "berries",
+   "mint"
+  ]
+ },
+ "madlenos": {
+  "v": "board",
+  "p": "oval",
+  "n": 5,
+  "c": [
+   "#e8b060",
+   "#f0d27a",
+   "#f6f1e1"
+  ],
+  "g": [
+   "powder"
+  ]
+ },
+ "prancuziskas-jogurtinis-pyragas": {
+  "v": "pie",
+  "t": "plain",
+  "c": [
+   "#f0d27a",
+   "#e0b066",
+   "#f6f1e1"
+  ],
+  "g": [
+   "lemon",
+   "powder"
+  ]
+ },
+ "briose": {
+  "v": "loaf",
+  "n": 3,
+  "c": [
+   "#d98a2a",
+   "#f3dca0",
+   "#b8601e"
+  ]
+ },
+ "surio-ir-kumpio-keksas": {
+  "v": "loaf",
+  "n": 1,
+  "c": [
+   "#c9904a",
+   "#e8949a",
+   "#6ea544"
+  ],
+  "g": [
+   "cheese"
+  ]
+ },
+ "poru-tarta": {
+  "v": "pie",
+  "t": "creamy",
+  "c": [
+   "#e8e0a0",
+   "#d99a45",
+   "#8ab060"
+  ],
+  "g": [
+   "herb"
+  ]
+ },
+ "pomidoru-tarta-su-garstyciomis": {
+  "v": "pie",
+  "p": "slice",
+  "n": 7,
+  "t": "plain",
+  "c": [
+   "#d9442e",
+   "#e0a84e",
+   "#d9b030"
+  ],
+  "g": [
+   "herb",
+   "cheese"
+  ]
+ },
+ "pissaladiere": {
+  "v": "pie",
+  "t": "crumb",
+  "c": [
+   "#c8904a",
+   "#e0b066",
+   "#2a2a2a"
+  ],
+  "g": [
+   "onion",
+   "herb"
+  ]
+ },
+ "karaliaus-pyragas": {
+  "v": "pie",
+  "t": "plain",
+  "c": [
+   "#d99a45",
+   "#c87a2a",
+   "#f6f1e1"
+  ]
+ },
+ "torta-caprese": {
+  "v": "pie",
+  "t": "crumb",
+  "c": [
+   "#4a2a1e",
+   "#5b3a28",
+   "#f6f1e1"
+  ],
+  "g": [
+   "powder",
+   "nuts"
+  ]
+ },
+ "mociutes-tortas": {
+  "v": "pie",
+  "t": "creamy",
+  "c": [
+   "#f3dca0",
+   "#d99a45",
+   "#f3ecd8"
+  ],
+  "g": [
+   "nuts",
+   "powder"
+  ]
+ },
+ "uogienes-krostata": {
+  "v": "pie",
+  "t": "plain",
+  "c": [
+   "#c0233a",
+   "#e0a84e",
+   "#f6f1e1"
+  ],
+  "lattice": true
+ },
+ "velyku-pyragas-su-spinatais-ir-rikota": {
+  "v": "pie",
+  "p": "blob",
+  "n": 1,
+  "t": "plain",
+  "c": [
+   "#4a7a3a",
+   "#d99a45",
+   "#f6f1e1"
+  ],
+  "g": [
+   "egg"
+  ]
+ },
+ "ciabata": {
+  "v": "loaf",
+  "n": 0,
+  "c": [
+   "#d9b07a",
+   "#f3e6c8",
+   "#f6f1e1"
+  ]
+ },
+ "tarta-de-santiago": {
+  "v": "pie",
+  "t": "plain",
+  "c": [
+   "#e8c070",
+   "#d99a45",
+   "#f6f1e1"
+  ],
+  "g": [
+   "powder"
+  ]
+ },
+ "limonadas": {
+  "v": "glass",
+  "t": "ice",
+  "c": [
+   "#f3e27a",
+   "#f2d33c",
+   "#9ad06a"
+  ],
+  "g": [
+   "lemon",
+   "mint"
+  ]
+ },
+ "mojito": {
+  "v": "glass",
+  "t": "ice",
+  "c": [
+   "#e8f2d8",
+   "#9ad06a",
+   "#5aa03a"
+  ],
+  "g": [
+   "mint",
+   "lemon"
+  ]
+ },
+ "aperol-spritz": {
+  "v": "glass",
+  "t": "ice",
+  "c": [
+   "#f2702a",
+   "#f6a040",
+   "#f2a030"
+  ],
+  "g": [
+   "lemon"
+  ],
+  "straw": false
+ },
+ "sangrija": {
+  "v": "jar",
+  "t": "bits",
+  "c": [
+   "#8a1e2e",
+   "#f2902a",
+   "#e8c040"
+  ],
+  "g": [
+   "lemon",
+   "mint"
+  ]
+ },
+ "karstas-sokoladas": {
+  "v": "mug",
+  "t": "plain",
+  "c": [
+   "#5b3a28",
+   "#6b432c",
+   "#f3ecd8"
+  ],
+  "g": [
+   "cream",
+   "powder"
+  ],
+  "s": 1,
+  "bowl": "#c8402e"
+ },
+ "glintveinas": {
+  "v": "mug",
+  "t": "plain",
+  "c": [
+   "#7a1e2a",
+   "#f2902a",
+   "#a8601e"
+  ],
+  "g": [
+   "lemon"
+  ],
+  "s": 1,
+  "bowl": "#f2ede2"
+ },
+ "mango-lassi": {
+  "v": "glass",
+  "t": "plain",
+  "c": [
+   "#f6b830",
+   "#f6d070",
+   "#6ea544"
+  ],
+  "g": [
+   "mint"
+  ]
+ },
+ "brasku-kokteilis": {
+  "v": "glass",
+  "t": "plain",
+  "c": [
+   "#f4a0b0",
+   "#f6d0d8",
+   "#d8304a"
+  ],
+  "g": [
+   "cream",
+   "berries"
+  ]
+ },
+ "duonos-gira": {
+  "v": "jar",
+  "t": "plain",
+  "c": [
+   "#6a3a1e",
+   "#8a5a2e",
+   "#e8d8b0"
+  ]
+ },
+ "uogu-glotnutis": {
+  "v": "glass",
+  "t": "bits",
+  "c": [
+   "#8a3a6a",
+   "#c8304a",
+   "#4a5aa8"
+  ],
+  "g": [
+   "berries",
+   "mint"
+  ]
+ },
+ "obuoliu-kompotas": {
+  "v": "jar",
+  "t": "bits",
+  "c": [
+   "#f3e2a0",
+   "#e8c060",
+   "#d9442e"
+  ]
+ },
+ "dziovintu-vaisiu-kompotas": {
+  "v": "jar",
+  "t": "bits",
+  "c": [
+   "#a8642a",
+   "#5a2a2a",
+   "#e0a040"
+  ]
+ },
+ "spanguoliu-morsas": {
+  "v": "glass",
+  "t": "ice",
+  "c": [
+   "#c0233a",
+   "#8e1e2c",
+   "#6ea544"
+  ],
+  "g": [
+   "berries",
+   "mint"
+  ]
+ },
+ "imbierine-arbata": {
+  "v": "mug",
+  "t": "plain",
+  "c": [
+   "#e8c060",
+   "#d9a040",
+   "#f3e27a"
+  ],
+  "g": [
+   "lemon",
+   "mint"
+  ],
+  "s": 1,
+  "bowl": "#8aa8b8"
+ },
+ "ledine-persiku-arbata": {
+  "v": "glass",
+  "t": "ice",
+  "c": [
+   "#d98a3a",
+   "#f4b06a",
+   "#9ad06a"
+  ],
+  "g": [
+   "lemon",
+   "mint"
+  ]
+ },
+ "graikiska-frape-kava": {
+  "v": "glass",
+  "t": "ice",
+  "c": [
+   "#a8744a",
+   "#e8d2b0",
+   "#5b3a28"
+  ]
+ },
+ "airiska-kava": {
+  "v": "glass",
+  "t": "layers",
+  "c": [
+   "#3a2418",
+   "#f3ecd8",
+   "#6b432c"
+  ],
+  "straw": false,
+  "s": 1
+ },
+ "bellini": {
+  "v": "glass",
+  "t": "plain",
+  "c": [
+   "#f4b884",
+   "#f6d0a0",
+   "#f08a5d"
+  ],
+  "straw": false
+ },
+ "grogas": {
+  "v": "mug",
+  "t": "plain",
+  "c": [
+   "#a8541e",
+   "#c87a30",
+   "#e8b040"
+  ],
+  "g": [
+   "lemon"
+  ],
+  "s": 1,
+  "bowl": "#7a4a3a"
+ },
+ "eggnog": {
+  "v": "glass",
+  "t": "plain",
+  "c": [
+   "#f6e6a8",
+   "#f3ecd8",
+   "#a8642a"
+  ],
+  "g": [
+   "cream",
+   "powder"
+  ],
+  "straw": false
+ },
+ "ajranas": {
+  "v": "glass",
+  "t": "plain",
+  "c": [
+   "#f8f6ee",
+   "#f3f0e6",
+   "#6ea544"
+  ],
+  "g": [
+   "mint"
+  ]
+ },
+ "sbitenis": {
+  "v": "mug",
+  "t": "plain",
+  "c": [
+   "#b86a2a",
+   "#d99a45",
+   "#e0b050"
+  ],
+  "s": 1,
+  "bowl": "#a8584a"
+ }
+}

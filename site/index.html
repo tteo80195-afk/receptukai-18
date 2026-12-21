@@ -1,0 +1,625 @@
+<title>Kas šaldytuve</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Onest:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: a fridge door on the left (the products you tick, like magnets on a shopping list),
+   the menu of what you can cook on the right. Palette from šaltibarščiai: beet pink, dill green, yolk, kefir white. */
+:root{
+  --paper:#FBF7F8; --surface:#FFFFFF; --ink:#24121C; --muted:#6F5B65; --line:#EADFE4;
+  --beet:#B3124E; --pink:#F0639A; --pink-soft:#FDE7EF; --dill:#2E6B3B; --dill-soft:#E3F1E2; --yolk:#9A6A00; --yolk-soft:#FBF0D3;
+  --shadow:0 1px 2px rgba(36,18,28,.06),0 14px 34px -14px rgba(36,18,28,.28);
+  --display:"Abril Fatface","Playfair Display",Didot,"Bodoni MT",Georgia,serif;
+  --body:"Onest","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --fs-0:.8125rem; --fs-1:.9375rem; --fs-2:1.0625rem; --fs-4:clamp(1.6rem,3vw,2.3rem); --fs-5:clamp(2.2rem,5vw,3.6rem);
+  --r:16px; --art-bg:#FFFDFB;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#180D14; --surface:#23131C; --ink:#F8EEF2; --muted:#B9A2AD; --line:#3B2531;
+    --beet:#FF82AE; --pink:#F0639A; --pink-soft:#3B1728; --dill:#93CF8A; --dill-soft:#1D3122; --yolk:#F6C453; --yolk-soft:#3A2E12;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 16px 36px -14px rgba(0,0,0,.7); color-scheme:dark; --art-bg:#F4ECE6;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#180D14; --surface:#23131C; --ink:#F8EEF2; --muted:#B9A2AD; --line:#3B2531;
+  --beet:#FF82AE; --pink:#F0639A; --pink-soft:#3B1728; --dill:#93CF8A; --dill-soft:#1D3122; --yolk:#F6C453; --yolk-soft:#3A2E12;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 16px 36px -14px rgba(0,0,0,.7); color-scheme:dark; --art-bg:#F4ECE6;
+}
+*,*::before,*::after{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:400 1rem/1.55 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--paper)}
+h1,h2,h3,p,ul,ol,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0}
+img{display:block}
+:focus-visible{outline:3px solid var(--beet);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1400px;margin-inline:auto;padding-left:max(clamp(16px,3vw,40px),env(safe-area-inset-left,0px));padding-right:max(clamp(16px,3vw,40px),env(safe-area-inset-right,0px))}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.eyebrow{font-size:var(--fs-0);font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--beet)}
+.link{color:var(--beet);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- top bar ---------- */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);border-bottom:1px solid var(--line)}
+.bar-in{display:flex;align-items:center;gap:clamp(10px,2vw,22px);padding-block:10px}
+.brand{font:400 1.6rem/1 var(--display);text-decoration:none;flex:none}
+.brand b{color:var(--pink);font-weight:400}
+.search{flex:1;min-width:0;display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:0 16px;height:42px;max-width:520px;margin-left:auto}
+.search:focus-within{border-color:var(--beet);box-shadow:0 0 0 3px var(--pink-soft)}
+.search svg{flex:none;width:18px;height:18px;stroke:var(--muted)}
+.search input{flex:1;min-width:0;border:0;background:none;outline:0;height:100%;font-size:1rem}
+.search input::placeholder{color:var(--muted)}
+.search input::-webkit-search-cancel-button{-webkit-appearance:none}
+.pill-btn{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-weight:600;font-size:var(--fs-1);white-space:nowrap;flex:none}
+.pill-btn .heart{color:var(--pink);font-size:1.05rem;line-height:1}
+.pill-btn b{font-variant-numeric:tabular-nums;font-weight:600;color:var(--muted)}
+.pill-btn[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.pill-btn[aria-pressed="true"] b{color:inherit}
+@media (max-width:640px){.pill-btn .lbl{display:none}.pill-btn{padding:0 13px}.brand{font-size:1.35rem}}
+
+/* ---------- intro ---------- */
+.intro{padding-block:clamp(22px,4vw,44px) clamp(14px,2vw,22px);display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 32px}
+.intro h1{font:400 var(--fs-5)/1 var(--display);text-wrap:balance;margin-top:.25em}
+.intro h1 em{font-style:normal;color:var(--pink)}
+.intro p{color:var(--muted);max-width:36em;font-size:var(--fs-2)}
+
+/* ---------- app layout ---------- */
+.app{display:grid;grid-template-columns:minmax(300px,360px) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start;padding-bottom:40px}
+@media (max-width:900px){.app{grid-template-columns:minmax(0,1fr)}}
+
+/* fridge panel */
+.fridge{position:sticky;top:76px;background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);display:flex;flex-direction:column;max-height:calc(100vh - 96px);min-width:0}
+@media (max-width:900px){.fridge{position:static;max-height:none}}
+.f-head{padding:18px 18px 12px;border-bottom:1px solid var(--line);display:grid;gap:12px}
+.f-title{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.f-title h2{font:400 1.6rem/1 var(--display)}
+.f-title button{font-size:var(--fs-0)}
+.mine{display:flex;flex-wrap:wrap;gap:6px;min-height:34px;align-content:flex-start}
+.mine .none{color:var(--muted);font-size:var(--fs-1);line-height:1.4}
+.tag{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 8px 0 12px;border-radius:999px;background:var(--dill);color:var(--paper);font-size:var(--fs-0);font-weight:600}
+.tag span{font-size:1rem;line-height:1;opacity:.8}
+.psearch{display:flex;align-items:center;gap:8px;height:40px;border:1px solid var(--line);border-radius:12px;padding:0 12px;background:var(--paper)}
+.psearch:focus-within{border-color:var(--dill)}
+.psearch input{flex:1;min-width:0;border:0;background:none;outline:0;font-size:var(--fs-1)}
+.psearch svg{width:16px;height:16px;stroke:var(--muted);flex:none}
+.staple{display:flex;gap:10px;align-items:flex-start;font-size:var(--fs-0);color:var(--muted);line-height:1.4;cursor:pointer}
+.staple input{flex:none;margin-top:2px;accent-color:var(--dill);width:16px;height:16px}
+.staple b{color:var(--ink);font-weight:600}
+.f-body{overflow-y:auto;overscroll-behavior:contain;padding:6px 18px 18px;min-height:0}
+@media (max-width:900px){.f-body{max-height:min(62vh,560px)}}
+.pgroup h3{position:sticky;top:0;background:var(--surface);z-index:1;font-size:.6875rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--beet);padding:14px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.pc{height:32px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-size:var(--fs-0);font-weight:500;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis;transition:background .15s ease,border-color .15s ease}
+.pc:hover{border-color:var(--muted)}
+.pc[aria-pressed="true"]{background:var(--dill);border-color:var(--dill);color:var(--paper);font-weight:600}
+.pc[aria-pressed="true"]::before{content:"✓ "}
+.jump{display:none}
+@media (max-width:900px){.jump{display:flex;position:sticky;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:3;margin:0 18px 14px;justify-content:center;height:46px;align-items:center;border-radius:999px;background:var(--beet);color:var(--paper);font-weight:600;text-decoration:none;box-shadow:var(--shadow)}}
+.f-empty{color:var(--muted);font-size:var(--fs-1);padding:14px 0}
+
+/* results */
+.results{min-width:0}
+.r-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px;padding-bottom:14px}
+.r-head h2{font:400 var(--fs-4)/1.05 var(--display);text-wrap:balance}
+.r-head h2 b{font-weight:400;color:var(--pink)}
+.r-head p{color:var(--muted);font-size:var(--fs-1)}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding-block:12px;border-block:1px solid var(--line);margin-bottom:22px}
+.chip{height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-size:var(--fs-1);font-weight:500;display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper);font-weight:600}
+.chip:hover{border-color:var(--muted)}
+.tools select{height:36px;border-radius:999px;border:1px solid var(--line);background:var(--surface);padding:0 12px;font:inherit;font-size:var(--fs-1);color:var(--ink);max-width:100%}
+.tools .sp{flex:1}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(clamp(160px,40vw,240px),1fr));gap:clamp(22px,3vw,32px) clamp(12px,1.6vw,22px)}
+.dish{position:relative;min-width:0;display:flex;flex-direction:column;gap:8px}
+.dish .hit{position:absolute;inset:0;z-index:1;border-radius:var(--r)}
+.ph{position:relative;aspect-ratio:4/3;border-radius:var(--r);overflow:hidden;background:var(--c,var(--line))}
+.ph{background:var(--art-bg);border:1px solid var(--line)}
+.ph svg{width:100%;height:100%;display:block;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.dish:hover .ph svg{transform:scale(1.05) rotate(-1.5deg)}
+.ini{display:grid;place-items:center;width:100%;height:100%;background:var(--pink-soft);color:var(--beet);font:400 3rem/1 var(--display)}
+.r-nav .ini{width:64px;height:64px;flex:none;border-radius:50%;font-size:1.6rem}
+.badge{position:absolute;left:10px;bottom:10px;display:flex;gap:6px;flex-wrap:wrap}
+.badge span{border-radius:999px;font-size:.6875rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;background:rgba(255,255,255,.94);color:#24121C}
+.badge .ok{background:#2E6B3B;color:#fff}
+.fav{position:absolute;z-index:2;top:8px;right:8px;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.92);color:#8a7580;display:grid;place-items:center;font-size:1.05rem;line-height:1;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.fav[aria-pressed="true"]{color:#E0296F}
+.nm{font:600 var(--fs-2)/1.25 var(--body);text-wrap:balance}
+.dish:hover .nm{color:var(--beet)}
+.meta{display:flex;gap:8px;font-size:var(--fs-0);color:var(--muted);min-width:0}
+.meta span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta .t{margin-left:auto;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums;flex:none}
+.bar-m{height:5px;border-radius:999px;background:var(--line);overflow:hidden}
+.bar-m i{display:block;height:100%;background:var(--dill);border-radius:999px}
+.notes{display:grid;gap:3px;font-size:var(--fs-0);line-height:1.35}
+.notes .miss{color:var(--yolk)}
+.notes .sub{color:var(--muted)}
+.notes b{font-weight:600}
+.more{display:flex;justify-content:center;padding-top:30px}
+.btn{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 24px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink)}
+.btn.primary{background:var(--beet);border-color:var(--beet);color:var(--paper)}
+.empty{padding:30px 0;max-width:36em}
+.empty h3{font:400 var(--fs-4)/1.1 var(--display);margin-bottom:8px}
+.empty p{color:var(--muted);margin-bottom:16px}
+.starter{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+
+/* footer */
+.foot{border-top:1px solid var(--line);padding-block:30px 44px;color:var(--muted);font-size:var(--fs-1)}
+.foot p{max-width:62em}
+.foot p+p{margin-top:8px}
+
+/* ---------- recipe sheet (styles) ---------- */
+.sheet{position:fixed;inset:0;z-index:100;background:var(--paper);overflow-y:auto;overscroll-behavior:contain;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.sheet-bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.sheet-bar .wrap{display:flex;align-items:center;gap:10px;padding-block:9px}
+.back{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 16px 0 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-weight:600;font-size:var(--fs-1)}
+.sheet-bar .sp{flex:1}
+.recipe{max-width:1180px}
+.r-top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,60px);align-items:center;padding-block:clamp(20px,4vw,48px) clamp(20px,3vw,36px)}
+.r-top.nophoto{grid-template-columns:minmax(0,1fr)}
+.r-top h1{font:400 clamp(2.1rem,5vw,3.9rem)/1.02 var(--display);text-wrap:balance;margin-block:.3em .35em;overflow-wrap:anywhere}
+#r-title:focus{outline:none}
+.r-top .lead{font-size:clamp(1.05rem,1.4vw,1.2rem);color:var(--muted);max-width:34em}
+.r-photo{background:var(--art-bg);border:1px solid var(--line);border-radius:22px;aspect-ratio:4/3;overflow:hidden}
+.r-photo svg{width:100%;height:100%;display:block}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:14px 18px;margin-top:22px;padding-block:16px;border-block:1px solid var(--line)}
+.facts dt{font-size:.6875rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.facts dd{margin:3px 0 0;font-weight:600;font-size:var(--fs-2);font-variant-numeric:tabular-nums}
+.lvl{display:inline-flex;gap:4px;margin-right:7px;vertical-align:middle}
+.lvl i{width:9px;height:9px;border-radius:50%;background:var(--line)}
+.lvl i.on{background:var(--beet)}
+.have{margin-bottom:clamp(24px,3vw,36px);background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:clamp(16px,2.4vw,24px)}
+.have h2{font:400 1.5rem/1.1 var(--display);margin-bottom:12px}
+.have ul{display:flex;flex-wrap:wrap;gap:6px}
+.have li{display:inline-flex;align-items:center;gap:6px;min-height:30px;padding:4px 12px;border-radius:999px;font-size:var(--fs-0);font-weight:500;border:1px solid var(--line);line-height:1.3}
+.have li.y{background:var(--dill-soft);border-color:transparent;color:var(--dill);font-weight:600}
+.have li.s{background:var(--yolk-soft);border-color:transparent}
+.have li.m{color:var(--muted);border-style:dashed}
+.have li.c{color:var(--beet);border-color:var(--beet);font-weight:600}
+.have .legend{margin-top:12px;font-size:var(--fs-0);color:var(--muted)}
+.r-body{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,4vw,60px);align-items:start;padding-bottom:clamp(32px,5vw,64px)}
+.r-body h2{font:400 var(--fs-4)/1.05 var(--display);margin-bottom:16px}
+.ing{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,2.4vw,28px);position:sticky;top:76px}
+.ing h3{font-size:var(--fs-0);font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--beet);margin:18px 0 4px}
+.ing h3:first-of-type{margin-top:0}
+.ing li label{display:flex;gap:12px;align-items:flex-start;padding:9px 0;border-bottom:1px dotted var(--line);cursor:pointer;line-height:1.4}
+.ing li:last-child label{border-bottom:0}
+.ing input{appearance:none;-webkit-appearance:none;flex:none;width:20px;height:20px;margin:1px 0 0;border:1.5px solid var(--muted);border-radius:6px;display:grid;place-items:center;cursor:pointer;background:var(--surface)}
+.ing input:checked{background:var(--dill);border-color:var(--dill)}
+.ing input:checked::after{content:"";width:10px;height:5px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:translateY(-1px) rotate(-45deg)}
+.ing input:checked+span{color:var(--muted);text-decoration:line-through}
+.steps{counter-reset:s;display:grid;gap:22px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:clamp(40px,5vw,56px) minmax(0,1fr);gap:6px 14px;align-items:start;font-size:var(--fs-2);line-height:1.6;max-width:44em}
+.steps li::before{content:counter(s);font:400 clamp(2rem,3.4vw,2.6rem)/.95 var(--display);color:var(--pink)}
+.tip{margin-top:30px;background:var(--dill-soft);border-radius:18px;padding:18px 22px;max-width:46em}
+.tip b{display:block;font-size:var(--fs-0);letter-spacing:.12em;text-transform:uppercase;color:var(--dill);margin-bottom:4px}
+.srcs{margin-top:22px;font-size:var(--fs-0);color:var(--muted);max-width:52em;overflow-wrap:anywhere}
+.r-nav{display:grid;grid-template-columns:1fr 1fr;gap:16px;border-top:1px solid var(--line);padding-block:24px 56px}
+.r-nav a{display:flex;align-items:center;gap:14px;text-decoration:none;min-width:0}
+.r-nav a.next{flex-direction:row-reverse;text-align:right}
+.r-nav .mini{width:88px;height:66px;flex:none;border-radius:12px;background:var(--art-bg);border:1px solid var(--line);overflow:hidden}
+.r-nav .mini svg{width:100%;height:100%;display:block}
+.r-nav small{display:block;font-size:.6875rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.r-nav span{font-weight:600;min-width:0;overflow-wrap:anywhere}
+@media (max-width:860px){.r-top,.r-body{grid-template-columns:1fr}.r-photo{order:-1}.ing{position:static}}
+.credits{max-width:980px;padding-block:28px 64px}
+.credits h1{font:400 var(--fs-4)/1.05 var(--display);margin-bottom:8px}
+.credits>p{color:var(--muted);max-width:56em;margin-bottom:22px}
+.credits li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:4px 18px;padding:9px 0;border-bottom:1px solid var(--line);font-size:var(--fs-1)}
+.credits li span{color:var(--muted);overflow-wrap:anywhere}
+@media (max-width:560px){.credits li{grid-template-columns:1fr}}
+.sync{font-size:.75rem;color:var(--muted);display:flex;align-items:center;gap:6px}
+.sync i{width:7px;height:7px;border-radius:50%;background:var(--line);flex:none}
+.sync.on i{background:var(--dill)}
+.r-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.act{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-weight:600;font-size:var(--fs-1)}
+.act.primary{background:var(--beet);border-color:var(--beet);color:var(--paper)}
+.have .act{margin-top:14px}
+.portions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:-6px 0 14px;font-size:var(--fs-1);color:var(--muted)}
+.portions button{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--paper);font-size:1.1rem;font-weight:600;color:var(--ink)}
+.portions b{color:var(--ink);font-variant-numeric:tabular-nums;min-width:2ch;text-align:center}
+.portions small{display:block;width:100%;font-size:.75rem}
+.shop{max-width:760px;padding-block:28px 80px}
+.shop h1{font:400 var(--fs-5)/1 var(--display);margin-bottom:8px}
+.shop>p{color:var(--muted);margin-bottom:18px}
+.shop ul{border-top:1px solid var(--line)}
+.shop li{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.shop li label{flex:1;display:flex;gap:12px;align-items:center;cursor:pointer;min-width:0}
+.shop li input{width:22px;height:22px;accent-color:var(--dill);flex:none}
+.shop li span{min-width:0;overflow-wrap:anywhere}
+.shop li small{display:block;color:var(--muted);font-size:var(--fs-0)}
+.shop li input:checked+span{text-decoration:line-through;color:var(--muted)}
+.shop li .x{width:34px;height:34px;border-radius:50%;color:var(--muted);font-size:1.2rem;flex:none}
+.shop .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.shop form{display:flex;gap:8px;margin-bottom:16px}
+.shop form input{flex:1;min-width:0;height:44px;border:1px solid var(--line);border-radius:12px;padding:0 14px;background:var(--surface)}
+.cook{position:fixed;inset:0;z-index:150;background:var(--paper);display:flex;flex-direction:column;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+.cook-top{display:flex;align-items:center;gap:10px;padding:12px max(16px,env(safe-area-inset-right,0px)) 12px max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line)}
+.cook-top b{flex:1;min-width:0;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cook-main{flex:1;overflow-y:auto;display:flex;flex-direction:column;justify-content:center;padding:24px max(20px,env(safe-area-inset-right,0px)) 24px max(20px,env(safe-area-inset-left,0px));max-width:900px;width:100%;margin-inline:auto}
+.cook-main .num{font:400 clamp(3rem,9vw,5rem)/1 var(--display);color:var(--pink)}
+.cook-main .num small{font-size:.35em;color:var(--muted);font-family:var(--body)}
+.cook-main p{font-size:clamp(1.3rem,3.4vw,2rem);line-height:1.45;margin-top:14px}
+.timers{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.tmr{display:inline-flex;align-items:center;gap:8px;height:46px;padding:0 18px;border-radius:999px;border:1.5px solid var(--dill);color:var(--dill);font-weight:600;font-size:1rem;font-variant-numeric:tabular-nums}
+.cook-nav{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:12px max(16px,env(safe-area-inset-right,0px)) 14px max(16px,env(safe-area-inset-left,0px));border-top:1px solid var(--line)}
+.cook-nav button{height:56px;border-radius:16px;font-weight:600;font-size:1.05rem;border:1px solid var(--line);background:var(--surface)}
+.cook-nav button.next{background:var(--beet);border-color:var(--beet);color:var(--paper)}
+.cook-nav button:disabled{opacity:.4}
+.timerbar{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:160;display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+.timerbar button{height:40px;padding:0 14px;border-radius:999px;background:var(--ink);color:var(--paper);font-weight:600;font-variant-numeric:tabular-nums;box-shadow:var(--shadow)}
+.timerbar button.done{background:var(--beet)}
+.toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:200;background:var(--ink);color:var(--paper);padding:11px 20px;border-radius:999px;font-weight:600;font-size:var(--fs-1);box-shadow:var(--shadow);max-width:calc(100% - 32px)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+
+<header class="bar" id="top">
+  <div class="wrap bar-in">
+    <a class="brand" href="#top">Skanaus<b>!</b></a>
+    <label class="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <span class="vh">Ieškoti patiekalo</span>
+      <input id="q" type="search" placeholder="Ieškoti patiekalo pagal pavadinimą" autocomplete="off" enterkeyhint="search">
+    </label>
+    <a class="pill-btn" href="#pirkiniai" id="shopBtn" style="text-decoration:none"><span aria-hidden="true">🛒</span><span class="lbl">Pirkiniai</span><b id="shopCount">0</b></a>
+    <button class="pill-btn" id="favToggle" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="lbl">Mėgstami</span><b id="favCount">0</b></button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="intro">
+    <div>
+      <p class="eyebrow"><span id="total">800</span> patiekalų · daugiausia Europos virtuvė</p>
+      <h1>Ką pagaminti iš to, <em>ką turite?</em></h1>
+    </div>
+    <p>Pažymėkite produktus, kuriuos turite šaldytuve ir spintelėje. Parodysime patiekalus, kuriems turite bent du produktus ir netrūksta nė vieno pagrindinio. Prie kiekvieno parašyta, ko dar trūksta ir kuo tai pakeisti.</p>
+  </section>
+
+  <div class="app">
+    <aside class="fridge" aria-labelledby="f-h">
+      <div class="f-head">
+        <div class="f-title"><h2 id="f-h">Mano šaldytuvas</h2><button class="link" type="button" id="clearP" hidden>Išvalyti</button></div>
+        <div class="mine" id="mine" aria-live="polite"></div>
+        <label class="psearch"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="vh">Ieškoti produkto</span><input id="pq" type="search" placeholder="Rasti produktą, pvz. grietinė" autocomplete="off"></label>
+        <label class="staple"><input type="checkbox" id="staples" checked><span><b>Turiu bazines atsargas</b> – <span id="stapleList"></span></span></label>
+      </div>
+      <div class="f-body" id="plist"></div>
+      <p class="sync" id="sync" style="padding:0 18px 14px"><i></i><span>Išsaugota šioje naršyklėje</span></p>
+      <a class="jump" href="#res-h" id="jump">Rodyti patiekalus</a>
+    </aside>
+
+    <section class="results" aria-labelledby="res-h">
+      <div class="r-head"><h2 id="res-h"></h2><p id="res-sub"></p></div>
+      <div class="tools" role="group" aria-label="Filtrai">
+        <button class="chip" type="button" id="f-full" aria-pressed="false">Netrūksta nieko</button>
+        <button class="chip" type="button" id="f-fast" aria-pressed="false">Iki 30 min</button>
+        <button class="chip" type="button" id="f-veg" aria-pressed="false">Vegetariški</button>
+        <button class="chip" type="button" id="f-easy" aria-pressed="false">Lengvi</button>
+        <span class="sp"></span>
+        <label><span class="vh">Rikiavimas</span><select id="sort"><option value="">Tinkamiausi</option><option value="fast">Greičiausi</option><option value="easy">Lengviausi</option><option value="az">Pagal abėcėlę</option></select></label>
+        <label><span class="vh">Skyrius</span><select id="cat"></select></label>
+      </div>
+      <div class="grid" id="grid"></div>
+      <div class="more"><button class="btn" type="button" id="more" hidden>Rodyti daugiau</button></div>
+      <div class="empty" id="empty" hidden></div>
+    </section>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Kiekvieno recepto apačioje parašyta, ar jis sulygintas su keliais šaltiniais. Receptai be šaltinių parašyti pagal įprastas kulinarines proporcijas. Pakeitimai siūlomi tik ten, kur patiekalas išeina panašus.</p>
+    <p>Patiekalų piešiniai sukurti šiam tinklalapiui.</p>
+  </div>
+</footer>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="r-title" hidden></div>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script src="draw.js"></script>
+<script src="recipes.js"></script>
+<script>
+(function(){
+"use strict";
+var M = window.MENU || {cats:[],recipes:[],products:[]};
+var R = M.recipes, CATS = M.cats, P = M.products;
+var byId = new Map(R.map(function(r){return [r.id,r]}));
+var catOf = new Map(CATS.map(function(c){return [c.key,c]}));
+var prod = new Map(P.map(function(p){return [p.k,p]}));
+var $ = function(id){return document.getElementById(id)};
+var esc = function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+var fold = function(s){return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"")};
+var LV = ["","lengvas","vidutinis","sudėtingas"];
+var PAGE = 48;
+function mins(m){ if(m<60) return m+" min"; var h=Math.floor(m/60), r=m%60; if(h>=24){return String(Math.round(m/1440*10)/10).replace(".",",")+" d."} return h+" val."+(r?" "+r+" min":"") }
+function nDish(n){ var a=n%10,b=n%100; return n+" "+(a===1&&b!==11?"patiekalas":(a>=2&&(b<10||b>=20)?"patiekalai":"patiekalų")) }
+function pn(k){ var p=prod.get(k); return p?p.n:k }
+function pl(k){ var n=pn(k); return n.charAt(0).toLowerCase()+n.slice(1) }
+var artCache = new Map();
+function art(r){ if(!artCache.has(r.id)){ var s=""; try{ s=window.DishArt?DishArt(r.id,r.art||{v:"plate",p:"blob",n:3,c:["#d9a35a"]}):"" }catch(e){ s="" } artCache.set(r.id,s) } return artCache.get(r.id) }
+function ini(r){ return '<span class="ini" aria-hidden="true">'+esc(String(r.name||"?").charAt(0).toUpperCase())+'</span>' }
+var store = {
+  get:function(k,d){try{var v=localStorage.getItem("skanaus."+k);return v==null?d:JSON.parse(v)}catch(e){return d}},
+  set:function(k,v){try{localStorage.setItem("skanaus."+k,JSON.stringify(v))}catch(e){}}
+};
+var favs = new Set(store.get("fav",[]).filter(function(i){return byId.has(i)}));
+/* first visit opens with a typical fridge as an example; after that the viewer's own list is kept */
+var sel = new Set((store.get("fridge",null) || ["kiausiniai","bulves","svogunai","morkos","grietine","sviestas","pienas","kietasis-suris"]).filter(function(k){return prod.has(k)}));
+var state = {q:"",pq:"",staples:store.get("staples",true),full:false,fast:false,veg:false,easy:false,fav:false,cat:"",sort:"",shown:PAGE};
+var shop = (store.get("shop",[])||[]).filter(function(x){return x&&x.t});
+/* ---------- sync with the viewer's Claude account (falls back to this browser) ---------- */
+var sync = (function(){
+  var ref=null, timer=null, writing=false, again=false, ready=false;
+  function payload(){ return {fridge:Array.from(sel), fav:Array.from(favs), shop:shop, staples:state.staples, v:1} }
+  function status(on,txt){ var el=$("sync"); if(!el) return; el.classList.toggle("on",on); el.lastElementChild.textContent=txt }
+  function write(){ if(!ref) return; if(writing){ again=true; return } writing=true;
+    ref.set(payload()).then(function(){ status(true,"Išsaugota jūsų paskyroje – matysite ir kitame įrenginyje") })
+      .catch(function(){ status(false,"Nepavyko išsaugoti paskyroje – išsaugota šioje naršyklėje") })
+      .then(function(){ writing=false; if(again){ again=false; write() } }) }
+  function save(){ if(!ref||!ready) return; clearTimeout(timer); timer=setTimeout(write,1200) }
+  function load(d){
+    if(Array.isArray(d.fridge)){ sel.clear(); d.fridge.forEach(function(k){ if(prod.has(k)) sel.add(k) }); store.set("fridge",Array.from(sel)) }
+    if(Array.isArray(d.fav)){ favs.clear(); d.fav.forEach(function(k){ if(byId.has(k)) favs.add(k) }); store.set("fav",Array.from(favs)) }
+    if(Array.isArray(d.shop)){ shop=d.shop.filter(function(x){return x&&typeof x.t==="string"}).map(function(x){return {k:String(x.k||""),t:String(x.t).slice(0,120),from:String(x.from||"").slice(0,80),done:!!x.done}}); store.set("shop",shop) }
+    if(typeof d.staples==="boolean"){ state.staples=d.staples; $("staples").checked=d.staples; store.set("staples",d.staples) }
+    renderPanel(); renderMine(); apply(); updShop(); if(openId==="pirkiniai") sheet.innerHTML=renderShop() }
+  function start(){
+    if(!window.claude||!window.claude.use) return;
+    Promise.all([window.claude.use("db"),window.claude.use("user")]).then(function(x){
+      var db=x[0], user=x[1]; if(!db||!user) return;
+      return user.id().then(function(id){ if(!id) return;
+        ref=db.collection("data/users/"+id).doc("state");
+        var to=setTimeout(function(){ status(false,"Paskyra neatsako – išsaugota šioje naršyklėje") },10000);
+        return ref.get().then(function(snap){ clearTimeout(to); ready=true;
+          var d=snap.exists?snap.data():null;
+          if(d && (d.fridge||d.fav||d.shop)){ load(d); status(true,"Išsaugota jūsų paskyroje – matysite ir kitame įrenginyje") }
+          else write();
+        }).catch(function(){ clearTimeout(to); status(false,"Išsaugota šioje naršyklėje") });
+      });
+    }).catch(function(){});
+  }
+  return {save:save,start:start};
+})();
+var _set=store.set; store.set=function(k,v){ _set(k,v); if(k==="fridge"||k==="fav"||k==="staples"||k==="shop") sync.save() };
+R.forEach(function(r){ r._s = fold(r.name+" "+(r.en||"")+" "+r.origin) });
+
+/* ---------- product panel ---------- */
+var STAPLES = P.filter(function(p){return p.s});
+$("stapleList").textContent = STAPLES.map(function(p){return pl(p.k)}).join(", ")+".";
+var useCount = {}; R.forEach(function(r){ r.need.forEach(function(n){ useCount[n[0]]=(useCount[n[0]]||0)+1 }) });
+var groups = []; var gi = {};
+P.forEach(function(p){ if(p.s || !useCount[p.k]) return; if(!(p.c in gi)){ gi[p.c]=groups.length; groups.push({c:p.c,items:[]}) } groups[gi[p.c]].items.push(p) });
+function renderPanel(){
+  var q=fold(state.pq.trim()), html="", any=false;
+  groups.forEach(function(g){
+    var items=g.items.filter(function(p){ return !q || fold(p.n).indexOf(q)>=0 || fold(p.k).indexOf(q)>=0 });
+    if(!items.length) return; any=true;
+    html+='<div class="pgroup"><h3>'+esc(g.c)+'</h3><div class="chips">'+items.map(function(p){ return '<button type="button" class="pc" data-k="'+p.k+'" aria-pressed="'+sel.has(p.k)+'">'+esc(p.n)+'</button>' }).join("")+'</div></div>';
+  });
+  $("plist").innerHTML = any?html:'<p class="f-empty">Tokio produkto sąraše nėra. Pabandykite kitą žodį.</p>';
+}
+function renderMine(){
+  var ks=Array.from(sel);
+  $("mine").innerHTML = ks.length ? ks.map(function(k){ return '<button type="button" class="tag" data-k="'+k+'" aria-label="Pašalinti: '+esc(pn(k))+'">'+esc(pn(k))+'<span aria-hidden="true">×</span></button>' }).join("") : '<p class="none">Kol kas tuščia. Pažymėkite bent du produktus žemiau.</p>';
+  $("clearP").hidden = !ks.length;
+  if(ks.length && store.get("fridge",null)===null) $("mine").insertAdjacentHTML("beforeend",'<p class="none" style="width:100%">Tai pavyzdys. Pakeiskite jį savo produktais – sąrašas bus įsimintas.</p>');
+}
+function toggleP(k){ sel.has(k)?sel.delete(k):sel.add(k); store.set("fridge",Array.from(sel)); state.shown=PAGE;
+  document.querySelectorAll('.pc[data-k="'+k+'"]').forEach(function(b){b.setAttribute("aria-pressed",sel.has(k))}); renderMine(); apply() }
+$("plist").addEventListener("click",function(e){ var b=e.target.closest(".pc"); if(b) toggleP(b.dataset.k) });
+$("mine").addEventListener("click",function(e){ var b=e.target.closest(".tag"); if(b) toggleP(b.dataset.k) });
+$("clearP").onclick=function(){ sel.clear(); store.set("fridge",[]); renderPanel(); renderMine(); apply() };
+$("pq").addEventListener("input",function(e){ state.pq=e.target.value; renderPanel() });
+$("staples").checked=state.staples;
+$("staples").onchange=function(e){ state.staples=e.target.checked; store.set("staples",state.staples); apply() };
+
+/* ---------- matching ---------- */
+function isStaple(k){ var p=prod.get(k); return !!(p&&p.s) }
+function owned(k){ return sel.has(k) || (state.staples && isStaple(k)) }
+function evaluate(r){
+  var have=0, total=0, miss=[], subs=[], used=[];
+  for(var i=0;i<r.need.length;i++){
+    var n=r.need[i], k=n[0], core=n[1], alts=n[2]||[];
+    var st=isStaple(k);
+    if(!st) total++;
+    if(owned(k)){ if(sel.has(k)&&!st){have++} continue }
+    var a=null; for(var j=0;j<alts.length;j++){ if(owned(alts[j])){a=alts[j];break} }
+    if(a){ subs.push([k,a]); if(!st) have++; continue }
+    if(core) return null;
+    miss.push(k);
+  }
+  return {have:have,total:total,miss:miss,subs:subs};
+}
+function active(){ return sel.size>0 }
+function filtered(){
+  var out=[], q=fold(state.q.trim()), words=q?q.split(/\s+/):[];
+  for(var i=0;i<R.length;i++){
+    var r=R[i];
+    if(state.cat && r.cat!==state.cat) continue;
+    if(state.fast && r.total>30) continue;
+    if(state.veg && !r.veg) continue;
+    if(state.easy && r.level!==1) continue;
+    if(state.fav && !favs.has(r.id)) continue;
+    var ok=true; for(var w=0;w<words.length;w++) if(r._s.indexOf(words[w])<0){ok=false;break} if(!ok) continue;
+    var ev=null;
+    if(active()){ ev=evaluate(r); if(!ev||ev.have<2) continue; if(state.full&&ev.miss.length) continue }
+    out.push({r:r,ev:ev});
+  }
+  if(state.sort==="fast") out.sort(function(a,b){ return a.r.total-b.r.total });
+  else if(state.sort==="easy") out.sort(function(a,b){ return (a.r.level-b.r.level)||(a.r.total-b.r.total) });
+  else if(state.sort==="az") out.sort(function(a,b){ return a.r.name.localeCompare(b.r.name,"lt") });
+  else if(active()) out.sort(function(a,b){ var A=a.ev,B=b.ev; return (A.miss.length-B.miss.length) || (B.have/B.total - A.have/A.total) || (B.have-A.have) || (A.subs.length-B.subs.length) || a.r.total-b.r.total });
+  return out;
+}
+function card(x){
+  var r=x.r, ev=x.ev, c=catOf.get(r.cat);
+  var notes="", badge="";
+  if(ev){
+    badge = ev.miss.length? '' : '<span class="ok">Turite viską</span>';
+    notes = '<div class="bar-m" title="Turite '+ev.have+' iš '+ev.total+' produktų"><i style="width:'+Math.round(ev.have/ev.total*100)+'%"></i></div><div class="notes">'
+      +(ev.miss.length?'<span class="miss">Trūksta (nebūtina): <b>'+ev.miss.slice(0,4).map(pl).map(esc).join(", ")+(ev.miss.length>4?" ir kt.":"")+'</b></span>':'')
+      +(ev.subs.length?'<span class="sub">'+ev.subs.slice(0,2).map(function(s){return esc(pl(s[0]))+' → '+esc(pl(s[1]))}).join(" · ")+'</span>':'')
+      +'</div>';
+  }
+  if(r.veg) badge+='<span>Be mėsos</span>';
+  return '<article class="dish" data-id="'+r.id+'"><a class="hit" href="#'+r.id+'" aria-label="'+esc(r.name)+'"></a>'
+    +'<div class="ph">'+art(r)+(badge?'<div class="badge">'+badge+'</div>':'')+'</div>'
+    +'<h3 class="nm">'+esc(r.name)+'</h3>'
+    +'<p class="meta"><span>'+esc(c?c.label:"")+' · '+esc(r.origin)+'</span><span class="t">'+mins(r.total)+'</span></p>'
+    +notes
+    +'<button class="fav" type="button" aria-pressed="'+favs.has(r.id)+'" aria-label="Įsiminti: '+esc(r.name)+'">♥</button></article>';
+}
+function apply(){
+  var list=filtered(), n=list.length;
+  var head=$("res-h"), sub=$("res-sub");
+  if(active()){
+    var full=list.filter(function(x){return !x.ev.miss.length}).length;
+    head.innerHTML = n? 'Galite pagaminti <b>'+nDish(n)+'</b>' : 'Kol kas nėra ką pagaminti';
+    sub.textContent = n? ('Iš jų '+full+' – visiškai be trūkstamų produktų. Pirmiausia rodomi tie, kuriems trūksta mažiausiai.') : '';
+  } else {
+    head.innerHTML = 'Visas meniu: <b>'+nDish(n)+'</b>';
+    sub.textContent = 'Pažymėkite produktus kairėje, ir sąrašas susiaurės iki to, ką galite pagaminti.';
+  }
+  $("jump").textContent = "Rodyti "+nDish(n)+" ↓";
+  $("grid").innerHTML = list.slice(0,state.shown).map(card).join("");
+  $("more").hidden = n<=state.shown;
+  $("more").textContent = "Rodyti daugiau ("+(n-state.shown)+")";
+  var em=$("empty");
+  if(!n){
+    em.hidden=false;
+    if(active() && sel.size<2) em.innerHTML='<h3>Pažymėkite dar bent vieną produktą</h3><p>Patiekalai rodomi tada, kai turite bent du jų produktus.</p>';
+    else if(active()) em.innerHTML='<h3>Su šiais produktais nieko nerandame</h3><p>Pridėkite dar kelis produktus arba išjunkite filtrus. Dažniausiai padeda kiaušiniai, svogūnai, bulvės ar grietinė.</p><div class="starter">'+["kiausiniai","svogunai","bulves","grietine","sviestas","pienas"].filter(function(k){return prod.has(k)&&!sel.has(k)}).map(function(k){return '<button type="button" class="pc" data-k="'+k+'" aria-pressed="false">'+esc(pn(k))+'</button>'}).join("")+'</div>';
+    else em.innerHTML='<h3>Nieko neradome</h3><p>Pabandykite kitą žodį arba išjunkite filtrus.</p>';
+  } else em.hidden=true;
+  [["f-full","full"],["f-fast","fast"],["f-veg","veg"],["f-easy","easy"]].forEach(function(p){ $(p[0]).setAttribute("aria-pressed",state[p[1]]) });
+  $("f-full").hidden = !active();
+  $("favToggle").setAttribute("aria-pressed",state.fav); $("favCount").textContent=favs.size;
+}
+$("empty").addEventListener("click",function(e){ var b=e.target.closest(".pc"); if(b){ toggleP(b.dataset.k); renderPanel() } });
+$("cat").innerHTML='<option value="">Visi skyriai</option>'+CATS.map(function(c){return '<option value="'+c.key+'">'+esc(c.label)+'</option>'}).join("");
+$("sort").onchange=function(e){ state.sort=e.target.value; state.shown=PAGE; apply() };
+$("cat").onchange=function(e){ state.cat=e.target.value; state.shown=PAGE; apply() };
+[["f-full","full"],["f-fast","fast"],["f-veg","veg"],["f-easy","easy"]].forEach(function(p){ $(p[0]).onclick=function(){ state[p[1]]=!state[p[1]]; state.shown=PAGE; apply() } });
+$("more").onclick=function(){ state.shown+=PAGE; apply() };
+var qt; $("q").addEventListener("input",function(e){ clearTimeout(qt); qt=setTimeout(function(){ state.q=e.target.value; state.shown=PAGE; apply() },120) });
+$("favToggle").onclick=function(){ state.fav=!state.fav; state.shown=PAGE; apply(); if(state.fav&&!favs.size) toast("Dar nieko neįsiminėte – spauskite ♥ ant patiekalo") };
+function setFav(id,on){ on?favs.add(id):favs.delete(id); store.set("fav",Array.from(favs)); var el=document.querySelector('.dish[data-id="'+id+'"] .fav'); if(el) el.setAttribute("aria-pressed",on); $("favCount").textContent=favs.size; if(state.fav) apply() }
+$("grid").addEventListener("click",function(e){ var b=e.target.closest(".fav"); if(!b) return; var id=b.closest(".dish").dataset.id, on=!favs.has(id); setFav(id,on); toast(on?"Įsiminta":"Pašalinta iš mėgstamų") });
+document.addEventListener("error",function(e){ var t=e.target; if(t.tagName==="IMG"&&!t.dataset.bad){ t.dataset.bad=1; t.style.visibility="hidden" } },true);
+var tt; function toast(msg){ var t=$("toast"); t.textContent=msg; t.hidden=false; clearTimeout(tt); tt=setTimeout(function(){t.hidden=true},1800) }
+
+/* ---------- shopping list ---------- */
+function updShop(){ $("shopCount").textContent=shop.filter(function(x){return !x.done}).length }
+function missingFor(r){ var out=[]; r.need.forEach(function(n){ var k=n[0], alts=n[2]||[]; if(owned(k)) return; for(var j=0;j<alts.length;j++) if(owned(alts[j])) return; out.push(k) }); return out }
+function addToShop(keys,from){ var added=0; keys.forEach(function(k){ if(shop.some(function(x){return x.k===k&&!x.done})) return; shop.push({k:k,t:pn(k),from:from,done:false}); added++ }); store.set("shop",shop); updShop(); return added }
+function renderShop(){
+  var open=shop.filter(function(x){return !x.done}).length;
+  return '<div class="sheet-bar"><div class="wrap">'+backBtn()+'</div></div><div class="wrap shop"><h1 id="r-title" tabindex="-1">Pirkinių sąrašas</h1><p>'+(shop.length?'Liko nupirkti: '+open+'. Nupirktus produktus galite iškart perkelti į šaldytuvą.':'Sąrašas tuščias. Recepte spauskite „Trūkstamus į pirkinių sąrašą“ arba įrašykite produktą čia.')+'</p>'
+   +'<form id="shopAdd"><label class="vh" for="shopIn">Naujas produktas</label><input id="shopIn" placeholder="Pvz. citrina, 2 pakeliai mielių" autocomplete="off"><button class="act" type="submit">Pridėti</button></form>'
+   +(shop.length?'<ul>'+shop.map(function(x,i){ return '<li><label><input type="checkbox" data-si="'+i+'"'+(x.done?' checked':'')+'><span>'+esc(x.t)+(x.from?'<small>'+esc(x.from)+'</small>':'')+'</span></label><button class="x" type="button" data-sdel="'+i+'" aria-label="Pašalinti: '+esc(x.t)+'">×</button></li>' }).join("")+'</ul>'
+     +'<div class="row"><button class="act primary" type="button" data-act="bought">Nupirktus perkelti į šaldytuvą</button><button class="act" type="button" data-act="copyshop">Kopijuoti sąrašą</button><button class="act" type="button" data-act="cleardone">Išvalyti nupirktus</button></div>':'')
+   +'</div>';
+}
+/* ---------- portions ---------- */
+var portions={};
+function baseServes(r){ var m=String(r.serves).match(/(\d+)/); return m?+m[1]:0 }
+function fmtNum(v){ if(v>=100) return String(Math.round(v/5)*5); if(v>=10) return String(Math.round(v)); var x=Math.round(v*10)/10; return String(x).replace(".",",") }
+function scaleLine(line,f){
+  if(f===1) return line;
+  return line.replace(/(\d+(?:[.,]\d+)?)(\s*[–-]\s*(\d+(?:[.,]\d+)?))?(?![\d.,]|\s*(?:%|°|cm|mm))/g,function(m,a,rng,b){
+    var out=fmtNum(parseFloat(a.replace(",","."))*f); if(rng){ out+="–"+fmtNum(parseFloat(b.replace(",","."))*f) } return out });
+}
+function ingHtml(r){
+  var chk=store.get("chk."+r.id,[]), n=0, b=baseServes(r), f=(portions[r.id]&&b)?portions[r.id]/b:1;
+  return r.ing.map(function(g){ return (g.t?'<h3>'+esc(g.t)+'</h3>':'')+'<ul>'+g.i.map(function(x){ var k=n++; return '<li><label><input type="checkbox" data-i="'+k+'"'+(chk.indexOf(k)>=0?" checked":"")+'><span>'+esc(scaleLine(x,f))+'</span></label></li>' }).join("")+'</ul>' }).join("");
+}
+function portionsHtml(r){ var b=baseServes(r); if(!b) return ""; var cur=portions[r.id]||b;
+  return '<div class="portions" role="group" aria-label="Kiekis"><button type="button" data-act="pminus" aria-label="Mažiau">−</button><b>'+cur+'</b><button type="button" data-act="pplus" aria-label="Daugiau">+</button><span>'+(cur===b?'kaip recepte ('+esc(r.serves)+')':'perskaičiuota iš '+b)+'</span>'+(cur!==b?'<small>Kiekiai perskaičiuoti apytiksliai. Kepimo laikas ir formos dydis nesikeičia.</small>':'')+'</div>' }
+/* ---------- cooking mode ---------- */
+var cook=null, timers=[];
+function stepTimes(s){ var out=[], re=/(\d+(?:[.,]\d+)?)(?:\s*[–-]\s*(\d+(?:[.,]\d+)?))?\s*(min|val)\.?(?![a-ząčęėįšųūž])/gi, m;
+  while((m=re.exec(s))){ var v=parseFloat((m[2]||m[1]).replace(",",".")), sec=m[3]==="val"?v*3600:v*60; if(sec>=60&&sec<=6*3600) out.push({label:m[0].replace(/\.$/,""),sec:Math.round(sec)}) } return out.slice(0,3) }
+function clock(sec){ sec=Math.max(0,Math.round(sec)); var h=Math.floor(sec/3600), m=Math.floor(sec%3600/60), s=sec%60; return (h?h+":"+(m<10?"0":""):"")+m+":"+(s<10?"0":"")+s }
+var audio=null; function beep(){ try{ audio=audio||new (window.AudioContext||window.webkitAudioContext)(); [0,.35,.7].forEach(function(t){ var o=audio.createOscillator(), g=audio.createGain(); o.frequency.value=880; o.connect(g); g.connect(audio.destination); g.gain.setValueAtTime(.2,audio.currentTime+t); g.gain.exponentialRampToValueAtTime(.001,audio.currentTime+t+.3); o.start(audio.currentTime+t); o.stop(audio.currentTime+t+.3) }) }catch(e){} }
+function renderTimers(){ var bar=$("timerbar"); if(!bar){ bar=document.createElement("div"); bar.id="timerbar"; bar.className="timerbar"; document.body.appendChild(bar);
+    bar.addEventListener("click",function(e){ var b=e.target.closest("[data-t]"); if(!b) return; timers.splice(+b.dataset.t,1); renderTimers() }) }
+  bar.innerHTML=timers.map(function(t,i){ var left=(t.end-Date.now())/1000; return '<button type="button" data-t="'+i+'" class="'+(left<=0?'done':'')+'" aria-label="Išjungti laikmatį">⏱ '+(left<=0?'Laikas! ':'')+esc(t.name)+' · '+clock(left)+' ×</button>' }).join("") }
+setInterval(function(){ if(!timers.length) return; timers.forEach(function(t){ if(!t.rang && t.end<=Date.now()){ t.rang=true; beep(); toast("Laikas: "+t.name) } }); renderTimers() },1000);
+var wake=null;
+function openCook(r){ cook={r:r,i:0}; var el=document.createElement("div"); el.className="cook"; el.id="cook"; el.setAttribute("role","dialog"); el.setAttribute("aria-modal","true"); el.setAttribute("aria-label","Gaminimas: "+r.name); document.body.appendChild(el);
+  el.addEventListener("click",function(e){ var b=e.target.closest("[data-c]"); if(!b) return; var a=b.dataset.c;
+    if(a==="x") closeCook(); else if(a==="prev"&&cook.i>0){cook.i--;paintCook()} else if(a==="next"){ if(cook.i<cook.r.steps.length-1){cook.i++;paintCook()} else closeCook() }
+    else if(a==="tm"){ var st=stepTimes(cook.r.steps[cook.i])[+b.dataset.k]; try{ audio=audio||new (window.AudioContext||window.webkitAudioContext)() }catch(e){} timers.push({name:(cook.i+1)+" žingsnis, "+st.label,end:Date.now()+st.sec*1000}); renderTimers(); toast("Laikmatis paleistas") } });
+  paintCook(); if(navigator.wakeLock) navigator.wakeLock.request("screen").then(function(l){wake=l}).catch(function(){}) }
+function paintCook(){ var el=$("cook"); if(!el||!cook) return; var r=cook.r, i=cook.i, s=r.steps[i], tt=stepTimes(s);
+  el.innerHTML='<div class="cook-top"><b>'+esc(r.name)+'</b><button class="act" type="button" data-c="x">Baigti</button></div>'
+   +'<div class="cook-main"><div class="num">'+(i+1)+' <small>iš '+r.steps.length+'</small></div><p>'+esc(s)+'</p>'
+   +(tt.length?'<div class="timers">'+tt.map(function(t,k){ return '<button class="tmr" type="button" data-c="tm" data-k="'+k+'">⏱ Laikmatis: '+esc(t.label)+'</button>' }).join("")+'</div>':'')+'</div>'
+   +'<div class="cook-nav"><button type="button" data-c="prev"'+(i?'':' disabled')+'>← Atgal</button><button class="next" type="button" data-c="next">'+(i<r.steps.length-1?'Toliau →':'Baigta ✓')+'</button></div>' }
+function closeCook(){ var el=$("cook"); if(el) el.remove(); cook=null; if(wake){ try{wake.release()}catch(e){} wake=null } }
+document.addEventListener("keydown",function(e){ if(!cook) return; if(e.key==="ArrowRight"){ if(cook.i<cook.r.steps.length-1){cook.i++;paintCook()} } else if(e.key==="ArrowLeft"&&cook.i>0){cook.i--;paintCook()} else if(e.key==="Escape"){ e.stopPropagation(); closeCook() } },true);
+
+/* ---------- recipe sheet ---------- */
+var sheet=$("sheet"), openId=null, savedY=0, lastFocus=null, inPage=0;
+function backBtn(){ return '<button class="back" type="button" data-act="close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Atgal</button>' }
+function haveBox(r){
+  var items=r.need.filter(function(n){ return !(isStaple(n[0])&&state.staples) }).map(function(n){
+    var k=n[0], core=n[1], alts=n[2]||[], st=isStaple(k);
+    if(owned(k)) return '<li class="y">✓ '+esc(pn(k))+'</li>';
+    var a=null; for(var j=0;j<alts.length;j++) if(owned(alts[j])){a=alts[j];break}
+    if(a) return '<li class="s">'+esc(pn(k))+' → '+esc(pl(a))+'</li>';
+    return '<li class="'+(core?'c':'m')+'">'+esc(pn(k))+(core?' (būtina)':' (nebūtina)')+(alts.length?' · arba '+alts.map(pl).map(esc).join(", "):'')+'</li>';
+  }).join("");
+  var miss=missingFor(r);
+  return '<section class="have" aria-labelledby="h-have"><h2 id="h-have">Jūsų produktai šiam patiekalui</h2><ul>'+items+'</ul><p class="legend">Žalia – turite. Geltona – pakeisite tuo, ką turite. Raudonai apvesta – būtina nusipirkti. Brūkšniu apvesta – galima ir be jo.</p>'
+   +(miss.length?'<button class="act" type="button" data-act="toshop">🛒 Trūkstamus ('+miss.length+') į pirkinių sąrašą</button>':'')+'</section>';
+}
+function renderRecipe(r){
+  var c=catOf.get(r.cat), chk=store.get("chk."+r.id,[]), n=0, i=R.indexOf(r), nb=[R[(i-1+R.length)%R.length],R[(i+1)%R.length]];
+  var ing=ingHtml(r);
+  var lvl='<span class="lvl" aria-hidden="true">'+[1,2,3].map(function(i){return '<i'+(i<=r.level?' class="on"':'')+'></i>'}).join("")+'</span>';
+
+  var src = r.src.length>=3 ? 'Receptas sudarytas palyginus kelis šaltinius ir pasirinkus realiausias proporcijas: '+r.src.map(esc).join(", ")+'.' : (r.src.length ? 'Remtasi šaltiniais: '+r.src.map(esc).join(", ")+'. Su daugiau šaltinių receptas nesulygintas.' : 'Šis receptas parašytas pagal įprastas kulinarines proporcijas – su keliais šaltiniais jis nesulygintas.');
+  function nbl(x,cls,lab){ return '<a class="'+cls+'" href="#'+x.id+'"><span class="mini" aria-hidden="true">'+art(x)+'</span><span><small>'+lab+'</small>'+esc(x.name)+'</span></a>' }
+  return '<div class="sheet-bar"><div class="wrap">'+backBtn()+'<span class="sp"></span><button class="pill-btn" type="button" data-act="fav" aria-pressed="'+favs.has(r.id)+'"><span class="heart" aria-hidden="true">♥</span><span>'+(favs.has(r.id)?"Įsiminta":"Įsiminti")+'</span></button></div></div>'
+   +'<article class="wrap recipe"><div class="r-top"><div><p class="eyebrow">'+esc(c?c.label:"")+' · '+esc(r.origin)+'</p><h1 id="r-title" tabindex="-1">'+esc(r.name)+'</h1><p class="lead">'+esc(r.desc)+'</p>'
+   +'<dl class="facts"><div><dt>Iš viso</dt><dd>'+mins(r.total)+'</dd></div><div><dt>Aktyvaus darbo</dt><dd>'+mins(r.prep)+'</dd></div><div><dt>Išeiga</dt><dd>'+esc(r.serves)+'</dd></div><div><dt>Sudėtingumas</dt><dd>'+lvl+LV[r.level]+'</dd></div></dl><div class="r-actions"><button class="act primary" type="button" data-act="cook">▶ Gaminti žingsnis po žingsnio</button></div></div>'
+   +'<figure class="r-photo" aria-hidden="true">'+art(r)+'</figure></div>'
+   +haveBox(r)
+   +'<div class="r-body"><section class="ing" aria-labelledby="h-ing"><h2 id="h-ing">Ingredientai</h2>'+portionsHtml(r)+'<div id="inglist">'+ing+'</div></section>'
+   +'<section aria-labelledby="h-steps"><h2 id="h-steps">Kaip paruošti</h2><ol class="steps">'+r.steps.map(function(s){return '<li><p>'+esc(s)+'</p></li>'}).join("")+'</ol>'
+   +(r.tip?'<aside class="tip"><b>Patarimas</b>'+esc(r.tip)+'</aside>':'')+'<p class="srcs">'+src+'</p></section></div>'
+   +'<nav class="r-nav" aria-label="Kiti receptai">'+nbl(nb[0],"prev","Ankstesnis")+nbl(nb[1],"next","Kitas")+'</nav></article>';
+}
+function show(html,id){ if(openId===null){ savedY=window.scrollY; lastFocus=document.activeElement } openId=id; sheet.innerHTML=html; sheet.hidden=false; sheet.scrollTop=0; document.documentElement.style.overflow="hidden"; var t=$("r-title"); if(t) t.focus({preventScroll:true}) }
+function hide(){ if(openId===null) return; openId=null; sheet.hidden=true; sheet.innerHTML=""; document.documentElement.style.overflow=""; window.scrollTo(0,savedY); if(lastFocus&&lastFocus.focus) try{lastFocus.focus({preventScroll:true})}catch(e){} }
+function close(){ if(inPage>0){ history.back() } else { hide(); try{ history.replaceState(null,"",location.pathname+location.search) }catch(e){ location.hash="" } } }
+sheet.addEventListener("click",function(e){ var b=e.target.closest("[data-act]"); if(!b) return;
+  if(b.dataset.act==="close") close();
+  else if(b.dataset.act==="fav"){ var on=!favs.has(openId); setFav(openId,on); b.setAttribute("aria-pressed",on); b.lastElementChild.textContent=on?"Įsiminta":"Įsiminti" }
+  else if(b.dataset.act==="cook"){ openCook(byId.get(openId)) }
+  else if(b.dataset.act==="toshop"){ var r=byId.get(openId), n=addToShop(missingFor(r),r.name); toast(n?("Į pirkinių sąrašą įdėta: "+n):"Šie produktai jau sąraše") }
+  else if(b.dataset.act==="pminus"||b.dataset.act==="pplus"){ var r=byId.get(openId), base=baseServes(r), cur=portions[r.id]||base; cur=Math.max(1,Math.min(base*6,cur+(b.dataset.act==="pplus"?1:-1))); portions[r.id]=cur;
+    sheet.querySelector(".portions").outerHTML=portionsHtml(r); $("inglist").innerHTML=ingHtml(r) }
+  else if(b.dataset.act==="bought"){ var moved=0; shop=shop.filter(function(x){ if(x.done){ if(x.k&&prod.has(x.k)&&!sel.has(x.k)){ sel.add(x.k); moved++ } return false } return true }); store.set("shop",shop); store.set("fridge",Array.from(sel)); renderPanel(); renderMine(); apply(); updShop(); sheet.innerHTML=renderShop(); toast(moved?("Į šaldytuvą perkelta: "+moved):"Nupirkti produktai pašalinti") }
+  else if(b.dataset.act==="cleardone"){ shop=shop.filter(function(x){return !x.done}); store.set("shop",shop); updShop(); sheet.innerHTML=renderShop() }
+  else if(b.dataset.act==="copyshop"){ var txt=shop.filter(function(x){return !x.done}).map(function(x){return "• "+x.t}).join("\n"); if(!txt){ toast("Nėra ką kopijuoti"); return }
+    try{ navigator.clipboard.writeText(txt).then(function(){ toast("Sąrašas nukopijuotas") },function(){ fallbackCopy(txt) }) }catch(e){ fallbackCopy(txt) } } });
+function fallbackCopy(txt){ var ta=document.createElement("textarea"); ta.value=txt; ta.style.position="fixed"; ta.style.opacity="0"; document.body.appendChild(ta); ta.select(); var ok=false; try{ ok=document.execCommand("copy") }catch(e){} ta.remove(); toast(ok?"Sąrašas nukopijuotas":"Nepavyko nukopijuoti – pažymėkite tekstą ir kopijuokite rankiniu būdu") }
+sheet.addEventListener("submit",function(e){ if(e.target.id!=="shopAdd") return; e.preventDefault(); var v=$("shopIn").value.trim(); if(!v) return; shop.push({k:"",t:v.slice(0,120),from:"",done:false}); store.set("shop",shop); updShop(); sheet.innerHTML=renderShop(); $("shopIn").focus() });
+sheet.addEventListener("click",function(e){ var d=e.target.closest("[data-sdel]"); if(!d) return; shop.splice(+d.dataset.sdel,1); store.set("shop",shop); updShop(); sheet.innerHTML=renderShop() });
+sheet.addEventListener("change",function(e){ if(e.target.matches("[data-si]")){ var x=shop[+e.target.dataset.si]; if(x){ x.done=e.target.checked; store.set("shop",shop); updShop() } return }
+  if(e.target.matches('.ing input')&&byId.has(openId)){ var on=[]; sheet.querySelectorAll(".ing input:checked").forEach(function(i){on.push(+i.dataset.i)}); store.set("chk."+openId,on) } });
+document.addEventListener("keydown",function(e){ if(e.key==="Escape"&&openId!==null) close() });
+$("jump").onclick=function(e){ e.preventDefault(); $("res-h").scrollIntoView({behavior:"smooth"}) };
+function route(first){
+  var h=decodeURIComponent(location.hash.slice(1));
+  if(byId.has(h)){ if(!first) inPage++; show(renderRecipe(byId.get(h)),h) }
+  else if(h==="pirkiniai"){ if(!first) inPage++; show(renderShop(),"pirkiniai") }
+  else { hide(); inPage=0 }
+}
+window.addEventListener("hashchange",function(){route(false)});
+$("total").textContent=R.length;
+renderPanel(); renderMine(); apply(); updShop(); route(true); sync.start();
+})();
+</script>

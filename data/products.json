@@ -1,0 +1,1442 @@
+[
+ {
+  "k": "bulves",
+  "n": "Bulvės",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "svogunai",
+  "n": "Svogūnai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "raudonieji-svogunai",
+  "n": "Raudonieji svogūnai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "cesnakai",
+  "n": "Česnakai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "morkos",
+  "n": "Morkos",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "burokeliai",
+  "n": "Burokėliai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "kopustai",
+  "n": "Baltagūžiai kopūstai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "raudonieji-kopustai",
+  "n": "Raudonieji kopūstai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "kiniskieji-kopustai",
+  "n": "Pekino kopūstai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "rauginti-kopustai",
+  "n": "Rauginti kopūstai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "ziediniai-kopustai",
+  "n": "Žiediniai kopūstai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "brokoliai",
+  "n": "Brokoliai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "briuselio-kopustai",
+  "n": "Briuselio kopūstai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "kopustai-lapiniai",
+  "n": "Lapiniai kopūstai (kale)",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "pomidorai",
+  "n": "Pomidorai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "vysniniai-pomidorai",
+  "n": "Vyšniniai pomidorai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "agurkai",
+  "n": "Agurkai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "rauginti-agurkai",
+  "n": "Rauginti / marinuoti agurkai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "paprikos",
+  "n": "Paprikos",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "cili",
+  "n": "Aitriosios paprikos (čili)",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "cukinijos",
+  "n": "Cukinijos",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "baklazanai",
+  "n": "Baklažanai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "moliugai",
+  "n": "Moliūgai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "porai",
+  "n": "Porai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "salierai-gumbiniai",
+  "n": "Gumbiniai salierai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "salierai-lapkotiniai",
+  "n": "Lapkotiniai salierai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "pastarnokai",
+  "n": "Pastarnokai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "ridikeliai",
+  "n": "Ridikėliai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "ridikai",
+  "n": "Ridikai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "ropes",
+  "n": "Ropės / griežčiai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "krienai",
+  "n": "Krienai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "batatai",
+  "n": "Batatai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "kukuruzai",
+  "n": "Kukurūzai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "zirneliai",
+  "n": "Žalieji žirneliai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "sparagines-pupeles",
+  "n": "Šparaginės pupelės",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "sparagai",
+  "n": "Šparagai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "spinatai",
+  "n": "Špinatai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "rugstynes",
+  "n": "Rūgštynės",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "salotos",
+  "n": "Salotų lapai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "rukola",
+  "n": "Rukola",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "svogunu-laiskai",
+  "n": "Svogūnų laiškai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "pievagrybiai",
+  "n": "Pievagrybiai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "miskos-grybai",
+  "n": "Miško grybai (baravykai, voveraitės)",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "dziovinti-grybai",
+  "n": "Džiovinti grybai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "alyvuoges",
+  "n": "Alyvuogės",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "kapareliai",
+  "n": "Kaparėliai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "avokadai",
+  "n": "Avokadai",
+  "c": "Daržovės",
+  "s": false
+ },
+ {
+  "k": "obuoliai",
+  "n": "Obuoliai",
+  "c": "Vaisiai ir uogos",
+  "s": false
+ },
+ {
+  "k": "kriauses",
+  "n": "Kriaušės",
+  "c": "Vaisiai ir uogos",
+  "s": false
+ },
+ {
+  "k": "citrinos",
+  "n": "Citrinos",
+  "c": "Vaisiai ir uogos",
+  "s": false
+ },
+ {
+  "k": "laimai",
+  "n": "Laimai",
+  "c": "Vaisiai ir uogos",
+  "s": false
+ },
+ {
+  "k": "apelsinai",
+  "n": "Apelsinai",
+  "c": "Vaisiai ir uogos",
+  "s": false
+ },
+ {
+  "k": "bananai",
+  "n": "Bananai",
+  "c": "Vaisiai ir uogos",
+  "s": false
+ },
+ {
+  "k": "braskes",
+  "n": "Braškės",
+  "c": "Vaisiai ir uogos",
+  "s": false
+ },
+ {
+  "k": "avietes",
+  "n": "Avietės",
+  "c": "Vaisiai ir uogos",
+  "s": false
+ },
+ {
+  "k": "melynes",
+  "n": "Mėlynės",
+  "c": "Vaisiai ir uogos",
+  "s": false
+ },
+ {
+  "k": "spanguoles",
+  "n": "Spanguolės",
+  "c": "Vaisiai ir uogos",
+  "s": false
+ },
+ {
+  "k": "bruknes",
+  "n": "Bruknės",
+  "c": "Vaisiai ir uogos",
+  "s": false
+ },
+ {
+  "k": "serbentai",
+  "n": "Serbentai",
+  "c": "Vaisiai ir uogos",
+  "s": false
+ },
+ {
+  "k": "vysnios",
+  "n": "Vyšnios",
+  "c": "Vaisiai ir uogos",
+  "s": false
+ },
+ {
+  "k": "slyvos",
+  "n": "Slyvos",
+  "c": "Vaisiai ir uogos",
+  "s": false
+ },
+ {
+  "k": "persikai",
+  "n": "Persikai / nektarinai",
+  "c": "Vaisiai ir uogos",
+  "s": false
+ },
+ {
+  "k": "abrikosai",
+  "n": "Abrikosai",
+  "c": "Vaisiai ir uogos",
+  "s": false
+ },
+ {
+  "k": "vynuoges",
+  "n": "Vynuogės",
+  "c": "Vaisiai ir uogos",
+  "s": false
+ },
+ {
+  "k": "arbuzai",
+  "n": "Arbūzai",
+  "c": "Vaisiai ir uogos",
+  "s": false
+ },
+ {
+  "k": "mangai",
+  "n": "Mangai",
+  "c": "Vaisiai ir uogos",
+  "s": false
+ },
+ {
+  "k": "ananasai",
+  "n": "Ananasai",
+  "c": "Vaisiai ir uogos",
+  "s": false
+ },
+ {
+  "k": "granatai",
+  "n": "Granatai",
+  "c": "Vaisiai ir uogos",
+  "s": false
+ },
+ {
+  "k": "figos",
+  "n": "Figos",
+  "c": "Vaisiai ir uogos",
+  "s": false
+ },
+ {
+  "k": "razinos",
+  "n": "Razinos",
+  "c": "Vaisiai ir uogos",
+  "s": false
+ },
+ {
+  "k": "dziovintos-slyvos",
+  "n": "Džiovintos slyvos",
+  "c": "Vaisiai ir uogos",
+  "s": false
+ },
+ {
+  "k": "dziovinti-abrikosai",
+  "n": "Džiovinti abrikosai",
+  "c": "Vaisiai ir uogos",
+  "s": false
+ },
+ {
+  "k": "saldytos-uogos",
+  "n": "Šaldytos uogos",
+  "c": "Vaisiai ir uogos",
+  "s": false
+ },
+ {
+  "k": "kiauliena",
+  "n": "Kiauliena (sprandinė, mentė)",
+  "c": "Mėsa",
+  "s": false
+ },
+ {
+  "k": "kiaulienos-nugarine",
+  "n": "Kiaulienos nugarinė / karbonadas",
+  "c": "Mėsa",
+  "s": false
+ },
+ {
+  "k": "kiaulienos-sonkauliai",
+  "n": "Kiaulienos šonkauliai",
+  "c": "Mėsa",
+  "s": false
+ },
+ {
+  "k": "kiaulienos-karka",
+  "n": "Kiaulienos karka",
+  "c": "Mėsa",
+  "s": false
+ },
+ {
+  "k": "jautiena",
+  "n": "Jautiena (troškinimui)",
+  "c": "Mėsa",
+  "s": false
+ },
+ {
+  "k": "jautienos-kepsnys",
+  "n": "Jautienos kepsnys (antrekotas, nugarinė)",
+  "c": "Mėsa",
+  "s": false
+ },
+ {
+  "k": "versiena",
+  "n": "Veršiena",
+  "c": "Mėsa",
+  "s": false
+ },
+ {
+  "k": "aviena",
+  "n": "Aviena / ėriena",
+  "c": "Mėsa",
+  "s": false
+ },
+ {
+  "k": "malta-mesa",
+  "n": "Malta mėsa (kiaulienos ir jautienos)",
+  "c": "Mėsa",
+  "s": false
+ },
+ {
+  "k": "malta-jautiena",
+  "n": "Malta jautiena",
+  "c": "Mėsa",
+  "s": false
+ },
+ {
+  "k": "sonine",
+  "n": "Šoninė",
+  "c": "Mėsa",
+  "s": false
+ },
+ {
+  "k": "rukyta-sonine",
+  "n": "Rūkyta šoninė / lašiniai",
+  "c": "Mėsa",
+  "s": false
+ },
+ {
+  "k": "kumpis",
+  "n": "Kumpis",
+  "c": "Mėsa",
+  "s": false
+ },
+ {
+  "k": "rukyta-desra",
+  "n": "Rūkyta dešra",
+  "c": "Mėsa",
+  "s": false
+ },
+ {
+  "k": "desreles",
+  "n": "Dešrelės",
+  "c": "Mėsa",
+  "s": false
+ },
+ {
+  "k": "kepenys",
+  "n": "Kepenys",
+  "c": "Mėsa",
+  "s": false
+ },
+ {
+  "k": "kiaulienos-zarnos",
+  "n": "Kiaulienos žarnos",
+  "c": "Mėsa",
+  "s": false
+ },
+ {
+  "k": "vistiena",
+  "n": "Vištiena (visa ar dalimis)",
+  "c": "Paukštiena",
+  "s": false
+ },
+ {
+  "k": "vistienos-krutinele",
+  "n": "Vištienos krūtinėlė",
+  "c": "Paukštiena",
+  "s": false
+ },
+ {
+  "k": "vistienos-slauneles",
+  "n": "Vištienos šlaunelės / blauzdelės",
+  "c": "Paukštiena",
+  "s": false
+ },
+ {
+  "k": "vistienos-sparneliai",
+  "n": "Vištienos sparneliai",
+  "c": "Paukštiena",
+  "s": false
+ },
+ {
+  "k": "malta-vistiena",
+  "n": "Malta vištiena / kalakutiena",
+  "c": "Paukštiena",
+  "s": false
+ },
+ {
+  "k": "kalakutiena",
+  "n": "Kalakutiena",
+  "c": "Paukštiena",
+  "s": false
+ },
+ {
+  "k": "antis",
+  "n": "Antis",
+  "c": "Paukštiena",
+  "s": false
+ },
+ {
+  "k": "zasis",
+  "n": "Žąsis",
+  "c": "Paukštiena",
+  "s": false
+ },
+ {
+  "k": "vistienos-kepeneles",
+  "n": "Vištienos kepenėlės",
+  "c": "Paukštiena",
+  "s": false
+ },
+ {
+  "k": "lasisa",
+  "n": "Lašiša",
+  "c": "Žuvis ir jūros gėrybės",
+  "s": false
+ },
+ {
+  "k": "rukyta-lasisa",
+  "n": "Rūkyta / sūdyta lašiša",
+  "c": "Žuvis ir jūros gėrybės",
+  "s": false
+ },
+ {
+  "k": "menke",
+  "n": "Menkė / kita balta žuvis",
+  "c": "Žuvis ir jūros gėrybės",
+  "s": false
+ },
+ {
+  "k": "upetakis",
+  "n": "Upėtakis",
+  "c": "Žuvis ir jūros gėrybės",
+  "s": false
+ },
+ {
+  "k": "silke",
+  "n": "Silkė",
+  "c": "Žuvis ir jūros gėrybės",
+  "s": false
+ },
+ {
+  "k": "skumbre",
+  "n": "Skumbrė",
+  "c": "Žuvis ir jūros gėrybės",
+  "s": false
+ },
+ {
+  "k": "karpis",
+  "n": "Karpis",
+  "c": "Žuvis ir jūros gėrybės",
+  "s": false
+ },
+ {
+  "k": "lydeka",
+  "n": "Lydeka / starkis",
+  "c": "Žuvis ir jūros gėrybės",
+  "s": false
+ },
+ {
+  "k": "tunas",
+  "n": "Tunas (konservuotas)",
+  "c": "Žuvis ir jūros gėrybės",
+  "s": false
+ },
+ {
+  "k": "sardines",
+  "n": "Sardinės / ančiuviai",
+  "c": "Žuvis ir jūros gėrybės",
+  "s": false
+ },
+ {
+  "k": "krevetes",
+  "n": "Krevetės",
+  "c": "Žuvis ir jūros gėrybės",
+  "s": false
+ },
+ {
+  "k": "midijos",
+  "n": "Midijos",
+  "c": "Žuvis ir jūros gėrybės",
+  "s": false
+ },
+ {
+  "k": "kalmarai",
+  "n": "Kalmarai",
+  "c": "Žuvis ir jūros gėrybės",
+  "s": false
+ },
+ {
+  "k": "krabu-lazdeles",
+  "n": "Krabų lazdelės",
+  "c": "Žuvis ir jūros gėrybės",
+  "s": false
+ },
+ {
+  "k": "kiausiniai",
+  "n": "Kiaušiniai",
+  "c": "Pieno produktai ir kiaušiniai",
+  "s": false
+ },
+ {
+  "k": "pienas",
+  "n": "Pienas",
+  "c": "Pieno produktai ir kiaušiniai",
+  "s": false
+ },
+ {
+  "k": "grietine",
+  "n": "Grietinė",
+  "c": "Pieno produktai ir kiaušiniai",
+  "s": false
+ },
+ {
+  "k": "grietinele",
+  "n": "Grietinėlė",
+  "c": "Pieno produktai ir kiaušiniai",
+  "s": false
+ },
+ {
+  "k": "kefyras",
+  "n": "Kefyras / rūgpienis",
+  "c": "Pieno produktai ir kiaušiniai",
+  "s": false
+ },
+ {
+  "k": "jogurtas",
+  "n": "Natūralus jogurtas",
+  "c": "Pieno produktai ir kiaušiniai",
+  "s": false
+ },
+ {
+  "k": "graikiskas-jogurtas",
+  "n": "Graikiškas jogurtas",
+  "c": "Pieno produktai ir kiaušiniai",
+  "s": false
+ },
+ {
+  "k": "varske",
+  "n": "Varškė",
+  "c": "Pieno produktai ir kiaušiniai",
+  "s": false
+ },
+ {
+  "k": "sviestas",
+  "n": "Sviestas",
+  "c": "Pieno produktai ir kiaušiniai",
+  "s": false
+ },
+ {
+  "k": "kietasis-suris",
+  "n": "Kietasis sūris",
+  "c": "Pieno produktai ir kiaušiniai",
+  "s": false
+ },
+ {
+  "k": "parmezanas",
+  "n": "Parmezanas",
+  "c": "Pieno produktai ir kiaušiniai",
+  "s": false
+ },
+ {
+  "k": "mocarela",
+  "n": "Mocarela",
+  "c": "Pieno produktai ir kiaušiniai",
+  "s": false
+ },
+ {
+  "k": "feta",
+  "n": "Feta / baltasis sūris",
+  "c": "Pieno produktai ir kiaušiniai",
+  "s": false
+ },
+ {
+  "k": "kreminis-suris",
+  "n": "Kreminis sūris (maskarponė, Philadelphia)",
+  "c": "Pieno produktai ir kiaušiniai",
+  "s": false
+ },
+ {
+  "k": "rikota",
+  "n": "Rikota",
+  "c": "Pieno produktai ir kiaušiniai",
+  "s": false
+ },
+ {
+  "k": "lydytas-suris",
+  "n": "Lydytas sūris",
+  "c": "Pieno produktai ir kiaušiniai",
+  "s": false
+ },
+ {
+  "k": "pelesinis-suris",
+  "n": "Pelėsinis sūris",
+  "c": "Pieno produktai ir kiaušiniai",
+  "s": false
+ },
+ {
+  "k": "ozkos-suris",
+  "n": "Ožkos sūris",
+  "c": "Pieno produktai ir kiaušiniai",
+  "s": false
+ },
+ {
+  "k": "kondensuotas-pienas",
+  "n": "Kondensuotas pienas",
+  "c": "Pieno produktai ir kiaušiniai",
+  "s": false
+ },
+ {
+  "k": "kvietiniai-miltai",
+  "n": "Kvietiniai miltai",
+  "c": "Kruopos, miltai ir makaronai",
+  "s": true
+ },
+ {
+  "k": "ruginiai-miltai",
+  "n": "Ruginiai miltai",
+  "c": "Kruopos, miltai ir makaronai",
+  "s": false
+ },
+ {
+  "k": "krakmolas",
+  "n": "Krakmolas",
+  "c": "Kruopos, miltai ir makaronai",
+  "s": false
+ },
+ {
+  "k": "ryziai",
+  "n": "Ryžiai",
+  "c": "Kruopos, miltai ir makaronai",
+  "s": false
+ },
+ {
+  "k": "rizoto-ryziai",
+  "n": "Rizoto ryžiai",
+  "c": "Kruopos, miltai ir makaronai",
+  "s": false
+ },
+ {
+  "k": "grikiai",
+  "n": "Grikiai",
+  "c": "Kruopos, miltai ir makaronai",
+  "s": false
+ },
+ {
+  "k": "perlines-kruopos",
+  "n": "Perlinės kruopos",
+  "c": "Kruopos, miltai ir makaronai",
+  "s": false
+ },
+ {
+  "k": "manai",
+  "n": "Manų kruopos",
+  "c": "Kruopos, miltai ir makaronai",
+  "s": false
+ },
+ {
+  "k": "aviziniai-dribsniai",
+  "n": "Avižiniai dribsniai",
+  "c": "Kruopos, miltai ir makaronai",
+  "s": false
+ },
+ {
+  "k": "kuskusas",
+  "n": "Kuskusas / bulguras",
+  "c": "Kruopos, miltai ir makaronai",
+  "s": false
+ },
+ {
+  "k": "kinva",
+  "n": "Bolivinė balanda (kynva)",
+  "c": "Kruopos, miltai ir makaronai",
+  "s": false
+ },
+ {
+  "k": "makaronai",
+  "n": "Makaronai (spagečiai, penne)",
+  "c": "Kruopos, miltai ir makaronai",
+  "s": false
+ },
+ {
+  "k": "lakstiniai-makaronai",
+  "n": "Lakštiniai makaronai (tagliatelle, kiaušininiai)",
+  "c": "Kruopos, miltai ir makaronai",
+  "s": false
+ },
+ {
+  "k": "lazanijos-lakstai",
+  "n": "Lazanijos lakštai",
+  "c": "Kruopos, miltai ir makaronai",
+  "s": false
+ },
+ {
+  "k": "duona",
+  "n": "Duona (balta)",
+  "c": "Kruopos, miltai ir makaronai",
+  "s": false
+ },
+ {
+  "k": "rugine-duona",
+  "n": "Ruginė duona",
+  "c": "Kruopos, miltai ir makaronai",
+  "s": false
+ },
+ {
+  "k": "batonas",
+  "n": "Batonas / bagetė",
+  "c": "Kruopos, miltai ir makaronai",
+  "s": false
+ },
+ {
+  "k": "dziuveseliai",
+  "n": "Džiūvėsėliai",
+  "c": "Kruopos, miltai ir makaronai",
+  "s": false
+ },
+ {
+  "k": "tortilijos",
+  "n": "Tortilijos",
+  "c": "Kruopos, miltai ir makaronai",
+  "s": false
+ },
+ {
+  "k": "sluoksniuota-tesla",
+  "n": "Sluoksniuota tešla",
+  "c": "Kruopos, miltai ir makaronai",
+  "s": false
+ },
+ {
+  "k": "mieles",
+  "n": "Mielės",
+  "c": "Kruopos, miltai ir makaronai",
+  "s": false
+ },
+ {
+  "k": "sausainiai",
+  "n": "Sausainiai",
+  "c": "Kruopos, miltai ir makaronai",
+  "s": false
+ },
+ {
+  "k": "pupeles",
+  "n": "Pupelės (konservuotos ar džiovintos)",
+  "c": "Ankštiniai ir riešutai",
+  "s": false
+ },
+ {
+  "k": "avinzirniai",
+  "n": "Avinžirniai",
+  "c": "Ankštiniai ir riešutai",
+  "s": false
+ },
+ {
+  "k": "lesiai",
+  "n": "Lęšiai",
+  "c": "Ankštiniai ir riešutai",
+  "s": false
+ },
+ {
+  "k": "zirniai",
+  "n": "Džiovinti žirniai",
+  "c": "Ankštiniai ir riešutai",
+  "s": false
+ },
+ {
+  "k": "graikiniai-riesutai",
+  "n": "Graikiniai riešutai",
+  "c": "Ankštiniai ir riešutai",
+  "s": false
+ },
+ {
+  "k": "migdolai",
+  "n": "Migdolai",
+  "c": "Ankštiniai ir riešutai",
+  "s": false
+ },
+ {
+  "k": "lazdyno-riesutai",
+  "n": "Lazdyno riešutai",
+  "c": "Ankštiniai ir riešutai",
+  "s": false
+ },
+ {
+  "k": "zemes-riesutai",
+  "n": "Žemės riešutai",
+  "c": "Ankštiniai ir riešutai",
+  "s": false
+ },
+ {
+  "k": "pusies-riesutai",
+  "n": "Pušies riešutai",
+  "c": "Ankštiniai ir riešutai",
+  "s": false
+ },
+ {
+  "k": "saulegrazos",
+  "n": "Saulėgrąžos / moliūgų sėklos",
+  "c": "Ankštiniai ir riešutai",
+  "s": false
+ },
+ {
+  "k": "aguonos",
+  "n": "Aguonos",
+  "c": "Ankštiniai ir riešutai",
+  "s": false
+ },
+ {
+  "k": "kokosu-drozles",
+  "n": "Kokosų drožlės",
+  "c": "Ankštiniai ir riešutai",
+  "s": false
+ },
+ {
+  "k": "pomidoru-pasta",
+  "n": "Pomidorų pasta",
+  "c": "Konservai ir padažai",
+  "s": false
+ },
+ {
+  "k": "pomidorai-konservuoti",
+  "n": "Konservuoti pomidorai / pomidorų padažas",
+  "c": "Konservai ir padažai",
+  "s": false
+ },
+ {
+  "k": "majonezas",
+  "n": "Majonezas",
+  "c": "Konservai ir padažai",
+  "s": false
+ },
+ {
+  "k": "garstycios",
+  "n": "Garstyčios",
+  "c": "Konservai ir padažai",
+  "s": false
+ },
+ {
+  "k": "kecupas",
+  "n": "Kečupas",
+  "c": "Konservai ir padažai",
+  "s": false
+ },
+ {
+  "k": "sojos-padazas",
+  "n": "Sojos padažas",
+  "c": "Konservai ir padažai",
+  "s": false
+ },
+ {
+  "k": "vyno-actas",
+  "n": "Vyno / balzamiko actas",
+  "c": "Konservai ir padažai",
+  "s": false
+ },
+ {
+  "k": "actas",
+  "n": "Actas",
+  "c": "Konservai ir padažai",
+  "s": true
+ },
+ {
+  "k": "alyvuogiu-aliejus",
+  "n": "Alyvuogių aliejus",
+  "c": "Konservai ir padažai",
+  "s": false
+ },
+ {
+  "k": "sultinys",
+  "n": "Sultinys (vištienos / daržovių / jautienos)",
+  "c": "Konservai ir padažai",
+  "s": false
+ },
+ {
+  "k": "kokosu-pienas",
+  "n": "Kokosų pienas",
+  "c": "Konservai ir padažai",
+  "s": false
+ },
+ {
+  "k": "medus",
+  "n": "Medus",
+  "c": "Konservai ir padažai",
+  "s": false
+ },
+ {
+  "k": "uogiene",
+  "n": "Uogienė",
+  "c": "Konservai ir padažai",
+  "s": false
+ },
+ {
+  "k": "tahinis",
+  "n": "Tahinis / sezamų pasta",
+  "c": "Konservai ir padažai",
+  "s": false
+ },
+ {
+  "k": "pesto",
+  "n": "Pesto padažas",
+  "c": "Konservai ir padažai",
+  "s": false
+ },
+ {
+  "k": "marinuoti-agurkai",
+  "n": "Marinuoti agurkėliai (kornišonai)",
+  "c": "Konservai ir padažai",
+  "s": false
+ },
+ {
+  "k": "druska",
+  "n": "Druska",
+  "c": "Žolelės ir prieskoniai",
+  "s": true
+ },
+ {
+  "k": "pipirai",
+  "n": "Juodieji pipirai",
+  "c": "Žolelės ir prieskoniai",
+  "s": true
+ },
+ {
+  "k": "krapai",
+  "n": "Krapai",
+  "c": "Žolelės ir prieskoniai",
+  "s": false
+ },
+ {
+  "k": "petrazoles",
+  "n": "Petražolės",
+  "c": "Žolelės ir prieskoniai",
+  "s": false
+ },
+ {
+  "k": "bazilikas",
+  "n": "Bazilikas",
+  "c": "Žolelės ir prieskoniai",
+  "s": false
+ },
+ {
+  "k": "kalendra",
+  "n": "Kalendra",
+  "c": "Žolelės ir prieskoniai",
+  "s": false
+ },
+ {
+  "k": "metos",
+  "n": "Mėtos",
+  "c": "Žolelės ir prieskoniai",
+  "s": false
+ },
+ {
+  "k": "ciobreliai",
+  "n": "Čiobreliai",
+  "c": "Žolelės ir prieskoniai",
+  "s": false
+ },
+ {
+  "k": "rozmarinai",
+  "n": "Rozmarinai",
+  "c": "Žolelės ir prieskoniai",
+  "s": false
+ },
+ {
+  "k": "raudonelis",
+  "n": "Raudonėlis",
+  "c": "Žolelės ir prieskoniai",
+  "s": false
+ },
+ {
+  "k": "lauro-lapai",
+  "n": "Lauro lapai",
+  "c": "Žolelės ir prieskoniai",
+  "s": false
+ },
+ {
+  "k": "saldzioji-paprika",
+  "n": "Maltos paprikos",
+  "c": "Žolelės ir prieskoniai",
+  "s": false
+ },
+ {
+  "k": "kmynai",
+  "n": "Kmynai",
+  "c": "Žolelės ir prieskoniai",
+  "s": false
+ },
+ {
+  "k": "cinamonas",
+  "n": "Cinamonas",
+  "c": "Žolelės ir prieskoniai",
+  "s": false
+ },
+ {
+  "k": "vanile",
+  "n": "Vanilė / vanilinis cukrus",
+  "c": "Žolelės ir prieskoniai",
+  "s": false
+ },
+ {
+  "k": "imbieras",
+  "n": "Imbieras",
+  "c": "Žolelės ir prieskoniai",
+  "s": false
+ },
+ {
+  "k": "muskatas",
+  "n": "Muskato riešutas",
+  "c": "Žolelės ir prieskoniai",
+  "s": false
+ },
+ {
+  "k": "kario-prieskoniai",
+  "n": "Kario prieskoniai",
+  "c": "Žolelės ir prieskoniai",
+  "s": false
+ },
+ {
+  "k": "kvapieji-pipirai",
+  "n": "Kvapieji pipirai",
+  "c": "Žolelės ir prieskoniai",
+  "s": false
+ },
+ {
+  "k": "gvazdikeliai",
+  "n": "Gvazdikėliai",
+  "c": "Žolelės ir prieskoniai",
+  "s": false
+ },
+ {
+  "k": "cukrus",
+  "n": "Cukrus",
+  "c": "Kepimui ir saldumynams",
+  "s": true
+ },
+ {
+  "k": "aliejus",
+  "n": "Augalinis aliejus",
+  "c": "Kepimui ir saldumynams",
+  "s": true
+ },
+ {
+  "k": "kepimo-milteliai",
+  "n": "Kepimo milteliai / soda",
+  "c": "Kepimui ir saldumynams",
+  "s": true
+ },
+ {
+  "k": "cukraus-pudra",
+  "n": "Cukraus pudra",
+  "c": "Kepimui ir saldumynams",
+  "s": false
+ },
+ {
+  "k": "rudasis-cukrus",
+  "n": "Rudasis cukrus",
+  "c": "Kepimui ir saldumynams",
+  "s": false
+ },
+ {
+  "k": "juodasis-sokoladas",
+  "n": "Juodasis šokoladas",
+  "c": "Kepimui ir saldumynams",
+  "s": false
+ },
+ {
+  "k": "pieninis-sokoladas",
+  "n": "Pieninis / baltasis šokoladas",
+  "c": "Kepimui ir saldumynams",
+  "s": false
+ },
+ {
+  "k": "kakava",
+  "n": "Kakava",
+  "c": "Kepimui ir saldumynams",
+  "s": false
+ },
+ {
+  "k": "zelatina",
+  "n": "Želatina",
+  "c": "Kepimui ir saldumynams",
+  "s": false
+ },
+ {
+  "k": "kava",
+  "n": "Kava",
+  "c": "Kepimui ir saldumynams",
+  "s": false
+ },
+ {
+  "k": "arbata",
+  "n": "Arbata",
+  "c": "Kepimui ir saldumynams",
+  "s": false
+ },
+ {
+  "k": "baltasis-vynas",
+  "n": "Baltasis vynas",
+  "c": "Gėrimai ir alkoholis",
+  "s": false
+ },
+ {
+  "k": "raudonasis-vynas",
+  "n": "Raudonasis vynas",
+  "c": "Gėrimai ir alkoholis",
+  "s": false
+ },
+ {
+  "k": "alus",
+  "n": "Alus",
+  "c": "Gėrimai ir alkoholis",
+  "s": false
+ },
+ {
+  "k": "romas",
+  "n": "Romas / brendis / konjakas",
+  "c": "Gėrimai ir alkoholis",
+  "s": false
+ },
+ {
+  "k": "sultys",
+  "n": "Sultys",
+  "c": "Gėrimai ir alkoholis",
+  "s": false
+ },
+ {
+  "k": "mineralinis-vanduo",
+  "n": "Gazuotas vanduo",
+  "c": "Gėrimai ir alkoholis",
+  "s": false
+ },
+ {
+  "k": "filo-tesla",
+  "n": "Filo tešla",
+  "c": "Kruopos, miltai ir makaronai",
+  "s": false
+ },
+ {
+  "k": "ledai",
+  "n": "Vaniliniai ledai",
+  "c": "Pieno produktai ir kiaušiniai",
+  "s": false
+ },
+ {
+  "k": "viskis",
+  "n": "Viskis",
+  "c": "Gėrimai ir alkoholis",
+  "s": false
+ },
+ {
+  "k": "kardamonas",
+  "n": "Kardamonas",
+  "c": "Žolelės ir prieskoniai",
+  "s": false
+ },
+ {
+  "k": "safranas",
+  "n": "Šafranas",
+  "c": "Žolelės ir prieskoniai",
+  "s": false
+ },
+ {
+  "k": "kukuruzu-kruopos",
+  "n": "Kukurūzų kruopos (polenta)",
+  "c": "Kruopos, miltai ir makaronai",
+  "s": false
+ },
+ {
+  "k": "salavijai",
+  "n": "Šalavijas",
+  "c": "Žolelės ir prieskoniai",
+  "s": false
+ },
+ {
+  "k": "kario-pasta",
+  "n": "Kario pasta",
+  "c": "Konservai ir padažai",
+  "s": false
+ },
+ {
+  "k": "grikiu-miltai",
+  "n": "Grikių miltai",
+  "c": "Kruopos, miltai ir makaronai",
+  "s": false
+ },
+ {
+  "k": "soros",
+  "n": "Sorų kruopos",
+  "c": "Kruopos, miltai ir makaronai",
+  "s": false
+ },
+ {
+  "k": "zalioji-papaja",
+  "n": "Žalioji papaja",
+  "c": "Vaisiai ir uogos",
+  "s": false
+ },
+ {
+  "k": "zuvu-padazas",
+  "n": "Žuvų padažas",
+  "c": "Konservai ir padažai",
+  "s": false
+ },
+ {
+  "k": "miso-pasta",
+  "n": "Miso pasta",
+  "c": "Konservai ir padažai",
+  "s": false
+ },
+ {
+  "k": "tofu",
+  "n": "Tofu",
+  "c": "Ankštiniai ir riešutai",
+  "s": false
+ },
+ {
+  "k": "suktinuku-tesla",
+  "n": "Pavasarinių suktinukų tešlos lakštai",
+  "c": "Kruopos, miltai ir makaronai",
+  "s": false
+ },
+ {
+  "k": "astrus-padazas",
+  "n": "Aštrus čili padažas",
+  "c": "Konservai ir padažai",
+  "s": false
+ },
+ {
+  "k": "ryziu-popierius",
+  "n": "Ryžių popierius",
+  "c": "Kruopos, miltai ir makaronai",
+  "s": false
+ },
+ {
+  "k": "vynuogiu-lapai",
+  "n": "Marinuoti vynuogių lapai",
+  "c": "Konservai ir padažai",
+  "s": false
+ },
+ {
+  "k": "nori",
+  "n": "Nori jūros dumbliai",
+  "c": "Konservai ir padažai",
+  "s": false
+ },
+ {
+  "k": "astuonkojai",
+  "n": "Aštuonkojai",
+  "c": "Žuvis ir jūros gėrybės",
+  "s": false
+ },
+ {
+  "k": "juros-sukutes",
+  "n": "Jūros šukutės",
+  "c": "Žuvis ir jūros gėrybės",
+  "s": false
+ }
+]

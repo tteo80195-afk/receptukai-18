@@ -1,0 +1,58 @@
+// Naršyklės testas (Playwright + Chromium): paieška, šaldytuvo atranka, porcijos, gaminimo režimas,
+// pirkinių sąrašas, išdėstymas telefono pločiu. Paleisti:  node tests/e2e.js
+// Reikia: npm i playwright && npx playwright install chromium   (jei dar neįdiegta)
+let chromium;
+try { ({ chromium } = require('playwright')); } catch (e) { console.log('SKIP: playwright neįdiegtas'); process.exit(0); }
+const fs = require('fs'), path = require('path'), http = require('http');
+const dist = path.join(__dirname, '..', 'dist', 'skanaus');
+if (!fs.existsSync(path.join(dist, 'index.html'))) { console.error('FAIL: nėra dist/skanaus – paleiskite python3 build/export.py'); process.exit(1); }
+const srv = http.createServer((q, r) => {
+  let u = decodeURIComponent(q.url.split('?')[0]); if (u === '/') u = '/index.html';
+  const f = path.join(dist, u); if (!f.startsWith(dist) || !fs.existsSync(f)) { r.statusCode = 404; return r.end(); }
+  r.setHeader('content-type', f.endsWith('.html') ? 'text/html; charset=utf-8' : 'text/javascript; charset=utf-8'); r.end(fs.readFileSync(f));
+}).listen(0);
+const base = 'http://localhost:' + srv.address().port + '/';
+const fails = [];
+function check(cond, msg) { if (!cond) fails.push(msg); else console.log('  ok  ' + msg); }
+(async () => {
+  const b = await chromium.launch(); const errs = [];
+  const p = await b.newPage({ viewport: { width: 1280, height: 900 } });
+  p.on('pageerror', e => errs.push(e.message));
+  await p.route(/fonts\.(googleapis|gstatic)\.com/, r => r.abort());
+  await p.goto(base); await p.waitForTimeout(400);
+  const total = await p.locator('#total').innerText();
+  check(+total >= 790, 'meniu turi ~800 receptų (' + total + ')');
+  check(await p.locator('#grid .dish').count() > 0, 'pavyzdinis šaldytuvas rodo patiekalų');
+  check(await p.locator('#grid .dish svg').count() > 0, 'kortelėse yra piešiniai');
+  await p.click('#clearP'); await p.waitForTimeout(100);
+  check(/Visas meniu/.test(await p.locator('#res-h').innerText()), 'išvalius šaldytuvą rodomas visas meniu');
+  await p.locator('.pc[data-k="kiausiniai"]').first().click(); await p.locator('.pc[data-k="pienas"]').first().click(); await p.waitForTimeout(100);
+  const n = await p.locator('#grid .dish').count();
+  check(n > 0, 'su kiaušiniais ir pienu randama patiekalų (' + n + ')');
+  await p.fill('#q', 'kugelis'); await p.waitForTimeout(300);
+  await p.click('#clearP'); await p.waitForTimeout(100);
+  check(await p.locator('.dish[data-id="kugelis"]').count() === 1, 'paieška pagal pavadinimą randa kugelį');
+  await p.goto(base + '#kugelis'); await p.waitForTimeout(300);
+  check(await p.locator('#r-title').innerText() === 'Kugelis', 'recepto puslapis atsidaro pagal nuorodą');
+  const before = await p.locator('#inglist li').first().innerText();
+  await p.click('[data-act=pplus]'); await p.click('[data-act=pplus]');
+  const after = await p.locator('#inglist li').first().innerText();
+  check(before !== after, 'porcijų keitiklis perskaičiuoja kiekius (' + before + ' → ' + after + ')');
+  await p.click('[data-act=cook]'); await p.waitForTimeout(100);
+  check(await p.locator('#cook').count() === 1, 'gaminimo režimas atsidaro');
+  await p.click('[data-c=next]');
+  check(/^2/.test(await p.locator('#cook .num').innerText()), 'gaminimo režime pereinama į kitą žingsnį');
+  await p.click('[data-c=x]');
+  await p.goto(base + '#pirkiniai'); await p.waitForTimeout(200);
+  await p.fill('#shopIn', 'Citrina'); await p.press('#shopIn', 'Enter');
+  check(await p.locator('#shopCount').innerText() !== '0', 'į pirkinių sąrašą pridedamas produktas');
+  const m = await b.newPage({ viewport: { width: 400, height: 860 } });
+  await m.route(/fonts\.(googleapis|gstatic)\.com/, r => r.abort());
+  await m.goto(base); await m.waitForTimeout(300);
+  const ov = await m.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+  check(ov <= 0, 'telefono pločiu nėra horizontalaus slinkimo');
+  check(errs.length === 0, 'nėra JS klaidų ' + (errs.length ? JSON.stringify(errs) : ''));
+  await b.close(); srv.close();
+  if (fails.length) { console.error('FAIL:\n' + fails.join('\n')); process.exit(1); }
+  console.log('OK: naršyklės testai praėjo');
+})().catch(e => { console.error('FAIL', e); srv.close(); process.exit(1); });

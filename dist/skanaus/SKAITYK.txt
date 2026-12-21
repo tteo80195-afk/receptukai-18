@@ -1,0 +1,14 @@
+Skanaus! – receptų svetainė „Kas šaldytuve?“
+
+Šiame aplanke yra visa svetainė: index.html, recipes.js (receptai) ir draw.js (piešiniai).
+Serverio ir duomenų bazės nereikia – tai statiniai failai.
+
+Kaip paskelbti internete nemokamai (pasirinkite vieną būdą):
+1) Netlify Drop: atsidarykite app.netlify.com/drop ir nutempkite šį aplanką į naršyklės langą.
+2) GitHub Pages: įkelkite tris failus į saugyklą, Settings → Pages → Branch: main → Save.
+3) Cloudflare Pages arba bet kuris kitas hostingas: įkelkite failus į svetainės šakninį aplanką.
+
+Atidaryti savo kompiuteryje: dukart spustelėkite index.html.
+
+Pastaba: šioje versijoje šaldytuvo produktai, mėgstami ir pirkinių sąrašas saugomi naršyklėje
+(kiekvienas lankytojas turi savo). Sinchronizacija tarp įrenginių veikia tik Claude artefakto versijoje.
