@@ -3,6 +3,10 @@
   "d": "2026-12-21",
   "n": "Rastas tik vienas šaltinis su kiekiais (tv3.lt); antro nepriklausomo recepto nerasta."
  },
+ "agurku-salotos": {
+  "d": "2026-12-21",
+  "n": "Rastas tik 1 patikimas šaltinis su kiekiais, kiti puslapiai neatsidarė."
+ },
  "airiska-sodos-duona": {
   "d": "2026-12-21",
   "n": "Kiekiai (500 g miltų, 1 a. š. sodos, 400 ml pasukų) matyti tik viename šaltinyje; kiti rodė tik temperatūrą, todėl nesulyginta."
@@ -159,9 +163,37 @@
   "d": "2026-12-21",
   "n": "Rastas tik 1 šaltinis su svoriais (10 porcijų valgiaraščio receptas); kiti be kiekių, todėl 2 šaltinių nepavyko patvirtinti."
  },
+ "kumpio-suktinukai-su-suriu": {
+  "d": "2026-12-21",
+  "n": "Nerasta 2 nepriklausomų šio patiekalo receptų su kiekiais."
+ },
+ "lenkiska-ziediniu-kopustu-sriuba": {
+  "d": "2026-12-21",
+  "n": "Paieškoje nerasta 2 šaltinių su matomais kiekiais."
+ },
+ "lesiu-kotletai-su-jogurtiniu-padazu": {
+  "d": "2026-12-21",
+  "n": "Rasti receptai be matomų kiekių – palyginti nepavyko."
+ },
+ "lioniskos-salotos": {
+  "d": "2026-12-21",
+  "n": "Rasti šaltiniai aprašo būdą, bet kiekių nepavyko pamatyti."
+ },
+ "makaronai-alla-norma": {
+  "d": "2026-12-21",
+  "n": "Nerasta 2 šaltinių su matomais kiekiais."
+ },
+ "makaronai-su-moliugu-ir-sonine": {
+  "d": "2026-12-21",
+  "n": "Rasti receptai be matomų kiekių ir orkaitės temperatūros – palyginti nepavyko."
+ },
  "makaronu-salotos": {
   "d": "2026-12-21",
   "n": "Rasti 2 itališki receptai su kiekiais, bet abu toje pačioje tinklaraščių platformoje, todėl nelaikomi skirtingomis svetainėmis."
+ },
+ "mango-lassi": {
+  "d": "2026-12-21",
+  "n": "Rastas tik 1 šaltinis su aiškiai priskirtais kiekiais."
  },
  "manu-putesiai-su-spanguolemis": {
   "d": "2026-12-21",
@@ -171,13 +203,33 @@
   "d": "2026-12-21",
   "n": "Rasti šaltiniai nurodo kiekius tūrio matais ir tik dalinai, 2 patikimų šaltinių su kiekiais nepavyko patvirtinti."
  },
+ "menestra": {
+  "d": "2026-12-21",
+  "n": "Rasti šaltiniai aprašo kitokias menestros versijas (kitos daržovės, kumpis) – patikimai palyginti nepavyko."
+ },
  "migas": {
   "d": "2026-12-21",
   "n": "Rastas tik 1 šaltinis su daliniais kiekiais, todėl patikimai sulyginti nepavyko."
  },
+ "milano-rizotas": {
+  "d": "2026-12-21",
+  "n": "Nerasta 2 aiškiai įvardytų šaltinių su kiekiais."
+ },
  "mociutes-tortas": {
   "d": "2026-12-21",
   "n": "Rastas tik 1 receptas su kiekiais; kiti nurodė tik kepimo temperatūrą ir laiką (180 °C, 40–50 min.)."
+ },
+ "mojito": {
+  "d": "2026-12-21",
+  "n": "Rastas tik 1 šaltinis su aiškiai priskirtais kiekiais."
+ },
+ "mozzarella-in-carrozza": {
+  "d": "2026-12-21",
+  "n": "Rasti kiekiai nepriskirti konkretiems šaltiniams – palyginti nepavyko."
+ },
+ "nachos": {
+  "d": "2026-12-21",
+  "n": "Rasti šaltiniai be aiškiai priskirtų kiekių – palyginti nepavyko."
  },
  "naminis-varskes-suris": {
   "d": "2026-12-21",
@@ -187,6 +239,10 @@
   "d": "2026-12-21",
   "n": "Rastas tik 1 obuolių žiedų tešloje receptas su kiekiais (su alumi, ne pienu); 2 nepriklausomų šaltinių nepavyko rasti."
  },
+ "orkaiteje-keptas-kamamberas": {
+  "d": "2026-12-21",
+  "n": "Rasti temperatūros ir laiko duomenys nepriskirti konkretiems šaltiniams – palyginti nepavyko."
+ },
  "pa-amb-tomaquet": {
   "d": "2026-12-21",
   "n": "Rastas tik 1 šaltinis su aiškiais kiekiais."
@@ -194,6 +250,14 @@
  "pekino-kopustu-salotos-su-kumpiu": {
   "d": "2026-12-21",
   "n": "Rastas tik 1 tokių pačių salotų receptas su kiekiais, todėl sulyginti nepavyko."
+ },
+ "penne-su-lasisa": {
+  "d": "2026-12-21",
+  "n": "Rastas tik 1 patikimas receptas su grietinėlės padažu; kiti šaltiniai naudoja kreminį sūrį, todėl nelaikyti tuo pačiu būdu."
+ },
+ "pievagrybiu-kotletai": {
+  "d": "2026-12-21",
+  "n": "Nerasta 2 patikimų pievagrybių kotletų (be mėsos) receptų su kiekiais."
  },
  "pomidoru-tarta-su-garstyciomis": {
   "d": "2026-12-21",
@@ -226,6 +290,10 @@
  "spageciai-su-krevetemis": {
   "d": "2026-12-21",
   "n": "Rastas tik 1 patikimas šaltinis su kiekiais (kiti puslapiai neatsidarė), todėl receptas nesulygintas."
+ },
+ "sparagines-pupeles-su-sonine": {
+  "d": "2026-12-21",
+  "n": "Rastas tik 1 receptas su šonine ir patikrinamais kiekiais."
  },
  "spirgu-padazas": {
   "d": "2026-12-21",

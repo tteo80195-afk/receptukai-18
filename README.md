@@ -2,7 +2,7 @@
 
 Lietuviška receptų svetainė: pažymite, ką turite šaldytuve, ir matote, kuriuos iš 859 patiekalų (daugiausia Europos virtuvės) galite pagaminti. Prie kiekvieno patiekalo parašyta, ko trūksta ir kuo tai pakeisti (pvz., grietinė → graikiškas jogurtas). Patiekalai iliustruoti generuojamais SVG piešiniais.
 
-Taip pat: recepto patikrinimo būsena (695 sulyginti su ≥2 šaltiniais), maisto saugos langelis (vidinės temperatūros, žali kiaušiniai, pupelės, konservavimas), 14 ES alergenų žymės ir filtras, savaitės planas iš šaldytuvo produktų (ne daugiau kaip 2 dienos iš tos pačios virtuvės ir skyriaus) su bendru pirkinių sąrašu, „Sunaudok pirma“, sezoniniai Lietuvos produktai, paieška be lietuviškų raidžių. Telefone – apatinė navigacija; statinė versija veikia ir be interneto.
+Taip pat: recepto patikrinimo būsena (758 sulyginti su ≥2 šaltiniais), maisto saugos langelis (vidinės temperatūros, žali kiaušiniai, pupelės, konservavimas), 14 ES alergenų žymės ir filtras, savaitės planas iš šaldytuvo produktų (ne daugiau kaip 2 dienos iš tos pačios virtuvės ir skyriaus) su bendru pirkinių sąrašu, „Sunaudok pirma“, sezoniniai Lietuvos produktai, paieška be lietuviškų raidžių. Telefone – apatinė navigacija; statinė versija veikia ir be interneto.
 
 - Gyva versija (Claude artefaktas, privati savininkui): https://claude.ai/artifact/GBeqTEdanEW8uQZspXVvMr
 - Perdavimo dokumentas (architektūra, duomenų schema, žinomos klaidos, kas nebaigta): [docs/PERDAVIMAS.md](docs/PERDAVIMAS.md)
