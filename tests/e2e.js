@@ -46,6 +46,34 @@ function check(cond, msg) { if (!cond) fails.push(msg); else console.log('  ok  
   await p.goto(base + '#pirkiniai'); await p.waitForTimeout(200);
   await p.fill('#shopIn', 'Citrina'); await p.press('#shopIn', 'Enter');
   check(await p.locator('#shopCount').innerText() !== '0', 'į pirkinių sąrašą pridedamas produktas');
+  // patikrinimo būsena
+  await p.goto(base + '#mesainis'); await p.waitForTimeout(200);
+  check(/Sulygintas su 3 šaltiniais/.test(await p.locator('#r-status').innerText()), 'sulyginto recepto būsena rodoma');
+  const unv = await p.evaluate(() => MENU.recipes.find(r => !r.src.length).id);
+  await p.goto(base + '#' + unv); await p.waitForTimeout(200);
+  check(/Nesulygintas su šaltiniais/.test(await p.locator('#r-status').innerText()), 'nesulygintas receptas nevadinamas sulygintu');
+  // sauga
+  await p.goto(base + '#keptas-kalakutas'); await p.waitForTimeout(200);
+  const safe = await p.locator('.safety').innerText();
+  check(/75 °C/.test(safe) && /Paukštiena/.test(safe), 'paukštienos recepte rodoma vidinė temperatūra');
+  await p.goto(base + '#tiramisu'); await p.waitForTimeout(200);
+  check(/Žali ar mažai apdoroti kiaušiniai/.test(await p.locator('.safety').innerText()), 'tiramisu – įspėjimas dėl žalių kiaušinių');
+  check(/Pienas/.test(await p.locator('.algs').innerText()), 'recepte rodomi alergenai');
+  await p.goto(base + '#keptas-kalakutas'); await p.waitForTimeout(200);
+  await p.click('[data-act=cook]'); await p.waitForTimeout(100);
+  let seen = false;
+  for (let i = 0; i < 12 && !seen; i++) { seen = await p.locator('#cook .cook-safe').count() > 0; if (!seen) await p.click('[data-c=next]').catch(() => {}); }
+  check(seen, 'gaminimo režime primenama vidinė temperatūra');
+  await p.keyboard.press('Escape');
+  // alergenų filtras
+  await p.goto(base); await p.waitForTimeout(200);
+  if (await p.locator('#clearP').isVisible()) await p.click('#clearP');
+  await p.fill('#q', 'kugelis'); await p.waitForTimeout(300);
+  check(await p.locator('.dish[data-id="kugelis"]').count() === 1, 'kugelis rodomas be alergenų filtro');
+  await p.click('#f-alg'); await p.click('[data-al="pienas"]'); await p.waitForTimeout(150);
+  check(await p.locator('.dish[data-id="kugelis"]').count() === 0, 'alergenų filtras „Pienas“ paslepia kugelį');
+  check(JSON.parse(await p.evaluate(() => localStorage.getItem('skanaus.allergy'))).includes('pienas'), 'alergenų pasirinkimas išsaugomas');
+  await p.click('[data-al="pienas"]'); await p.fill('#q', ''); await p.waitForTimeout(200);
   const m = await b.newPage({ viewport: { width: 400, height: 860 } });
   await m.route(/fonts\.(googleapis|gstatic)\.com/, r => r.abort());
   await m.goto(base); await m.waitForTimeout(300);

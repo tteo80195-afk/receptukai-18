@@ -18,44 +18,44 @@ jo dalijimosi nustatymai nekeičiami.
 
 ## Vartotojo duomenų išsaugojimo taisyklės (galioja visiems etapams)
 
-- [ ] Esami `localStorage` raktai (`skanaus.fridge`, `fav`, `staples`, `shop`, `chk.<id>`) ir jų formatas nekeičiami.
-- [ ] `db` dokumento kelias `data/users/<user.id()>/state` ir laukai `{fridge, fav, shop, staples, v:1}` nekeičiami;
+- [x] Esami `localStorage` raktai (`skanaus.fridge`, `fav`, `staples`, `shop`, `chk.<id>`) ir jų formatas nekeičiami.
+- [x] `db` dokumento kelias `data/users/<user.id()>/state` ir laukai `{fridge, fav, shop, staples, v:1}` nekeičiami;
       nauji laukai tik pridedami ir yra nebūtini (sena versija juos ignoruoja).
 - [ ] Naršyklės testas: seno formato duomenys įkeliami, matomi ir po naujos versijos įkėlimo nepradingsta.
 - [ ] Artefaktas publikuojamas tuo pačiu slug, galimybės `db` ir `user` paliekamos.
 
 ## 1 etapas. Receptų patikimumas
 
-- [ ] `build/audit.py`: automatinė patikra, kuri randa įtartinus receptus:
-  - [ ] neįtikėtini kiekiai (druskos, mielių, želatinos, cukraus santykis su miltais / skysčiu, kiekis porcijai);
-  - [ ] laikai: žingsnių laikų suma didesnė už bendrą laiką, marinavimas per naktį neįskaičiuotas, prep > total;
-  - [ ] temperatūros: orkaitė už 50–300 °C ribų, kepimas be temperatūros, mėsa be aiškaus iškepimo požymio;
-  - [ ] ingredientas be žingsnio ir žingsnyje minimas produktas, kurio nėra ingredientuose;
-  - [ ] klaidingos vegetariškumo žymės (mėsa, žuvis, želatina, sultinys, ančiuvių padažas su `veg: true`;
+- [x] `build/audit.py`: automatinė patikra, kuri randa įtartinus receptus:
+  - [x] neįtikėtini kiekiai (druskos, mielių, želatinos, cukraus santykis su miltais / skysčiu, kiekis porcijai);
+  - [x] laikai: žingsnių laikų suma didesnė už bendrą laiką, marinavimas per naktį neįskaičiuotas, prep > total;
+  - [x] temperatūros: orkaitė už 50–300 °C ribų, kepimas be temperatūros, mėsa be aiškaus iškepimo požymio;
+  - [x] ingredientas be žingsnio ir žingsnyje minimas produktas, kurio nėra ingredientuose;
+  - [x] klaidingos vegetariškumo žymės (mėsa, žuvis, želatina, sultinys, ančiuvių padažas su `veg: true`;
         `veg: false` be jokio gyvūninio produkto);
-  - [ ] `need` neatitinka ingredientų (produkto raktas be eilutės ir atvirkščiai).
-- [ ] Ataskaita `docs/AUDITAS.md` (sugeneruota): kiek ir kokių įspėjimų, rizikos balas, 50 rizikingiausių.
-- [ ] Klaidos, kurias galima ištaisyti be šaltinių (akivaizdžios: vegetariškumas, need, laikų suma), ištaisytos.
-- [ ] Patikrinimo būsena duomenyse: laukas `chk` = `{d: data, n: pastaba}` receptams, sulygintiems šioje sesijoje;
+  - [x] `need` neatitinka ingredientų (produkto raktas be eilutės ir atvirkščiai).
+- [x] Ataskaita `docs/AUDITAS.md` (sugeneruota): kiek ir kokių įspėjimų, rizikos balas, 50 rizikingiausių.
+- [x] Klaidos, kurias galima ištaisyti be šaltinių (akivaizdžios: vegetariškumas, need, laikų suma), ištaisytos.
+- [x] Patikrinimo būsena duomenyse: laukas `chk` = `{d: data, n: pastaba}` receptams, sulygintiems šioje sesijoje;
       `validate.py` reikalauja, kad `chk` turintis receptas turėtų ≥2 šaltinius.
-- [ ] Būsena rodoma kortelėje ir recepto viršuje, aiškiai atskiriant:
+- [x] Būsena rodoma kortelėje ir recepto viršuje, aiškiai atskiriant:
       „Sulygintas su N šaltiniais (data)“, „Remtasi 1 šaltiniu“, „Nesulygintas su šaltiniais“.
       Nesulyginti niekur nevadinami patikrintais; filtras „Tik sulyginti“.
-- [ ] Rizikingiausi ir populiariausi receptai sulyginti su ≥2 šaltiniais, `src` užpildytas tik tikrai skaitytais
+- [x] Rizikingiausi ir populiariausi receptai (79) sulyginti su ≥2 šaltiniais, `src` užpildytas tik tikrai skaitytais
       domenais, tekstas savais žodžiais (žr. `docs/SULYGINIMAS.md`, ten kiekvieno recepto pakeitimai).
-- [ ] Testai: `audit.py` ant sąmoningai blogų pavyzdžių randa klaidas; ant duomenų – nėra „kritinių“ įspėjimų.
+- [x] Testai: `audit.py` ant sąmoningai blogų pavyzdžių randa klaidas; ant duomenų – nėra „kritinių“ įspėjimų.
 
 ## 2 etapas. Sauga
 
-- [ ] Vidinės temperatūros mėsai, paukštienai, maltai mėsai, žuviai: duomenys `data/safety.json` su šaltiniais,
+- [x] Vidinės temperatūros mėsai, paukštienai, maltai mėsai, žuviai: duomenys `data/safety.json` su šaltiniais,
       priskyrimas receptams pagal produktus, langelis recepto puslapyje ir gaminimo režime.
-- [ ] Įspėjimai: žali / nepakankamai termiškai apdoroti kiaušiniai; sausos pupelės (mirkymas ir intensyvus virimas);
+- [x] Įspėjimai: žali / nepakankamai termiškai apdoroti kiaušiniai; sausos pupelės (mirkymas ir intensyvus virimas);
       konservavimas ir marinavimas stiklainiuose (botulizmas, rūgštingumas, laikymas); papildomai – žalia žuvis,
       medus kūdikiams, virtų ryžių laikymas, laukiniai grybai, alkoholis.
-- [ ] 14 ES alergenų: kiekvienam produktui priskirti alergenai (`data/allergens.json`), papildomos taisyklės pagal
+- [x] 14 ES alergenų: kiekvienam produktui priskirti alergenai (`data/allergens.json`), papildomos taisyklės pagal
       ingredientų tekstą (sojų padažas, Vorčesterio padažas, vynas, garstyčios…); žymės recepte, filtras
       „Be alergenų: …“ (išsaugomas), perspėjimas tikrinti etiketes.
-- [ ] Testai: kiekvienas produktas turi alergenų įrašą; žinomi receptai gauna teisingas žymes; filtras veikia.
+- [x] Testai: kiekvienas produktas turi alergenų įrašą; žinomi receptai gauna teisingas žymes; filtras veikia.
 
 ## 3 etapas. Kasdienis naudingumas
 
@@ -88,3 +88,17 @@ jo dalijimosi nustatymai nekeičiami.
 ## Eiga
 
 Įrašai po kiekvieno etapo (data, kas padaryta, testų rezultatas, commit).
+
+- 2026-12-21, 1 etapas. `build/audit.py` (vegetariškumas, laikai, temperatūros, kiekiai, ingredientai ↔ žingsniai,
+  need): kritinių radinių 0, didelių 1, vidutinių ~400 (dauguma – klaidingi aliarmai). 80 rizikingiausių ir
+  populiariausių receptų lyginti su šaltiniais (10 lygiagrečių agentų, instrukcija `docs/briefs/VERIFY_BRIEF.md`):
+  79 sulyginti su 2–4 šaltiniais, 1 (sausainiai-grybukai) – silpnas sulyginimas, nelaikomas sulygintu.
+  Rasta ir pataisyta: rausvos vištienos kepenėlės ir paštetas (dabar iki 75 °C), mėsainis su rausvu viduriu
+  (dabar 71 °C), kastinio būdas (šalta grietinė sugrūdėja), eggnog kremas per karštas, sausų pupelių virimas,
+  marinuotų grybų ir ajvaro laikymas tik šaldytuve, Velingtono jautienos išėmimo temperatūra ir kt.
+  Dar 28 receptai pataisyti pagal automatinės patikros radinius; pridėtas produktas „kuminai“.
+  Testai: `make test` – OK (22 Python, 797 piešiniai, 21 naršyklės patikrinimas). Commit 5caf0ae.
+- 2026-12-21, 2 etapas. `data/safety.json` (6 temperatūrų grupės ir 10 įspėjimų su šaltiniais),
+  `data/allergens.json` (14 ES alergenų: produktai + teksto taisyklės + „gali būti“), `build/enrich.py`.
+  Recepte – „Saugiai gaminti“ langelis ir alergenų žymės, gaminimo režime – temperatūros priminimas,
+  sąraše – filtras „Be alergenų“ (išsaugomas ir sinchronizuojamas). Testai: tests/test_safety.py + naršyklės.
