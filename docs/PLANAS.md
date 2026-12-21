@@ -21,7 +21,7 @@ jo dalijimosi nustatymai nekeičiami.
 - [x] Esami `localStorage` raktai (`skanaus.fridge`, `fav`, `staples`, `shop`, `chk.<id>`) ir jų formatas nekeičiami.
 - [x] `db` dokumento kelias `data/users/<user.id()>/state` ir laukai `{fridge, fav, shop, staples, v:1}` nekeičiami;
       nauji laukai tik pridedami ir yra nebūtini (sena versija juos ignoruoja).
-- [ ] Naršyklės testas: seno formato duomenys įkeliami, matomi ir po naujos versijos įkėlimo nepradingsta.
+- [x] Naršyklės testas: seno formato duomenys įkeliami, matomi ir po naujos versijos įkėlimo nepradingsta.
 - [ ] Artefaktas publikuojamas tuo pačiu slug, galimybės `db` ir `user` paliekamos.
 
 ## 1 etapas. Receptų patikimumas

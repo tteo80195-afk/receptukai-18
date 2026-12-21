@@ -74,6 +74,28 @@ function check(cond, msg) { if (!cond) fails.push(msg); else console.log('  ok  
   check(await p.locator('.dish[data-id="kugelis"]').count() === 0, 'alergenų filtras „Pienas“ paslepia kugelį');
   check(JSON.parse(await p.evaluate(() => localStorage.getItem('skanaus.allergy'))).includes('pienas'), 'alergenų pasirinkimas išsaugomas');
   await p.click('[data-al="pienas"]'); await p.fill('#q', ''); await p.waitForTimeout(200);
+  // senos versijos vartotojo duomenys turi išlikti (raktai ir formatas nekeičiami)
+  const ctx2 = await b.newContext({ viewport: { width: 1280, height: 900 } });
+  const old = await ctx2.newPage(); old.on('pageerror', e => errs.push(e.message));
+  await old.route(/fonts\.(googleapis|gstatic)\.com/, r => r.abort());
+  await old.goto(base + 'SKAITYK.txt');
+  const OLD = { fridge: ['bulves', 'morkos', 'neegzistuoja'], fav: ['kugelis', 'cepelinai'], staples: false,
+    shop: [{ k: 'citrinos', t: 'Citrinos', from: 'Kugelis', done: false }, { k: '', t: 'Duona', from: '', done: true }], 'chk.kugelis': [0, 2] };
+  await old.evaluate(o => { for (const k in o) localStorage.setItem('skanaus.' + k, JSON.stringify(o[k])) }, OLD);
+  await old.goto(base); await old.waitForTimeout(400);
+  const tags = await old.locator('#mine .tag').allInnerTexts();
+  check(tags.length === 2 && tags.some(t => /Bulvės/.test(t)), 'seni šaldytuvo produktai rodomi (' + tags.length + ')');
+  check(await old.locator('#favCount').innerText() === '2', 'seni mėgstami rodomi');
+  check(await old.locator('#shopCount').innerText() === '1', 'senas pirkinių sąrašas rodomas');
+  check(!(await old.locator('#staples').isChecked()), 'senas bazinių atsargų nustatymas išlieka');
+  await old.goto(base + '#kugelis'); await old.waitForTimeout(200);
+  check(await old.locator('#inglist input:checked').count() === 2, 'seni pažymėti ingredientai išlieka');
+  await old.reload(); await old.waitForTimeout(300);
+  const kept = await old.evaluate(() => ({ fridge: localStorage.getItem('skanaus.fridge'), fav: localStorage.getItem('skanaus.fav'),
+    shop: localStorage.getItem('skanaus.shop'), staples: localStorage.getItem('skanaus.staples') }));
+  check(JSON.parse(kept.fav).length === 2 && JSON.parse(kept.shop).length === 2 && kept.staples === "false" && JSON.parse(kept.fridge).includes('bulves'),
+    'po naujos versijos įkėlimo seni duomenys nepradingsta');
+  await ctx2.close();
   const m = await b.newPage({ viewport: { width: 400, height: 860 } });
   await m.route(/fonts\.(googleapis|gstatic)\.com/, r => r.abort());
   await m.goto(base); await m.waitForTimeout(300);
