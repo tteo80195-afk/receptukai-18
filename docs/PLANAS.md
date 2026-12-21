@@ -163,3 +163,9 @@ Nepavykę receptai įrašomi į `data/verify_failed.json` ir kituose ratuose neb
 - 7 ratas: 80 receptų – 53 sulyginti, 27 nepavyko; tikrų klaidų pataisyta 3 (poffertjes pieno kiekis, duonos kukulių mirkymo laikas, avinžirnių su špinatais kuminai ir špinatų kiekis). 17 nepavykusių iš vieno paketo palikti pakartotiniam bandymui. Iš viso su ≥2 šaltiniais 648, galutinai nepavyko 58, be šaltinių 209.
 - 8 ratas: 80 receptų – 47 sulyginti, 33 nepavyko (iš jų 5 dėl per silpno antro šaltinio – nelaikyti sulygintais); tikrų klaidų pataisyta 6 (baklažanų parmigiana temperatūra ir laikas, braškių kokteilio pieno ir ledų santykis, bretoniškų grikių blynų vanduo, čekiškų marinuotų dešrelių marinatas, itališko žaliojo padažo actas ir laikas, kopūstų su makaronais laikas). Iš viso su ≥2 šaltiniais 695, galutinai nepavyko 72, be šaltinių 162.
 - 9 ratas: 80 receptų (tarp jų pakartotinai bandyti iš 7 ir 8 ratų) – 63 sulyginti, 17 nepavyko; tikrų klaidų pataisyta 3 (dešrelių tešloje kiaušinių kiekis, Provanso daržovių tiano laikas su poilsiu, spagečių alla Nerano provolonės kiekis). Iš viso su ≥2 šaltiniais 758, galutinai nepavyko 89, be šaltinių 99.
+- 10 ratas: likę 12 nebandytų – visi 12 sulyginti, klaidų nerasta.
+- **Rezultatas:** su ≥2 šaltiniais 770 iš 859. Šioje užduotyje (6–10 ratai) sulyginti 229 receptai, rasta ir pataisyta
+  19 tikrų klaidų (kiekiai, laikai, temperatūros, saugos pastaba). Liko nesulyginti 89: 89 bandyti, bet nerasta
+  2 nepriklausomų šaltinių su kiekiais (dažniausiai: lietuviški ar namų patiekalai, kuriems internete tik vienas receptas
+  su kiekiais; tinklaraščių kopijos; šaltiniai su kitu būdu ar tik dalimi recepto), sąrašas su priežastimis – `data/verify_failed.json`;
+  0 – su 1 šaltiniu iš ankstesnių patikrų. Jie svetainėje pažymėti „Nesulygintas“ arba „Remtasi 1 šaltiniu“.
