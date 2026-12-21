@@ -59,20 +59,20 @@ jo dalijimosi nustatymai nekeičiami.
 
 ## 3 etapas. Kasdienis naudingumas
 
-- [ ] Savaitės planas iš to, kas yra šaldytuve: 3–7 dienos, įvairūs skyriai ir pagrindiniai produktai,
+- [x] Savaitės planas iš to, kas yra šaldytuve: 3–7 dienos, įvairūs skyriai ir pagrindiniai produktai,
       pirmiausia sunaudojami greitai gendantys, galima pakeisti / užrakinti dieną; planas išsaugomas.
-- [ ] Bendras pirkinių sąrašas visam planui: trūkstami produktai sujungti, prie kiekvieno – kuriems patiekalams ir
+- [x] Bendras pirkinių sąrašas visam planui: trūkstami produktai sujungti, prie kiekvieno – kuriems patiekalams ir
       kiekiai iš receptų; vienu mygtuku į pirkinių sąrašą.
-- [ ] „Sunaudok pirma“: greitai gendantys produktai pažymėti duomenyse; vartotojas pažymi, ką reikia sunaudoti
+- [x] „Sunaudok pirma“: greitai gendantys produktai pažymėti duomenyse; vartotojas pažymi, ką reikia sunaudoti
       pirma; tokie patiekalai iškeliami į viršų ir į plano pradžią.
-- [ ] Sezoniniai Lietuvos produktai: mėnesių kalendorius (`data/seasons.json`), „Dabar sezonas“ juosta ir filtras.
-- [ ] Greita paieška be lietuviškų raidžių (cepelinai = cepelinai, saltibarsciai = šaltibarščiai), linksnių
+- [x] Sezoniniai Lietuvos produktai: mėnesių kalendorius (`data/seasons.json`), „Dabar sezonas“ juosta ir filtras.
+- [x] Greita paieška be lietuviškų raidžių (cepelinai = cepelinai, saltibarsciai = šaltibarščiai), linksnių
       tolerancija (cepelinų, bulvių), paieška ir pagal ingredientus, rašybos klaidų tolerancija.
-- [ ] Testai kiekvienai funkcijai (naršyklėje).
+- [x] Testai kiekvienai funkcijai (naršyklėje).
 
 ## 4 etapas. Kokybė
 
-- [ ] Telefonas pirmiausia: apatinė navigacija telefone, didesni paspaudimo plotai (≥44 px), 360 px plotis be
+- [~] Telefonas pirmiausia (apatinė navigacija ir 40–44 px mygtukai padaryti, likusi peržiūra – 4 etape): apatinė navigacija telefone, didesni paspaudimo plotai (≥44 px), 360 px plotis be
       horizontalaus slinkimo.
 - [ ] Veikimas be interneto: be išorinių šriftų (sisteminiai šriftai), statinėje versijoje – service worker
       ir manifestas; testas, kad po pirmo įkėlimo puslapis atsidaro be tinklo.
@@ -102,3 +102,9 @@ jo dalijimosi nustatymai nekeičiami.
   `data/allergens.json` (14 ES alergenų: produktai + teksto taisyklės + „gali būti“), `build/enrich.py`.
   Recepte – „Saugiai gaminti“ langelis ir alergenų žymės, gaminimo režime – temperatūros priminimas,
   sąraše – filtras „Be alergenų“ (išsaugomas ir sinchronizuojamas). Testai: tests/test_safety.py + naršyklės.
+- 2026-12-21, 3 etapas. Savaitės planas (#planas, 3–7 dienos, vegetariškas / iki 45 min., keisti ir užrakinti
+  dieną, greitai gendantys produktai – pirmomis dienomis, pagrindinis produktas nesikartoja), bendras pirkinių
+  sąrašas visam planui su kiekiais iš receptų, „Sunaudok pirma“ (data/shelf.json, ~80 greitai gendančių produktų),
+  sezoniniai Lietuvos produktai (data/seasons.json) – juosta ir filtras, paieška be lietuviškų raidžių su
+  linksniais, rašybos klaidomis ir ingredientais. Telefone – apatinė navigacija. Šriftai laikomi kartu su
+  svetaine. Artefaktas atnaujintas po 2 etapo (versija 1797852322-5030), senos nuotraukos pašalintos.

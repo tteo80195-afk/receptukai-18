@@ -1,0 +1,323 @@
+{
+ "_apie": "Apytiksliai mėnesiai, kai Lietuvos ūkiuose yra vietinio derliaus (įskaitant žiemai sandėliuojamas šakniavaisines daržoves, kopūstus ir obuolius). Sudaryta pagal Europos Komisijos vaisių ir daržovių kalendorių (agriculture.ec.europa.eu, Baltijos šalių klimato zona) ir įprastus Lietuvos derliaus laikus; metai iš metų gali skirtis 2–3 savaitėmis.",
+ "months": {
+  "braskes": [
+   6,
+   7
+  ],
+  "avietes": [
+   7,
+   8
+  ],
+  "melynes": [
+   7,
+   8
+  ],
+  "serbentai": [
+   7,
+   8
+  ],
+  "vysnios": [
+   7
+  ],
+  "slyvos": [
+   8,
+   9
+  ],
+  "obuoliai": [
+   8,
+   9,
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "kriauses": [
+   8,
+   9,
+   10
+  ],
+  "bruknes": [
+   8,
+   9,
+   10
+  ],
+  "spanguoles": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "agurkai": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "pomidorai": [
+   7,
+   8,
+   9
+  ],
+  "vysniniai-pomidorai": [
+   7,
+   8,
+   9
+  ],
+  "cukinijos": [
+   7,
+   8,
+   9
+  ],
+  "paprikos": [
+   8,
+   9
+  ],
+  "moliugai": [
+   9,
+   10,
+   11,
+   12,
+   1
+  ],
+  "kopustai": [
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "raudonieji-kopustai": [
+   8,
+   9,
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "ziediniai-kopustai": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "brokoliai": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "briuselio-kopustai": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "kopustai-lapiniai": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "burokeliai": [
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "morkos": [
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "bulves": [
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "svogunai": [
+   8,
+   9,
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "cesnakai": [
+   8,
+   9,
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "porai": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "salierai-gumbiniai": [
+   9,
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "pastarnokai": [
+   9,
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "ridikeliai": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "ridikai": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "ropes": [
+   8,
+   9,
+   10,
+   11,
+   12,
+   1,
+   2
+  ],
+  "krienai": [
+   9,
+   10,
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "sparagai": [
+   5,
+   6
+  ],
+  "spinatai": [
+   5,
+   6,
+   9
+  ],
+  "rugstynes": [
+   5,
+   6,
+   7
+  ],
+  "salotos": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "svogunu-laiskai": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "krapai": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "petrazoles": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "zirneliai": [
+   6,
+   7,
+   8
+  ],
+  "sparagines-pupeles": [
+   7,
+   8,
+   9
+  ],
+  "kukuruzai": [
+   8,
+   9
+  ],
+  "miskos-grybai": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "bazilikas": [
+   7,
+   8
+  ],
+  "metos": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "rauginti-kopustai": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ]
+ }
+}

@@ -74,6 +74,53 @@ function check(cond, msg) { if (!cond) fails.push(msg); else console.log('  ok  
   check(await p.locator('.dish[data-id="kugelis"]').count() === 0, 'alergenų filtras „Pienas“ paslepia kugelį');
   check(JSON.parse(await p.evaluate(() => localStorage.getItem('skanaus.allergy'))).includes('pienas'), 'alergenų pasirinkimas išsaugomas');
   await p.click('[data-al="pienas"]'); await p.fill('#q', ''); await p.waitForTimeout(200);
+  // paieška be lietuviškų raidžių, su linksniais ir klaidomis
+  await p.goto(base); await p.waitForTimeout(200);
+  if (await p.locator('#clearP').isVisible()) await p.click('#clearP');
+  const search = async q => { await p.fill('#q', q); await p.waitForTimeout(250); return p.locator('#grid .dish').evaluateAll(a => a.map(x => x.dataset.id)); };
+  check((await search('cepelinu'))[0] === 'cepelinai', 'paieška „cepelinu“ randa cepelinus pirmus');
+  check((await search('saltibarsciai'))[0] === 'saltibarsciai', 'paieška be lietuviškų raidžių („saltibarsciai“)');
+  check((await search('kgelis')).includes('kugelis') && await p.locator('#qhint').isVisible(), 'paieška su rašybos klaida („kgelis“) ir užuomina');
+  const mol = await search('moliugai');
+  check(mol.length > 3 && mol.includes('moliugu-sriuba'), 'paieška pagal ingredientą („moliugai“: ' + mol.length + ')');
+  await search('');
+  // sezonas
+  const sc = p.locator('#season [data-ing]').first();
+  if (await sc.count()) {
+    const k = await sc.getAttribute('data-ing'); await sc.click(); await p.waitForTimeout(150);
+    const ok = await p.evaluate(k => [...document.querySelectorAll('#grid .dish')].every(d => MENU.recipes.find(r => r.id === d.dataset.id).need.some(n => n[0] === k || (n[2] || []).includes(k))), k);
+    check(ok && await p.locator('.pfilter').count() === 1, 'sezoninio produkto mygtukas rodo patiekalus su ' + k);
+    await p.click('[data-clearing]'); await p.waitForTimeout(100);
+  } else check(false, 'sezoninių produktų juosta rodoma');
+  await p.click('#f-season'); await p.waitForTimeout(120);
+  check(await p.locator('#grid .dish').count() > 0, 'filtras „Sezoniniai“ rodo patiekalų'); await p.click('#f-season');
+  // sunaudok pirma
+  for (const k of ['vistienos-krutinele', 'svogunai', 'grietine', 'bulves']) await p.locator('.pc[data-k="' + k + '"]').first().click();
+  await p.waitForTimeout(150);
+  check(await p.locator('#firstBox [data-first="vistienos-krutinele"]').count() === 1, 'greitai gendantis produktas pasiūlomas sunaudoti pirma');
+  await p.click('#firstBox [data-first="vistienos-krutinele"]'); await p.waitForTimeout(150);
+  check(/Sunaudosite/.test(await p.locator('#grid .dish').first().innerText()), 'patiekalai su „sunaudok pirma“ produktu rodomi viršuje');
+  // savaitės planas ir bendras pirkinių sąrašas
+  await p.goto(base + '#planas'); await p.waitForTimeout(200);
+  await p.click('[data-act=plan]'); await p.waitForTimeout(250);
+  const days = await p.locator('.day').count();
+  check(days === 5, 'sudaromas 5 dienų planas (' + days + ')');
+  const ids = await p.locator('.day a.nm').evaluateAll(a => a.map(x => x.getAttribute('href')));
+  check(new Set(ids).size === ids.length, 'plane patiekalai nesikartoja');
+  check(/vist/i.test(ids[0] + ids[1]), 'greitai gendantis produktas (vištiena) sunaudojamas pirmomis dienomis');
+  await p.click('[data-plock="1"]'); const locked = ids[1];
+  await p.click('[data-pswap="0"]'); await p.waitForTimeout(100);
+  const ids2 = await p.locator('.day a.nm').evaluateAll(a => a.map(x => x.getAttribute('href')));
+  check(ids2[0] !== ids[0] && ids2[1] === locked, 'dieną galima pakeisti, užrakinta išlieka');
+  await p.click('[data-act=plan]'); await p.waitForTimeout(150);
+  check((await p.locator('.day a.nm').evaluateAll(a => a.map(x => x.getAttribute('href'))))[1] === locked, 'sudarant iš naujo užrakinta diena nekinta');
+  const before2 = +(await p.locator('#shopCount').innerText());
+  if (await p.locator('[data-act=planshop]').count()) {
+    await p.click('[data-act=planshop]'); await p.waitForTimeout(100);
+    check(+(await p.locator('#shopCount').innerText()) > before2, 'bendras plano pirkinių sąrašas įdedamas į pirkinius');
+  } else check(true, 'planui nieko pirkti nereikia');
+  await p.reload(); await p.waitForTimeout(300);
+  check(await p.locator('.day').count() === 5, 'planas išsaugomas perkrovus puslapį');
   // senos versijos vartotojo duomenys turi išlikti (raktai ir formatas nekeičiami)
   const ctx2 = await b.newContext({ viewport: { width: 1280, height: 900 } });
   const old = await ctx2.newPage(); old.on('pageerror', e => errs.push(e.message));
@@ -101,6 +148,14 @@ function check(cond, msg) { if (!cond) fails.push(msg); else console.log('  ok  
   await m.goto(base); await m.waitForTimeout(300);
   const ov = await m.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
   check(ov <= 0, 'telefono pločiu nėra horizontalaus slinkimo');
+  check(await m.locator('#tabbar').isVisible(), 'telefone rodoma apatinė navigacija');
+  await m.click('#tabbar [data-tab=planas]'); await m.waitForTimeout(200);
+  check(await m.locator('.plan h1').count() === 1, 'apatinė navigacija atidaro savaitės planą');
+  for (const h of ['#planas', '#pirkiniai', '#kugelis']) {
+    await m.goto(base + h); await m.waitForTimeout(200);
+    const o2 = await m.evaluate(() => { const s = document.getElementById('sheet'); return Math.max(document.documentElement.scrollWidth - document.documentElement.clientWidth, s.scrollWidth - s.clientWidth) });
+    check(o2 <= 0, 'telefono pločiu be horizontalaus slinkimo: ' + h);
+  }
   check(errs.length === 0, 'nėra JS klaidų ' + (errs.length ? JSON.stringify(errs) : ''));
   await b.close(); srv.close();
   if (fails.length) { console.error('FAIL:\n' + fails.join('\n')); process.exit(1); }

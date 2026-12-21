@@ -219,6 +219,64 @@ img{display:block}
 .alg-panel p{width:100%;font-size:var(--fs-0);color:var(--muted)}
 .alg-panel .pc[aria-pressed="true"]{background:var(--beet);border-color:var(--beet)}
 .alg-panel .pc[aria-pressed="true"]::before{content:"✕ "}
+.season{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:10px 0 2px}
+.season b{font-size:var(--fs-0);font-weight:700;margin-right:4px}
+.season .pc{background:var(--dill-soft);border-color:transparent;color:var(--dill);font-weight:600}
+.season .pc[aria-pressed="true"]{background:var(--dill);color:var(--paper)}
+.pfilter{display:inline-flex;align-items:center;gap:8px;height:34px;padding:0 6px 0 14px;border-radius:999px;background:var(--dill);color:var(--paper);font-weight:600;font-size:var(--fs-0)}
+.pfilter button{width:28px;height:28px;border-radius:50%;color:inherit;font-size:1.1rem}
+.firstbox{display:grid;gap:6px}
+.firstbox p{font-size:var(--fs-0);color:var(--muted);line-height:1.4}
+.firstbox .chips .pc{border-style:dashed}
+.firstbox .chips .pc[aria-pressed="true"]{background:var(--yolk);border-color:var(--yolk);border-style:solid;color:#fff}
+.firstbox .chips .pc[aria-pressed="true"]::before{content:"⏱ "}
+.notes .first{color:var(--beet);font-weight:600}
+.hint{font-size:var(--fs-0);color:var(--muted);padding:0 0 10px}
+.plan{max-width:980px;padding-block:28px 96px}
+.plan h1{font:400 var(--fs-5)/1 var(--display);margin-bottom:8px}
+.plan>p{color:var(--muted);margin-bottom:16px;max-width:44em}
+.plan-opts{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding:14px 0;border-block:1px solid var(--line);margin-bottom:18px}
+.plan-opts label{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:var(--fs-1)}
+.plan-opts select{height:40px;border-radius:10px;border:1px solid var(--line);background:var(--surface);padding:0 10px;font-size:1rem}
+.plan-opts input[type=checkbox]{width:20px;height:20px;accent-color:var(--dill)}
+.days{display:grid;gap:12px}
+.day{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:10px}
+.day .mini{width:96px;height:72px;border-radius:12px;background:var(--art-bg);border:1px solid var(--line);overflow:hidden;display:block}
+.day .mini svg{width:100%;height:100%;display:block}
+.day small{display:block;font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.day a.nm{font-weight:600;font-size:var(--fs-2);text-decoration:none;display:block;overflow-wrap:anywhere}
+.day .meta2{font-size:var(--fs-0);color:var(--muted);margin-top:2px}
+.day .meta2 .ok{color:var(--dill);font-weight:600}
+.day .meta2 .miss{color:var(--yolk)}
+.day .acts{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px}
+.day .acts button{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--paper);font-size:var(--fs-0);font-weight:600}
+.day .acts button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+@media (min-width:700px){.day{grid-template-columns:120px minmax(0,1fr) auto}.day .mini{width:120px;height:90px}.day .acts{grid-column:auto;flex-direction:column}}
+.agg{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:clamp(16px,2.4vw,24px)}
+.agg h2{font:400 1.7rem/1.1 var(--display);margin-bottom:6px}
+.agg>p{color:var(--muted);font-size:var(--fs-1);margin-bottom:10px}
+.agg li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.agg li:last-child{border-bottom:0}
+.agg li b{font-weight:600}
+.agg li span{font-size:var(--fs-0);color:var(--muted);grid-column:1/-1}
+.agg li em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;color:var(--beet)}
+.tabbar{display:none}
+@media (max-width:640px){
+  .bar .pill-btn{display:none}
+  .tabbar{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:120;background:color-mix(in srgb,var(--surface) 96%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:4px max(4px,env(safe-area-inset-right,0px)) calc(4px + env(safe-area-inset-bottom,0px)) max(4px,env(safe-area-inset-left,0px))}
+  .tabbar a,.tabbar button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:52px;text-decoration:none;font-size:.6875rem;font-weight:600;color:var(--muted);border-radius:12px;position:relative}
+  .tabbar .i{font-size:1.25rem;line-height:1}
+  .tabbar [aria-current="page"],.tabbar [aria-pressed="true"]{color:var(--beet)}
+  .tabbar b{position:absolute;top:4px;left:calc(50% + 6px);min-width:18px;height:18px;padding:0 5px;border-radius:999px;background:var(--beet);color:#fff;font-size:.6875rem;line-height:18px;text-align:center}
+  .tabbar b:empty{display:none}
+  body{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
+  .sheet{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
+  .jump{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
+  .toast{bottom:calc(80px + env(safe-area-inset-bottom,0px))}
+  .timerbar{bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+  .pc{height:40px}
+  .chip{height:42px}
+}
 .status{display:flex;gap:10px;align-items:flex-start;margin-top:16px;padding:10px 14px;border-radius:14px;font-size:var(--fs-1);line-height:1.45;max-width:40em;border:1px solid var(--line)}
 .status b{font-weight:700}
 .status .ico{flex:none;font-weight:700}
@@ -295,6 +353,7 @@ img{display:block}
       <span class="vh">Ieškoti patiekalo</span>
       <input id="q" type="search" placeholder="Ieškoti patiekalo pagal pavadinimą" autocomplete="off" enterkeyhint="search">
     </label>
+    <a class="pill-btn" href="#planas" id="planBtn" style="text-decoration:none"><span aria-hidden="true">📅</span><span class="lbl">Savaitės planas</span></a>
     <a class="pill-btn" href="#pirkiniai" id="shopBtn" style="text-decoration:none"><span aria-hidden="true">🛒</span><span class="lbl">Pirkiniai</span><b id="shopCount">0</b></a>
     <button class="pill-btn" id="favToggle" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="lbl">Mėgstami</span><b id="favCount">0</b></button>
   </div>
@@ -314,6 +373,7 @@ img{display:block}
       <div class="f-head">
         <div class="f-title"><h2 id="f-h">Mano šaldytuvas</h2><button class="link" type="button" id="clearP" hidden>Išvalyti</button></div>
         <div class="mine" id="mine" aria-live="polite"></div>
+        <div class="firstbox" id="firstBox" hidden></div>
         <label class="psearch"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="vh">Ieškoti produkto</span><input id="pq" type="search" placeholder="Rasti produktą, pvz. grietinė" autocomplete="off"></label>
         <label class="staple"><input type="checkbox" id="staples" checked><span><b>Turiu bazines atsargas</b> – <span id="stapleList"></span></span></label>
       </div>
@@ -323,12 +383,14 @@ img{display:block}
     </aside>
 
     <section class="results" aria-labelledby="res-h">
-      <div class="r-head"><h2 id="res-h"></h2><p id="res-sub"></p></div>
+      <div class="r-head"><h2 id="res-h"></h2><p id="res-sub"></p><span id="pfilter"></span></div>
+      <div class="season" id="season" role="group" aria-label="Sezoniniai produktai"></div>
       <div class="tools" role="group" aria-label="Filtrai">
         <button class="chip" type="button" id="f-full" aria-pressed="false">Netrūksta nieko</button>
         <button class="chip" type="button" id="f-fast" aria-pressed="false">Iki 30 min</button>
         <button class="chip" type="button" id="f-veg" aria-pressed="false">Vegetariški</button>
         <button class="chip" type="button" id="f-easy" aria-pressed="false">Lengvi</button>
+        <button class="chip" type="button" id="f-season" aria-pressed="false">Sezoniniai</button>
         <button class="chip" type="button" id="f-src" aria-pressed="false">Tik sulyginti su šaltiniais</button>
         <button class="chip" type="button" id="f-alg" aria-expanded="false" aria-controls="algPanel">Be alergenų<b id="algN"></b></button>
         <span class="sp"></span>
@@ -336,6 +398,7 @@ img{display:block}
         <label><span class="vh">Skyrius</span><select id="cat"></select></label>
         <div class="alg-panel" id="algPanel" role="group" aria-label="Slėpti patiekalus su alergenais" hidden></div>
       </div>
+      <p class="hint" id="qhint" hidden></p>
       <div class="grid" id="grid"></div>
       <div class="more"><button class="btn" type="button" id="more" hidden>Rodyti daugiau</button></div>
       <div class="empty" id="empty" hidden></div>
@@ -350,6 +413,13 @@ img{display:block}
   </div>
 </footer>
 
+<nav class="tabbar" id="tabbar" aria-label="Pagrindinis meniu">
+  <a href="#top" data-tab="top"><span class="i" aria-hidden="true">🍽</span>Patiekalai</a>
+  <a href="#f-h" data-tab="fridge"><span class="i" aria-hidden="true">🧊</span>Šaldytuvas</a>
+  <a href="#planas" data-tab="planas"><span class="i" aria-hidden="true">📅</span>Planas</a>
+  <a href="#pirkiniai" data-tab="pirkiniai"><span class="i" aria-hidden="true">🛒</span>Pirkiniai<b id="shopCount2"></b></a>
+  <button type="button" id="favTab" aria-pressed="false"><span class="i" aria-hidden="true">♥</span>Mėgstami<b id="favCount2"></b></button>
+</nav>
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="r-title" hidden></div>
 <div class="toast" id="toast" role="status" hidden></div>
 
@@ -391,13 +461,15 @@ var store = {
 var favs = new Set(store.get("fav",[]).filter(function(i){return byId.has(i)}));
 /* first visit opens with a typical fridge as an example; after that the viewer's own list is kept */
 var sel = new Set((store.get("fridge",null) || ["kiausiniai","bulves","svogunai","morkos","grietine","sviestas","pienas","kietasis-suris"]).filter(function(k){return prod.has(k)}));
-var state = {q:"",pq:"",staples:store.get("staples",true),full:false,fast:false,veg:false,easy:false,src:false,fav:false,cat:"",sort:"",shown:PAGE};
+var state = {q:"",pq:"",ing:"",staples:store.get("staples",true),full:false,fast:false,veg:false,easy:false,src:false,season:false,fav:false,cat:"",sort:"",shown:PAGE};
 var shop = (store.get("shop",[])||[]).filter(function(x){return x&&x.t});
+var first = new Set((store.get("first",[])||[]).filter(function(k){return prod.has(k)}));
+var plan = store.get("plan",null); if(!plan||!Array.isArray(plan.items)) plan=null;
 var allergy = new Set((store.get("allergy",[])||[]).filter(function(c){return M.allergens&&M.allergens[c]}));
 /* ---------- sync with the viewer's Claude account (falls back to this browser) ---------- */
 var sync = (function(){
   var ref=null, timer=null, writing=false, again=false, ready=false;
-  function payload(){ return {fridge:Array.from(sel), fav:Array.from(favs), shop:shop, staples:state.staples, allergy:Array.from(allergy), v:1} }
+  function payload(){ return {fridge:Array.from(sel), fav:Array.from(favs), shop:shop, staples:state.staples, allergy:Array.from(allergy), first:Array.from(first), plan:plan, v:1} }
   function status(on,txt){ var el=$("sync"); if(!el) return; el.classList.toggle("on",on); el.lastElementChild.textContent=txt }
   function write(){ if(!ref) return; if(writing){ again=true; return } writing=true;
     ref.set(payload()).then(function(){ status(true,"Išsaugota jūsų paskyroje – matysite ir kitame įrenginyje") })
@@ -408,9 +480,11 @@ var sync = (function(){
     if(Array.isArray(d.fridge)){ sel.clear(); d.fridge.forEach(function(k){ if(prod.has(k)) sel.add(k) }); store.set("fridge",Array.from(sel)) }
     if(Array.isArray(d.fav)){ favs.clear(); d.fav.forEach(function(k){ if(byId.has(k)) favs.add(k) }); store.set("fav",Array.from(favs)) }
     if(Array.isArray(d.shop)){ shop=d.shop.filter(function(x){return x&&typeof x.t==="string"}).map(function(x){return {k:String(x.k||""),t:String(x.t).slice(0,120),from:String(x.from||"").slice(0,80),done:!!x.done}}); store.set("shop",shop) }
+    if(Array.isArray(d.first)){ first.clear(); d.first.forEach(function(k){ if(prod.has(k)) first.add(k) }); store.set("first",Array.from(first)) }
+    if(d.plan&&Array.isArray(d.plan.items)){ plan=cleanPlan(d.plan); store.set("plan",plan); if(openId==="planas") sheet.innerHTML=renderPlan() }
     if(Array.isArray(d.allergy)){ allergy.clear(); d.allergy.forEach(function(c){ if(M.allergens&&M.allergens[c]) allergy.add(c) }); store.set("allergy",Array.from(allergy)); renderAlg() }
     if(typeof d.staples==="boolean"){ state.staples=d.staples; $("staples").checked=d.staples; store.set("staples",d.staples) }
-    renderPanel(); renderMine(); apply(); updShop(); if(openId==="pirkiniai") sheet.innerHTML=renderShop() }
+    renderFirst(); renderPanel(); renderMine(); apply(); updShop(); if(openId==="pirkiniai") sheet.innerHTML=renderShop() }
   function start(){
     if(!window.claude||!window.claude.use) return;
     Promise.all([window.claude.use("db"),window.claude.use("user")]).then(function(x){
@@ -428,8 +502,38 @@ var sync = (function(){
   }
   return {save:save,start:start};
 })();
-var _set=store.set; store.set=function(k,v){ _set(k,v); if(k==="fridge"||k==="fav"||k==="staples"||k==="shop"||k==="allergy") sync.save() };
-R.forEach(function(r){ r._s = fold(r.name+" "+(r.en||"")+" "+r.origin) });
+var _set=store.set; store.set=function(k,v){ _set(k,v); if(k==="fridge"||k==="fav"||k==="staples"||k==="shop"||k==="allergy"||k==="first"||k==="plan") sync.save() };
+/* ---------- paieška: be lietuviškų raidžių, su linksniais ir rašybos klaidomis ---------- */
+var CATL = new Map(CATS.map(function(c){return [c.key,c.label]}));
+var TOK = /[^a-z0-9]+/, VOCAB = new Set();
+function toks(x){ return fold(x).split(TOK).filter(function(w){return w.length>1}) }
+R.forEach(function(r){
+  r._s = fold(r.name+" "+(r.en||"")+" "+r.origin);
+  r._n = toks(r.name+" "+(r.en||""));
+  r._t = toks(r.origin+" "+(CATL.get(r.cat)||"")+" "+r.need.map(function(n){return pn(n[0])}).join(" "));
+  r._n.concat(r._t).forEach(function(w){ VOCAB.add(w) });
+});
+/* žodžio kamienas paieškai: cepelinų / cepelinai / cepelinus -> „cepelin“ */
+function qStem(w){ return w.length>=5 ? w.slice(0,Math.max(4,w.length-2)) : w }
+function hasPrefix(list,st){ for(var i=0;i<list.length;i++) if(list[i].indexOf(st)===0) return true; return false }
+function edit1(a,b){ /* ar atstumas tarp žodžių <= 1 (įskaitant sukeistas raides) */
+  if(a===b) return true; var la=a.length, lb=b.length; if(Math.abs(la-lb)>1) return false;
+  var i=0; while(i<la&&i<lb&&a[i]===b[i]) i++;
+  if(la===lb) return a.slice(i+1)===b.slice(i+1) || (a[i]===b[i+1]&&a[i+1]===b[i]&&a.slice(i+2)===b.slice(i+2));
+  return la>lb ? a.slice(i+1)===b.slice(i) : a.slice(i)===b.slice(i+1) }
+var fixCache = new Map();
+function fixWord(w){ /* jei žodžio niekur nėra, ieškoma panašaus (viena raidė skiriasi) */
+  var st=qStem(w); if(w.length<4) return w;
+  for(var v of VOCAB) if(v.indexOf(st)===0) return w;
+  if(fixCache.has(w)) return fixCache.get(w);
+  var best=null; VOCAB.forEach(function(v){ if(best) return; var vs=v.slice(0,st.length); if(v.length>=4 && (edit1(st,vs)||edit1(w,v)||edit1(st,v.slice(0,st.length+1)))) best=v });
+  fixCache.set(w,best||w); return best||w }
+var lastFix = [];
+function qWords(q){ var ws=fold(q.trim()).split(TOK).filter(Boolean); lastFix=[];
+  return ws.map(function(w){ var f=fixWord(w); if(f!==w) lastFix.push([w,f]); return f }) }
+function qScore(r,ws){ var sc=0; for(var i=0;i<ws.length;i++){ var st=qStem(ws[i]);
+    if(hasPrefix(r._n,st)) sc+=3; else if(hasPrefix(r._t,st)) sc+=1; else return 0 }
+  if(r._s.indexOf(ws.join(" "))===0) sc+=4; return sc }
 
 /* ---------- product panel ---------- */
 var STAPLES = P.filter(function(p){return p.s});
@@ -453,10 +557,11 @@ function renderMine(){
   if(ks.length && store.get("fridge",null)===null) $("mine").insertAdjacentHTML("beforeend",'<p class="none" style="width:100%">Tai pavyzdys. Pakeiskite jį savo produktais – sąrašas bus įsimintas.</p>');
 }
 function toggleP(k){ sel.has(k)?sel.delete(k):sel.add(k); store.set("fridge",Array.from(sel)); state.shown=PAGE;
+  if(!sel.has(k)&&first.has(k)){ first.delete(k); store.set("first",Array.from(first)) } renderFirst();
   document.querySelectorAll('.pc[data-k="'+k+'"]').forEach(function(b){b.setAttribute("aria-pressed",sel.has(k))}); renderMine(); apply() }
 $("plist").addEventListener("click",function(e){ var b=e.target.closest(".pc"); if(b) toggleP(b.dataset.k) });
 $("mine").addEventListener("click",function(e){ var b=e.target.closest(".tag"); if(b) toggleP(b.dataset.k) });
-$("clearP").onclick=function(){ sel.clear(); store.set("fridge",[]); renderPanel(); renderMine(); apply() };
+$("clearP").onclick=function(){ sel.clear(); store.set("fridge",[]); first.clear(); store.set("first",[]); renderFirst(); renderPanel(); renderMine(); apply() };
 $("pq").addEventListener("input",function(e){ state.pq=e.target.value; renderPanel() });
 $("staples").checked=state.staples;
 $("staples").onchange=function(e){ state.staples=e.target.checked; store.set("staples",state.staples); apply() };
@@ -465,18 +570,18 @@ $("staples").onchange=function(e){ state.staples=e.target.checked; store.set("st
 function isStaple(k){ var p=prod.get(k); return !!(p&&p.s) }
 function owned(k){ return sel.has(k) || (state.staples && isStaple(k)) }
 function evaluate(r){
-  var have=0, total=0, miss=[], subs=[], used=[];
+  var have=0, total=0, miss=[], subs=[], fu=[];
   for(var i=0;i<r.need.length;i++){
     var n=r.need[i], k=n[0], core=n[1], alts=n[2]||[];
     var st=isStaple(k);
     if(!st) total++;
-    if(owned(k)){ if(sel.has(k)&&!st){have++} continue }
+    if(owned(k)){ if(sel.has(k)&&!st){have++} if(first.has(k)) fu.push(k); continue }
     var a=null; for(var j=0;j<alts.length;j++){ if(owned(alts[j])){a=alts[j];break} }
-    if(a){ subs.push([k,a]); if(!st) have++; continue }
+    if(a){ subs.push([k,a]); if(!st) have++; if(first.has(a)) fu.push(a); continue }
     if(core) return null;
     miss.push(k);
   }
-  return {have:have,total:total,miss:miss,subs:subs};
+  return {have:have,total:total,miss:miss,subs:subs,fu:fu};
 }
 function active(){ return sel.size>0 }
 function hasAllergy(r){ for(var i=0;i<r.al.length;i++) if(allergy.has(r.al[i])) return true; for(var j=0;j<r.alm.length;j++) if(allergy.has(r.alm[j])) return true; return false }
@@ -484,7 +589,7 @@ function renderAlg(){ var codes=Object.keys(M.allergens||{});
   $("algPanel").innerHTML='<p>Slėpti patiekalus, kuriuose yra arba gali būti:</p>'+codes.map(function(c){ return '<button type="button" class="pc" data-al="'+c+'" aria-pressed="'+allergy.has(c)+'" title="'+esc(M.allergens[c].d)+'">'+esc(M.allergens[c].n)+'</button>' }).join("")+'<p>Alergenai nustatyti pagal ingredientų sąrašą – pirktų produktų etiketes tikrinkite patys.</p>';
   $("algN").textContent=allergy.size?" ("+allergy.size+")":""; $("f-alg").setAttribute("aria-pressed",allergy.size>0) }
 function filtered(){
-  var out=[], q=fold(state.q.trim()), words=q?q.split(/\s+/):[];
+  var out=[], words=state.q.trim()?qWords(state.q):[], mon=new Date().getMonth()+1;
   for(var i=0;i<R.length;i++){
     var r=R[i];
     if(state.cat && r.cat!==state.cat) continue;
@@ -494,17 +599,22 @@ function filtered(){
     if(state.src && r.src.length<2) continue;
     if(allergy.size && hasAllergy(r)) continue;
     if(state.fav && !favs.has(r.id)) continue;
-    var ok=true; for(var w=0;w<words.length;w++) if(r._s.indexOf(words[w])<0){ok=false;break} if(!ok) continue;
+    if(state.ing && !r.need.some(function(n){ return n[0]===state.ing||(n[2]||[]).indexOf(state.ing)>=0 })) continue;
+    if(state.season && !isSeasonal(r,mon)) continue;
+    var qs=0; if(words.length){ qs=qScore(r,words); if(!qs) continue }
     var ev=null;
     if(active()){ ev=evaluate(r); if(!ev||ev.have<2) continue; if(state.full&&ev.miss.length) continue }
-    out.push({r:r,ev:ev});
+    out.push({r:r,ev:ev,qs:qs});
   }
   if(state.sort==="fast") out.sort(function(a,b){ return a.r.total-b.r.total });
   else if(state.sort==="easy") out.sort(function(a,b){ return (a.r.level-b.r.level)||(a.r.total-b.r.total) });
   else if(state.sort==="az") out.sort(function(a,b){ return a.r.name.localeCompare(b.r.name,"lt") });
-  else if(active()) out.sort(function(a,b){ var A=a.ev,B=b.ev; return (A.miss.length-B.miss.length) || (B.have/B.total - A.have/A.total) || (B.have-A.have) || (A.subs.length-B.subs.length) || a.r.total-b.r.total });
+  else if(active()) out.sort(function(a,b){ var A=a.ev,B=b.ev; return (first.size?(B.fu.length-A.fu.length):0) || (A.miss.length-B.miss.length) || (B.have/B.total - A.have/A.total) || (B.have-A.have) || (A.subs.length-B.subs.length) || a.r.total-b.r.total });
+  else if(words.length) out.sort(function(a,b){ return b.qs-a.qs });
   return out;
 }
+function isSeasonal(r,mon){ var S=M.season||{}, n=0, core=false;
+  r.need.forEach(function(x){ var m=S[x[0]]; if(m&&m.indexOf(mon)>=0){ n++; if(x[1]) core=true } }); return core||n>=2 }
 function card(x){
   var r=x.r, ev=x.ev, c=catOf.get(r.cat);
   var notes="", badge="";
@@ -512,6 +622,7 @@ function card(x){
     badge = ev.miss.length? '' : '<span class="ok">Turite viską</span>';
     notes = '<div class="bar-m" title="Turite '+ev.have+' iš '+ev.total+' produktų"><i style="width:'+Math.round(ev.have/ev.total*100)+'%"></i></div><div class="notes">'
       +(ev.miss.length?'<span class="miss">Trūksta (nebūtina): <b>'+ev.miss.slice(0,4).map(pl).map(esc).join(", ")+(ev.miss.length>4?" ir kt.":"")+'</b></span>':'')
+      +(ev.fu&&ev.fu.length?'<span class="first">⏱ Sunaudosite: <b>'+ev.fu.map(pl).map(esc).join(", ")+'</b></span>':'')
       +(ev.subs.length?'<span class="sub">'+ev.subs.slice(0,2).map(function(s){return esc(pl(s[0]))+' → '+esc(pl(s[1]))}).join(" · ")+'</span>':'')
       +'</div>';
   }
@@ -530,12 +641,15 @@ function apply(){
   if(active()){
     var full=list.filter(function(x){return !x.ev.miss.length}).length;
     head.innerHTML = n? 'Galite pagaminti <b>'+nDish(n)+'</b>' : 'Kol kas nėra ką pagaminti';
-    sub.textContent = n? ('Iš jų '+full+' – visiškai be trūkstamų produktų. Pirmiausia rodomi tie, kuriems trūksta mažiausiai.') : '';
+    sub.textContent = n? ('Iš jų '+full+' – visiškai be trūkstamų produktų. '+(first.size?'Pirmiausia rodomi tie, kuriems sunaudosite greitai gendančius produktus.':'Pirmiausia rodomi tie, kuriems trūksta mažiausiai.')) : '';
   } else {
     head.innerHTML = 'Visas meniu: <b>'+nDish(n)+'</b>';
     sub.textContent = 'Pažymėkite produktus kairėje, ir sąrašas susiaurės iki to, ką galite pagaminti.';
   }
   $("jump").textContent = "Rodyti "+nDish(n)+" ↓";
+  $("pfilter").innerHTML = state.ing ? '<span class="pfilter">Su produktu: '+esc(pn(state.ing))+'<button type="button" data-clearing aria-label="Rodyti visus patiekalus">×</button></span>' : "";
+  var qh=$("qhint"); qh.hidden=!(state.q.trim()&&lastFix.length); if(!qh.hidden) qh.textContent="Ieškoma pagal panašų žodį: "+lastFix.map(function(f){return "„"+f[0]+"“ → „"+f[1]+"“"}).join(", ");
+  renderSeason();
   $("grid").innerHTML = list.slice(0,state.shown).map(card).join("");
   $("more").hidden = n<=state.shown;
   $("more").textContent = "Rodyti daugiau ("+(n-state.shown)+")";
@@ -546,15 +660,16 @@ function apply(){
     else if(active()) em.innerHTML='<h3>Su šiais produktais nieko nerandame</h3><p>Pridėkite dar kelis produktus arba išjunkite filtrus. Dažniausiai padeda kiaušiniai, svogūnai, bulvės ar grietinė.</p><div class="starter">'+["kiausiniai","svogunai","bulves","grietine","sviestas","pienas"].filter(function(k){return prod.has(k)&&!sel.has(k)}).map(function(k){return '<button type="button" class="pc" data-k="'+k+'" aria-pressed="false">'+esc(pn(k))+'</button>'}).join("")+'</div>';
     else em.innerHTML='<h3>Nieko neradome</h3><p>Pabandykite kitą žodį arba išjunkite filtrus.</p>';
   } else em.hidden=true;
-  [["f-full","full"],["f-fast","fast"],["f-veg","veg"],["f-easy","easy"],["f-src","src"]].forEach(function(p){ $(p[0]).setAttribute("aria-pressed",state[p[1]]) });
+  [["f-full","full"],["f-fast","fast"],["f-veg","veg"],["f-easy","easy"],["f-src","src"],["f-season","season"]].forEach(function(p){ $(p[0]).setAttribute("aria-pressed",state[p[1]]) });
   $("f-full").hidden = !active();
   $("favToggle").setAttribute("aria-pressed",state.fav); $("favCount").textContent=favs.size;
+  $("favTab").setAttribute("aria-pressed",state.fav); $("favCount2").textContent=favs.size||"";
 }
 $("empty").addEventListener("click",function(e){ var b=e.target.closest(".pc"); if(b){ toggleP(b.dataset.k); renderPanel() } });
 $("cat").innerHTML='<option value="">Visi skyriai</option>'+CATS.map(function(c){return '<option value="'+c.key+'">'+esc(c.label)+'</option>'}).join("");
 $("sort").onchange=function(e){ state.sort=e.target.value; state.shown=PAGE; apply() };
 $("cat").onchange=function(e){ state.cat=e.target.value; state.shown=PAGE; apply() };
-[["f-full","full"],["f-fast","fast"],["f-veg","veg"],["f-easy","easy"],["f-src","src"]].forEach(function(p){ $(p[0]).onclick=function(){ state[p[1]]=!state[p[1]]; state.shown=PAGE; apply() } });
+[["f-full","full"],["f-fast","fast"],["f-veg","veg"],["f-easy","easy"],["f-src","src"],["f-season","season"]].forEach(function(p){ $(p[0]).onclick=function(){ state[p[1]]=!state[p[1]]; state.shown=PAGE; apply() } });
 $("f-alg").onclick=function(){ var p=$("algPanel"), open=p.hidden; p.hidden=!open; this.setAttribute("aria-expanded",open) };
 $("algPanel").addEventListener("click",function(e){ var b=e.target.closest("[data-al]"); if(!b) return; var c=b.dataset.al; allergy.has(c)?allergy.delete(c):allergy.add(c); store.set("allergy",Array.from(allergy)); renderAlg(); state.shown=PAGE; apply() });
 $("more").onclick=function(){ state.shown+=PAGE; apply() };
@@ -565,8 +680,22 @@ $("grid").addEventListener("click",function(e){ var b=e.target.closest(".fav"); 
 document.addEventListener("error",function(e){ var t=e.target; if(t.tagName==="IMG"&&!t.dataset.bad){ t.dataset.bad=1; t.style.visibility="hidden" } },true);
 var tt; function toast(msg){ var t=$("toast"); t.textContent=msg; t.hidden=false; clearTimeout(tt); tt=setTimeout(function(){t.hidden=true},1800) }
 
+/* ---------- sezonas ir „sunaudok pirma“ ---------- */
+function renderSeason(){ var mon=new Date().getMonth()+1, S=M.season||{};
+  var ks=Object.keys(S).filter(function(k){ return S[k].indexOf(mon)>=0 && useCount[k] });
+  ks.sort(function(a,b){ return useCount[b]-useCount[a] });
+  $("f-season").textContent="Sezoniniai ("+MONTHS[mon-1].replace(/io$/,"is").replace(/ės$/,"ė")+")";
+  $("season").innerHTML = ks.length ? '<b>Dabar Lietuvoje sezonas:</b>'+ks.slice(0,10).map(function(k){ return '<button type="button" class="pc" data-ing="'+k+'" aria-pressed="'+(state.ing===k)+'">'+esc(pn(k))+'</button>' }).join("") : "" }
+$("season").addEventListener("click",function(e){ var b=e.target.closest("[data-ing]"); if(!b) return; state.ing = state.ing===b.dataset.ing ? "" : b.dataset.ing; state.shown=PAGE; apply() });
+$("pfilter").addEventListener("click",function(e){ if(e.target.closest("[data-clearing]")){ state.ing=""; apply() } });
+var SHELF = M.shelf||{};
+function renderFirst(){ var ks=Array.from(sel).filter(function(k){ return SHELF[k]&&SHELF[k]<=5 }).sort(function(a,b){ return SHELF[a]-SHELF[b] });
+  var box=$("firstBox"); box.hidden=!ks.length; if(!ks.length) return;
+  box.innerHTML='<p><b>Greitai genda.</b> Pažymėkite, ką reikia sunaudoti pirma – tokie patiekalai bus rodomi viršuje ir pirmomis plano dienomis.</p><div class="chips">'
+   +ks.map(function(k){ return '<button type="button" class="pc" data-first="'+k+'" aria-pressed="'+first.has(k)+'" title="Paprastai išsilaiko apie '+SHELF[k]+' d.">'+esc(pn(k))+' · ~'+SHELF[k]+' d.</button>' }).join("")+'</div>' }
+$("firstBox").addEventListener("click",function(e){ var b=e.target.closest("[data-first]"); if(!b) return; var k=b.dataset.first; first.has(k)?first.delete(k):first.add(k); store.set("first",Array.from(first)); renderFirst(); state.shown=PAGE; apply() });
 /* ---------- shopping list ---------- */
-function updShop(){ $("shopCount").textContent=shop.filter(function(x){return !x.done}).length }
+function updShop(){ var n=shop.filter(function(x){return !x.done}).length; $("shopCount").textContent=n; $("shopCount2").textContent=n||"" }
 function missingFor(r){ var out=[]; r.need.forEach(function(n){ var k=n[0], alts=n[2]||[]; if(owned(k)) return; for(var j=0;j<alts.length;j++) if(owned(alts[j])) return; out.push(k) }); return out }
 function addToShop(keys,from){ var added=0; keys.forEach(function(k){ if(shop.some(function(x){return x.k===k&&!x.done})) return; shop.push({k:k,t:pn(k),from:from,done:false}); added++ }); store.set("shop",shop); updShop(); return added }
 function renderShop(){
@@ -616,6 +745,100 @@ function paintCook(){ var el=$("cook"); if(!el||!cook) return; var r=cook.r, i=c
 function closeCook(){ var el=$("cook"); if(el) el.remove(); cook=null; if(wake){ try{wake.release()}catch(e){} wake=null } }
 document.addEventListener("keydown",function(e){ if(!cook) return; if(e.key==="ArrowRight"){ if(cook.i<cook.r.steps.length-1){cook.i++;paintCook()} } else if(e.key==="ArrowLeft"&&cook.i>0){cook.i--;paintCook()} else if(e.key==="Escape"){ e.stopPropagation(); closeCook() } },true);
 
+/* ---------- savaitės planas ---------- */
+/* Planas sudaromas iš to, kas yra šaldytuve: pirmiausia patiekalai be trūkstamų pagrindinių produktų,
+   greitai gendantys produktai sunaudojami pirmomis dienomis, ta pati mėsa / žuvis nekartojama,
+   o pirkiniai, reikalingi keliems patiekalams, vertinami labiau (mažiau skirtingų pirkinių). */
+var MAINCATS = {mesa:1,paukstiena:1,zuvis:1,makaronai:1,vegetariski:1,sriubos:1};
+var PROTEIN_GROUPS = {"Mėsa":1,"Paukštiena":1,"Žuvis ir jūros gėrybės":1};
+var WEEKDAYS = ["Sekmadienis","Pirmadienis","Antradienis","Trečiadienis","Ketvirtadienis","Penktadienis","Šeštadienis"];
+function localISO(d){ return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0") }
+function cleanPlan(p){ var o={n:Math.max(3,Math.min(7,+p.n||5)),veg:!!p.veg,fast:!!p.fast,start:/^\d{4}-\d{2}-\d{2}$/.test(p.start||"")?p.start:localISO(new Date()),
+    items:(p.items||[]).filter(function(x){return x&&byId.has(x.id)}).slice(0,7).map(function(x){ return {id:x.id,lock:!!x.lock,no:(Array.isArray(x.no)?x.no:[]).filter(function(i){return byId.has(i)}).slice(-20)} })};
+  return o }
+if(plan) plan=cleanPlan(plan);
+function hashStr(t){ var h=2166136261; for(var i=0;i<t.length;i++){ h^=t.charCodeAt(i); h=Math.imul(h,16777619) } return (h>>>0)/4294967296 }
+function proteinOf(r){ for(var i=0;i<r.need.length;i++){ var n=r.need[i], p=prod.get(n[0]); if(n[1]&&p&&(PROTEIN_GROUPS[p.c]||n[0]==="tofu")) return n[0] }
+  for(var j=0;j<r.need.length;j++) if(r.need[j][1]&&!isStaple(r.need[j][0])) return r.need[j][0]; return "" } /* pagrindinis produktas: mėsa / žuvis, kitaip pirmas būtinas */
+function planEval(r,avail){ /* kaip evaluate(), bet su „sunaudotais“ produktais ir leidžiant trūkti pagrindiniams */
+  var have=0,total=0,coreMiss=[],miss=[],fu=[],fr=0;
+  r.need.forEach(function(n){ var k=n[0],core=n[1],alts=n[2]||[],st=isStaple(k); if(!st) total++;
+    var ok=function(x){ return avail.has(x)||(state.staples&&isStaple(x)) };
+    var use=function(x){ if(!st) have++; if(first.has(x)) fu.push(x); else if(SHELF[x]&&SHELF[x]<=2&&avail.has(x)) fr++ };
+    if(ok(k)){ use(k); return }
+    for(var j=0;j<alts.length;j++) if(ok(alts[j])){ use(alts[j]); return }
+    (core?coreMiss:miss).push(k) });
+  return {have:have,total:total,coreMiss:coreMiss,miss:miss,fu:fu,fr:fr} }
+function planCands(o){ return R.filter(function(r){ return MAINCATS[r.cat] && r.total<=(o.fast?45:180) && (!o.veg||r.veg) && !(allergy.size&&hasAllergy(r)) }) }
+function planPick(o,chosen,avail,day,exclude,seed){
+  var cands=planCands(o), best=null, bestS=-1e9, buy={}, prots={}, cats={};
+  chosen.forEach(function(r){ planEval(r,avail).coreMiss.forEach(function(k){buy[k]=1}); prots[proteinOf(r)]=1; cats[r.cat]=(cats[r.cat]||0)+1 });
+  for(var i=0;i<cands.length;i++){ var r=cands[i]; if(exclude[r.id]) continue;
+    var e=planEval(r,avail); if(e.coreMiss.length>1||e.have<1) continue;
+    var sc = 10*e.have/Math.max(1,e.total) + 3*e.have - 9*e.coreMiss.length - 1.5*e.miss.length
+      + (e.fu.length*6+e.fr*3)*(1.6-day/Math.max(1,o.n))
+      + e.coreMiss.filter(function(k){return buy[k]}).length*4
+      - (prots[proteinOf(r)]&&proteinOf(r)?10:0) - (cats[r.cat]||0)*2.5
+      + (r.src.length>=2?0.8:0) + hashStr(seed+":"+r.id)*3;
+    if(sc>bestS){ bestS=sc; best=r } }
+  return best }
+function consume(r,avail){ r.need.forEach(function(n){ var p=prod.get(n[0]); if(n[1]&&p&&(PROTEIN_GROUPS[p.c]||SHELF[n[0]]&&SHELF[n[0]]<=3)) avail.delete(n[0]) }) }
+function buildPlan(o,keep){ /* keep: [{id,lock,no}] – užrakintos dienos paliekamos */
+  var seed=String(Date.now()), avail=new Set(sel), chosen=[], items=[], exclude={};
+  (keep||[]).forEach(function(x){ if(x&&x.lock) exclude[x.id]=1 });
+  for(var d=0;d<o.n;d++){ var k=keep&&keep[d], r;
+    if(k&&k.lock&&byId.has(k.id)) r=byId.get(k.id);
+    else { var ex=Object.assign({},exclude); chosen.forEach(function(c){ex[c.id]=1}); (k&&k.no||[]).forEach(function(i){ex[i]=1}); r=planPick(o,chosen,avail,d,ex,seed) }
+    if(!r) break; chosen.push(r); consume(r,avail); items.push({id:r.id,lock:!!(k&&k.lock&&k.id===r.id),no:k&&k.no||[]}) }
+  return {n:o.n,veg:o.veg,fast:o.fast,start:localISO(new Date()),items:items} }
+function swapDay(i){ var it=plan.items[i]; if(!it) return; it.no=(it.no||[]).concat([it.id]).slice(-20);
+  var avail=new Set(sel), chosen=[]; plan.items.forEach(function(x,j){ if(j<i){ var r=byId.get(x.id); chosen.push(r); consume(r,avail) } });
+  var ex={}; plan.items.forEach(function(x){ex[x.id]=1}); it.no.forEach(function(id){ex[id]=1});
+  var others=plan.items.filter(function(x,j){return j!==i}).map(function(x){return byId.get(x.id)});
+  var r=planPick(plan,chosen.concat(others.filter(function(o){return chosen.indexOf(o)<0})),avail,i,ex,String(Date.now()));
+  if(r){ it.id=r.id; it.lock=false } else toast("Daugiau tinkamų patiekalų nerasta") }
+/* kiekiai pirkinių sąrašui: ingrediento eilutė, kurioje minimas produktas */
+var QTY=/^\s*(\d+(?:[.,]\d+)?)(?:\s*[–-]\s*\d+(?:[.,]\d+)?)?\s*(kg|g|ml|l)\b/i;
+function prodWords(k){ return toks(pn(k).replace(/\(.*?\)/g," ").replace(/\//g," ")).filter(function(w){return w.length>=4&&!/^(augalinis|baltasis|rukyta|maltos|konservuoti|kietasis|natural|zalieji|raudonieji|juodasis|pieninis|kitas|kita|visa|dalimis|troskinimui)/.test(w)}) }
+function qtyLines(r,k){ var ws=prodWords(k).map(qStem), out=[];
+  r.ing.forEach(function(g){ g.i.forEach(function(line){ var f=fold(line.split("(")[0]); if(ws.some(function(w){ return f.split(TOK).some(function(t){return t.indexOf(w)===0}) })) out.push(line) }) });
+  return out.slice(0,2) }
+function sumQty(lines){ var tot=0, dim=""; for(var i=0;i<lines.length;i++){ var m=QTY.exec(lines[i]); if(!m) return ""; var v=parseFloat(m[1].replace(",",".")), u=m[2].toLowerCase(),
+    d=(u==="g"||u==="kg")?"g":"ml"; if(dim&&dim!==d) return ""; dim=d; tot+=v*(u==="kg"||u==="l"?1000:1) }
+  if(!dim||lines.length<2) return ""; return tot>=1000 ? String(Math.round(tot/100)/10).replace(".",",")+(dim==="g"?" kg":" l") : Math.round(tot)+(dim==="g"?" g":" ml") }
+function planShopping(){ var agg={}, order=[];
+  (plan?plan.items:[]).forEach(function(x){ var r=byId.get(x.id); if(!r) return;
+    r.need.forEach(function(n){ var k=n[0], alts=n[2]||[]; if(owned(k)) return; for(var j=0;j<alts.length;j++) if(owned(alts[j])) return;
+      if(!agg[k]){ agg[k]={k:k,core:0,uses:[]}; order.push(k) } agg[k].core|=n[1]; agg[k].uses.push({r:r,lines:qtyLines(r,k)}) }) });
+  return order.map(function(k){return agg[k]}).sort(function(a,b){ return (b.core-a.core)||(b.uses.length-a.uses.length) }) }
+function renderPlan(){
+  var o=plan||{n:5,veg:false,fast:false,items:[]}, start=plan?new Date(plan.start+"T12:00:00"):new Date();
+  var opts='<div class="plan-opts"><label>Dienų <select id="planN">'+[3,4,5,6,7].map(function(n){return '<option'+(n===o.n?' selected':'')+'>'+n+'</option>'}).join("")+'</select></label>'
+    +'<label><input type="checkbox" id="planVeg"'+(o.veg?' checked':'')+'> Tik vegetariški</label>'
+    +'<label><input type="checkbox" id="planFast"'+(o.fast?' checked':'')+'> Iki 45 min.</label>'
+    +'<button class="act primary" type="button" data-act="plan">'+(plan&&plan.items.length?'Sudaryti iš naujo':'Sudaryti planą')+'</button></div>';
+  var head='<div class="sheet-bar"><div class="wrap">'+backBtn()+'</div></div><div class="wrap plan"><h1 id="r-title" tabindex="-1">Savaitės planas</h1>'
+    +'<p>Vakarienės kelioms dienoms iš to, kas yra jūsų šaldytuve ('+sel.size+' '+(sel.size===1?'produktas':'produktai')+(first.size?', iš jų '+first.size+' sunaudoti pirma':'')+'). Pagrindinė mėsa ar žuvis nesikartoja, greitai gendantys produktai sunaudojami pirmiausia'+(allergy.size?', patiekalai su pasirinktais alergenais praleidžiami':'')+'. Dieną galite pakeisti arba užrakinti.</p>'+opts;
+  if(!plan||!plan.items.length) return head+(sel.size<2?'<p class="hint">Pirma pažymėkite bent kelis produktus šaldytuve – planas bus sudarytas iš jų.</p>':'<p class="hint">Spauskite „Sudaryti planą“.</p>')+'</div>';
+  var days=plan.items.map(function(x,i){ var r=byId.get(x.id), e=planEval(r,new Set(sel)), d=new Date(start); d.setDate(d.getDate()+i);
+    var need=e.coreMiss.concat(e.miss);
+    return '<article class="day"><a class="mini" href="#'+r.id+'" aria-hidden="true" tabindex="-1">'+art(r)+'</a><div><small>'+WEEKDAYS[d.getDay()]+', '+(d.getMonth()+1)+'-'+String(d.getDate()).padStart(2,"0")+'</small><a class="nm" href="#'+r.id+'">'+esc(r.name)+'</a>'
+      +'<p class="meta2">'+mins(r.total)+' · '+(need.length?'<span class="miss">Reikia nupirkti: '+need.slice(0,4).map(pl).map(esc).join(", ")+(need.length>4?' ir kt.':'')+'</span>':'<span class="ok">Turite viską</span>')
+      +(e.fu.length?' · <span class="first">⏱ sunaudosite '+e.fu.map(pl).map(esc).join(", ")+'</span>':'')+'</p></div>'
+      +'<div class="acts"><button type="button" data-pswap="'+i+'">Keisti</button><button type="button" data-plock="'+i+'" aria-pressed="'+x.lock+'">'+(x.lock?'Užrakinta':'Užrakinti')+'</button></div></article>' }).join("");
+  var shopL=planShopping();
+  var agg='<section class="agg" aria-labelledby="h-agg"><h2 id="h-agg">Pirkiniai visam planui</h2>'+(shopL.length?'<p>Sujungta iš visų plano patiekalų: ko neturite ir kuo nepakeisite. Kiekiai – iš receptų.</p><ul>'
+    +shopL.map(function(a){ var sum=sumQty([].concat.apply([],a.uses.map(function(u){return u.lines.slice(0,1)})));
+      return '<li><b>'+esc(pn(a.k))+(a.core?'':' <small style="font-weight:400;color:var(--muted)">(nebūtina)</small>')+'</b>'+(sum?'<em>iš viso ≈ '+esc(sum)+'</em>':'<em></em>')
+        +'<span>'+a.uses.map(function(u){ return esc(u.r.name)+(u.lines.length?': '+esc(u.lines[0]):'') }).join(" · ")+'</span></li>' }).join("")+'</ul>'
+    +'<div class="r-actions"><button class="act primary" type="button" data-act="planshop">🛒 Viską į pirkinių sąrašą ('+shopL.length+')</button><button class="act" type="button" data-act="planshopcore">Tik būtinus ('+shopL.filter(function(a){return a.core}).length+')</button></div>'
+    :'<p>Viskas, ko reikia plano patiekalams, jau yra jūsų šaldytuve.</p>')+'</section>';
+  return head+'<div class="days">'+days+'</div>'+agg+'</div>' }
+function planToShop(onlyCore){ var added=0; planShopping().forEach(function(a){ if(onlyCore&&!a.core) return; if(shop.some(function(x){return x.k===a.k&&!x.done})) return;
+    var sum=sumQty([].concat.apply([],a.uses.map(function(u){return u.lines.slice(0,1)}))), one=a.uses.length===1&&a.uses[0].lines[0];
+    var q=sum||(one&&QTY.exec(one)?QTY.exec(one)[0].trim():"");
+    shop.push({k:a.k,t:pn(a.k)+(q?" – "+q:""),from:"Savaitės planas: "+a.uses.map(function(u){return u.r.name}).join(", ").slice(0,70),done:false}); added++ });
+  store.set("shop",shop); updShop(); return added }
 /* ---------- recipe sheet ---------- */
 var sheet=$("sheet"), openId=null, savedY=0, lastFocus=null, inPage=0;
 function backBtn(){ return '<button class="back" type="button" data-act="close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Atgal</button>' }
@@ -683,25 +906,39 @@ sheet.addEventListener("click",function(e){ var b=e.target.closest("[data-act]")
   else if(b.dataset.act==="toshop"){ var r=byId.get(openId), n=addToShop(missingFor(r),r.name); toast(n?("Į pirkinių sąrašą įdėta: "+n):"Šie produktai jau sąraše") }
   else if(b.dataset.act==="pminus"||b.dataset.act==="pplus"){ var r=byId.get(openId), base=baseServes(r), cur=portions[r.id]||base; cur=Math.max(1,Math.min(base*6,cur+(b.dataset.act==="pplus"?1:-1))); portions[r.id]=cur;
     sheet.querySelector(".portions").outerHTML=portionsHtml(r); $("inglist").innerHTML=ingHtml(r) }
-  else if(b.dataset.act==="bought"){ var moved=0; shop=shop.filter(function(x){ if(x.done){ if(x.k&&prod.has(x.k)&&!sel.has(x.k)){ sel.add(x.k); moved++ } return false } return true }); store.set("shop",shop); store.set("fridge",Array.from(sel)); renderPanel(); renderMine(); apply(); updShop(); sheet.innerHTML=renderShop(); toast(moved?("Į šaldytuvą perkelta: "+moved):"Nupirkti produktai pašalinti") }
+  else if(b.dataset.act==="bought"){ var moved=0; shop=shop.filter(function(x){ if(x.done){ if(x.k&&prod.has(x.k)&&!sel.has(x.k)){ sel.add(x.k); moved++ } return false } return true }); store.set("shop",shop); store.set("fridge",Array.from(sel)); renderFirst(); renderPanel(); renderMine(); apply(); updShop(); sheet.innerHTML=renderShop(); toast(moved?("Į šaldytuvą perkelta: "+moved):"Nupirkti produktai pašalinti") }
+  else if(b.dataset.act==="plan"){ var o={n:+$("planN").value,veg:$("planVeg").checked,fast:$("planFast").checked};
+    if(sel.size<2){ toast("Pirma pažymėkite produktus šaldytuve"); return }
+    plan=buildPlan(o,plan&&plan.items); store.set("plan",plan); sheet.innerHTML=renderPlan(); toast(plan.items.length?"Planas sudarytas":"Tinkamų patiekalų nerasta") }
+  else if(b.dataset.act==="planshop"||b.dataset.act==="planshopcore"){ var n2=planToShop(b.dataset.act==="planshopcore"); toast(n2?("Į pirkinių sąrašą įdėta: "+n2):"Šie produktai jau sąraše") }
   else if(b.dataset.act==="cleardone"){ shop=shop.filter(function(x){return !x.done}); store.set("shop",shop); updShop(); sheet.innerHTML=renderShop() }
   else if(b.dataset.act==="copyshop"){ var txt=shop.filter(function(x){return !x.done}).map(function(x){return "• "+x.t}).join("\n"); if(!txt){ toast("Nėra ką kopijuoti"); return }
     try{ navigator.clipboard.writeText(txt).then(function(){ toast("Sąrašas nukopijuotas") },function(){ fallbackCopy(txt) }) }catch(e){ fallbackCopy(txt) } } });
 function fallbackCopy(txt){ var ta=document.createElement("textarea"); ta.value=txt; ta.style.position="fixed"; ta.style.opacity="0"; document.body.appendChild(ta); ta.select(); var ok=false; try{ ok=document.execCommand("copy") }catch(e){} ta.remove(); toast(ok?"Sąrašas nukopijuotas":"Nepavyko nukopijuoti – pažymėkite tekstą ir kopijuokite rankiniu būdu") }
 sheet.addEventListener("submit",function(e){ if(e.target.id!=="shopAdd") return; e.preventDefault(); var v=$("shopIn").value.trim(); if(!v) return; shop.push({k:"",t:v.slice(0,120),from:"",done:false}); store.set("shop",shop); updShop(); sheet.innerHTML=renderShop(); $("shopIn").focus() });
+sheet.addEventListener("click",function(e){ var b=e.target.closest("[data-pswap],[data-plock]"); if(!b||!plan) return;
+  if(b.dataset.pswap!=null){ swapDay(+b.dataset.pswap) } else { var it=plan.items[+b.dataset.plock]; it.lock=!it.lock }
+  store.set("plan",plan); sheet.innerHTML=renderPlan() });
+sheet.addEventListener("change",function(e){ if(!/^plan(N|Veg|Fast)$/.test(e.target.id)) return; if(plan){ plan.n=+$("planN").value; plan.veg=$("planVeg").checked; plan.fast=$("planFast").checked; store.set("plan",plan) } });
 sheet.addEventListener("click",function(e){ var d=e.target.closest("[data-sdel]"); if(!d) return; shop.splice(+d.dataset.sdel,1); store.set("shop",shop); updShop(); sheet.innerHTML=renderShop() });
 sheet.addEventListener("change",function(e){ if(e.target.matches("[data-si]")){ var x=shop[+e.target.dataset.si]; if(x){ x.done=e.target.checked; store.set("shop",shop); updShop() } return }
   if(e.target.matches('.ing input')&&byId.has(openId)){ var on=[]; sheet.querySelectorAll(".ing input:checked").forEach(function(i){on.push(+i.dataset.i)}); store.set("chk."+openId,on) } });
 document.addEventListener("keydown",function(e){ if(e.key==="Escape"&&openId!==null) close() });
 $("jump").onclick=function(e){ e.preventDefault(); $("res-h").scrollIntoView({behavior:"smooth"}) };
-function route(first){
+function route(initial){ markTab(decodeURIComponent(location.hash.slice(1)));
   var h=decodeURIComponent(location.hash.slice(1));
-  if(byId.has(h)){ if(!first) inPage++; show(renderRecipe(byId.get(h)),h) }
-  else if(h==="pirkiniai"){ if(!first) inPage++; show(renderShop(),"pirkiniai") }
+  if(byId.has(h)){ if(!initial) inPage++; show(renderRecipe(byId.get(h)),h) }
+  else if(h==="pirkiniai"){ if(!initial) inPage++; show(renderShop(),"pirkiniai") }
+  else if(h==="planas"){ if(!initial) inPage++; show(renderPlan(),"planas") }
   else { hide(); inPage=0 }
 }
 window.addEventListener("hashchange",function(){route(false)});
+function markTab(h){ document.querySelectorAll("#tabbar [data-tab]").forEach(function(a){ var t=a.dataset.tab, on=(t==="planas"||t==="pirkiniai")?h===t:(t==="top"&&!byId.has(h)&&h!=="planas"&&h!=="pirkiniai"&&!state.fav); if(on) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current") }) }
+$("tabbar").addEventListener("click",function(e){ var a=e.target.closest("[data-tab]");
+  if(a&&(a.dataset.tab==="fridge"||a.dataset.tab==="top")){ e.preventDefault(); if(openId!==null) close();
+    setTimeout(function(){ if(a.dataset.tab==="fridge"){ $("f-h").scrollIntoView({behavior:"smooth"}); setTimeout(function(){ $("pq").focus({preventScroll:true}) },400) } else { if(state.fav){ state.fav=false; apply() } window.scrollTo({top:0,behavior:"smooth"}) } markTab("") },50) } });
+$("favTab").onclick=function(){ if(openId!==null) close(); $("favToggle").click(); markTab(""); setTimeout(function(){ $("res-h").scrollIntoView({behavior:"smooth"}) },60) };
 $("total").textContent=R.length; $("allN").textContent=R.length; $("verN").textContent=R.filter(function(r){return r.src.length>=2}).length;
-renderAlg(); renderPanel(); renderMine(); apply(); updShop(); route(true); sync.start();
+renderAlg(); renderFirst(); renderPanel(); renderMine(); apply(); updShop(); route(true); sync.start();
 })();
 </script>

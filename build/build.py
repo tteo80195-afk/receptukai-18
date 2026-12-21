@@ -39,6 +39,8 @@ def build():
         "verified": sum(1 for r in out if len(r.get("src") or []) >= 2),
         "checked": sum(1 for r in out if r.get("chk")),
         "allergens": {k: {"n": v[0], "d": v[1]} for k, v in en.al["codes"].items()},
+        "season": load("seasons.json")["months"],   # produktas -> mėnesiai (Lietuvos derlius)
+        "shelf": load("shelf.json")["days"],        # greitai gendantys produktai -> dienos šaldytuve
         "safety": {"temps": sf["temps"], "warn": sf["warn"], "src": sorted(sf["saltiniai"])},
     }
     text = "window.MENU=" + json.dumps(menu, ensure_ascii=False, separators=(",", ":")) + ";\n"
