@@ -129,5 +129,6 @@ jo dalijimosi nustatymai nekeičiami.
       „kaip majonezas“, „grietinės tirštumo“, kepimo pupelės, „1 val. 20 min.“, „nuo 30 min. iki 2 val.“ ir kt.).
       Liko 0 radinių; 3 patikrinti rankiniu būdu ir aprašyti ataskaitoje. Testas: įterptos klaidos randamos ≥ 90 %.
 - [ ] Trečias sulyginimo ratas: 80 receptų pagal AUDITAS.md prioritetą (4 agentai, taupiai).
-- [ ] Pirmas ekranas telefone: grįžusiam lankytojui – šaldytuvo santrauka viena eilute ir pirmi patiekalai.
+- [x] Pirmas ekranas telefone: grįžusiam lankytojui – šaldytuvo santrauka viena eilute („🧊 Šaldytuve 5: … Keisti“),
+      įžanga paslėpta (h1 lieka ekrano skaitytuvams), pirmi patiekalai ~330 px aukštyje; naujam lankytojui įžanga sutrumpinta.
 - [ ] Šaka suliejama į main.

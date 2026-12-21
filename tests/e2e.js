@@ -149,6 +149,16 @@ function check(cond, msg) { if (!cond) fails.push(msg); else console.log('  ok  
   const ov = await m.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
   check(ov <= 0, 'telefono pločiu nėra horizontalaus slinkimo');
   check(await m.locator('#tabbar').isVisible(), 'telefone rodoma apatinė navigacija');
+  // grįžęs lankytojas telefone: šaldytuvo santrauka viena eilute ir pirmi patiekalai pirmame ekrane
+  await m.evaluate(() => localStorage.setItem('skanaus.fridge', JSON.stringify(['kiausiniai', 'bulves', 'svogunai', 'morkos', 'grietine'])));
+  await m.goto(base); await m.waitForTimeout(400);
+  const fsBox = await m.locator('#fsum').boundingBox();
+  check(fsBox && fsBox.height <= 60 && /Šaldytuve 5/.test(await m.locator('#fsum').innerText()), 'grįžusiam – šaldytuvo santrauka viena eilute');
+  const dishTop = await m.evaluate(() => document.querySelector('#grid .dish').getBoundingClientRect().top);
+  check(dishTop < 860 - 64 - 120, 'grįžusiam pirmi patiekalai matomi pirmame ekrane (' + Math.round(dishTop) + ' px)');
+  check(await m.locator('h1').count() === 1, 'antraštė h1 lieka ekrano skaitytuvams');
+  await m.click('#fsum'); await m.waitForTimeout(100);
+  check(await m.locator('#plist').isVisible() && await m.locator('#fsum').getAttribute('aria-expanded') === 'true', 'santrauką paspaudus šaldytuvas išskleidžiamas');
   await m.click('#tabbar [data-tab=planas]'); await m.waitForTimeout(200);
   check(await m.locator('.plan h1').count() === 1, 'apatinė navigacija atidaro savaitės planą');
   for (const h of ['#planas', '#pirkiniai', '#kugelis']) {

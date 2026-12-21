@@ -292,6 +292,25 @@ img{display:block}
   .season>*,.tools>*{flex:none}
   .tools .sp{display:none}
 }
+.fsum{display:none}
+@media (max-width:900px){
+  /* grįžęs lankytojas telefone: šaldytuvas suskleistas į vieną eilutę, patiekalai matomi iškart */
+  .returning .intro{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);padding:0}
+  .badge span:nth-child(n+3){display:none}
+  .intro .eyebrow{display:none}
+  .returning .fridge.fold{border-radius:16px;box-shadow:none;margin-top:12px}
+  .returning .fridge.fold>*:not(.fsum){display:none}
+  .returning .fsum{display:flex;align-items:center;gap:10px;width:100%;min-height:52px;padding:8px 14px;text-align:left;font-size:var(--fs-1);border-radius:16px}
+  .returning .fridge:not(.fold) .fsum{border-bottom:1px solid var(--line);border-radius:16px 16px 0 0}
+  .fsum .i{flex:none;font-size:1.2rem}
+  .fsum .t{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .fsum .t b{font-weight:700}
+  .fsum .k{flex:none;font-weight:700;color:var(--beet);font-size:var(--fs-0)}
+  .returning .app{gap:14px}
+  .returning .r-head{padding-bottom:6px}
+  .returning .r-head h2{font-size:1.6rem}
+  .returning #res-sub{display:none}
+}
 .status{display:flex;gap:10px;align-items:flex-start;margin-top:16px;padding:10px 14px;border-radius:14px;font-size:var(--fs-1);line-height:1.45;max-width:40em;border:1px solid var(--line)}
 .status b{font-weight:700}
 .status .ico{flex:none;font-weight:700}
@@ -381,11 +400,12 @@ img{display:block}
       <p class="eyebrow"><span id="total">800</span> patiekalų · daugiausia Europos virtuvė</p>
       <h1>Ką pagaminti iš to, <em>ką turite?</em></h1>
     </div>
-    <p>Pažymėkite produktus, kuriuos turite šaldytuve ir spintelėje. Parodysime patiekalus, kuriems turite bent du produktus ir netrūksta nė vieno pagrindinio. Prie kiekvieno parašyta, ko dar trūksta ir kuo tai pakeisti.</p>
+    <p>Pažymėkite, ką turite šaldytuve ir spintelėje, – parodysime, ką iš to pagaminti, ko dar trūksta ir kuo tai pakeisti.</p>
   </section>
 
   <div class="app">
-    <aside class="fridge" aria-labelledby="f-h">
+    <aside class="fridge" aria-labelledby="f-h" id="fridge">
+      <button class="fsum" type="button" id="fsum" aria-expanded="false" aria-controls="fridge"></button>
       <div class="f-head">
         <div class="f-title"><h2 id="f-h">Mano šaldytuvas</h2><button class="link" type="button" id="clearP" hidden>Išvalyti</button></div>
         <div class="mine" id="mine" aria-live="polite"></div>
@@ -576,15 +596,20 @@ function renderPanel(){
   });
   $("plist").innerHTML = any?html:'<p class="f-empty">Tokio produkto sąraše nėra. Pabandykite kitą žodį.</p>';
 }
+function renderSum(){ var ks=Array.from(sel), f=$("fridge"), open=!f.classList.contains("fold");
+  $("fsum").setAttribute("aria-expanded",open);
+  $("fsum").innerHTML='<span class="i" aria-hidden="true">🧊</span><span class="t">'+(ks.length?'<b>Šaldytuve '+ks.length+':</b> '+ks.slice(0,4).map(pl).map(esc).join(", ")+(ks.length>4?' +'+(ks.length-4):''):'<b>Šaldytuvas tuščias</b> – pažymėkite produktus')+'</span><span class="k">'+(open?'Suskleisti':'Keisti')+'</span>' }
+function setFold(on){ $("fridge").classList.toggle("fold",on); renderSum() }
 function renderMine(){
   var ks=Array.from(sel);
   $("mine").innerHTML = ks.length ? ks.map(function(k){ return '<button type="button" class="tag" data-k="'+k+'" aria-label="Pašalinti: '+esc(pn(k))+'">'+esc(pn(k))+'<span aria-hidden="true">×</span></button>' }).join("") : '<p class="none">Kol kas tuščia. Pažymėkite bent du produktus žemiau.</p>';
-  $("clearP").hidden = !ks.length;
+  $("clearP").hidden = !ks.length; if($("fsum")) renderSum();
   if(ks.length && store.get("fridge",null)===null) $("mine").insertAdjacentHTML("beforeend",'<p class="none" style="width:100%">Tai pavyzdys. Pakeiskite jį savo produktais – sąrašas bus įsimintas.</p>');
 }
 function toggleP(k){ sel.has(k)?sel.delete(k):sel.add(k); store.set("fridge",Array.from(sel)); state.shown=PAGE;
   if(!sel.has(k)&&first.has(k)){ first.delete(k); store.set("first",Array.from(first)) } renderFirst();
   document.querySelectorAll('.pc[data-k="'+k+'"]').forEach(function(b){b.setAttribute("aria-pressed",sel.has(k))}); renderMine(); apply() }
+$("fsum").onclick=function(){ var open=$("fridge").classList.contains("fold"); setFold(!open); if(open) setTimeout(function(){ $("pq").focus({preventScroll:true}) },50) };
 $("plist").addEventListener("click",function(e){ var b=e.target.closest(".pc"); if(b) toggleP(b.dataset.k) });
 $("mine").addEventListener("click",function(e){ var b=e.target.closest(".tag"); if(b) toggleP(b.dataset.k) });
 $("clearP").onclick=function(){ sel.clear(); store.set("fridge",[]); first.clear(); store.set("first",[]); renderFirst(); renderPanel(); renderMine(); apply() };
@@ -666,7 +691,7 @@ function apply(){
   var head=$("res-h"), sub=$("res-sub");
   if(active()){
     var full=list.filter(function(x){return !x.ev.miss.length}).length;
-    head.innerHTML = n? 'Galite pagaminti <b>'+nDish(n)+'</b>' : 'Kol kas nėra ką pagaminti';
+    head.innerHTML = n? 'Galite pagaminti <b>'+nDishAcc(n)+'</b>' : 'Kol kas nėra ką pagaminti';
     sub.textContent = n? ('Iš jų '+full+' – visiškai be trūkstamų produktų. '+(first.size?'Pirmiausia rodomi tie, kuriems sunaudosite greitai gendančius produktus.':'Pirmiausia rodomi tie, kuriems trūksta mažiausiai.')) : '';
   } else {
     head.innerHTML = 'Visas meniu: <b>'+nDish(n)+'</b>';
@@ -967,9 +992,11 @@ window.addEventListener("hashchange",function(){route(false)});
 function markTab(h){ document.querySelectorAll("#tabbar [data-tab]").forEach(function(a){ var t=a.dataset.tab, on=(t==="planas"||t==="pirkiniai")?h===t:(t==="top"&&!byId.has(h)&&h!=="planas"&&h!=="pirkiniai"&&!state.fav); if(on) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current") }) }
 $("tabbar").addEventListener("click",function(e){ var a=e.target.closest("[data-tab]");
   if(a&&(a.dataset.tab==="fridge"||a.dataset.tab==="top")){ e.preventDefault(); if(openId!==null) close();
-    setTimeout(function(){ if(a.dataset.tab==="fridge"){ $("f-h").scrollIntoView({behavior:"smooth"}); setTimeout(function(){ $("pq").focus({preventScroll:true}) },400) } else { if(state.fav){ state.fav=false; apply() } window.scrollTo({top:0,behavior:"smooth"}) } markTab("") },50) } });
+    setTimeout(function(){ if(a.dataset.tab==="fridge"){ setFold(false); $("fridge").scrollIntoView({behavior:"smooth"}); setTimeout(function(){ $("pq").focus({preventScroll:true}) },400) } else { if(state.fav){ state.fav=false; apply() } window.scrollTo({top:0,behavior:"smooth"}) } markTab("") },50) } });
 $("favTab").onclick=function(){ if(openId!==null) close(); $("favToggle").click(); markTab(""); setTimeout(function(){ $("res-h").scrollIntoView({behavior:"smooth"}) },60) };
 $("total").textContent=R.length; $("allN").textContent=R.length; $("verN").textContent=R.filter(function(r){return r.src.length>=2}).length;
+var returning = store.get("fridge",null)!==null && sel.size>0;
+document.documentElement.classList.toggle("returning",returning); if(returning) $("fridge").classList.add("fold");
 renderAlg(); renderFirst(); renderPanel(); renderMine(); apply(); updShop(); route(true); sync.start();
 (window.requestIdleCallback||function(f){ return setTimeout(f,800) })(function(){ withDetails(null) });
 /* statinėje versijoje (su manifestu) – darbas be interneto per service worker; Claude artefakte jo nėra */
