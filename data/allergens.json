@@ -448,6 +448,33 @@
   ],
   "juros-sukutes": [
    "moliuskai"
+  ],
+  "citrinzole": [],
+  "datules": [],
+  "datuliu-sirupas": [],
+  "ziedu-vanduo": [],
+  "ciberzole": [],
+  "kama": [
+   "gliutenas"
+  ],
+  "saltalankiai": [],
+  "kiviai": [],
+  "sezamai": [
+   "sezamas"
+  ],
+  "sezamu-aliejus": [
+   "sezamas"
+  ],
+  "avinzirniu-miltai": [],
+  "zaataras": [
+   "sezamas"
+  ],
+  "hoisin-padazas": [
+   "soja"
+  ],
+  "astri-pupeliu-pasta": [
+   "soja",
+   "gliutenas"
   ]
  },
  "maybe": {
@@ -539,6 +566,13 @@
   ],
   "pusies-riesutai": [
    "riesutai"
+  ],
+  "avinzirniu-miltai": [
+   "gliutenas"
+  ],
+  "hoisin-padazas": [
+   "gliutenas",
+   "sezamas"
   ]
  },
  "text": [

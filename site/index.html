@@ -799,7 +799,9 @@ document.addEventListener("keydown",function(e){ if(!cook) return; if(e.key==="A
 /* Planas sudaromas iš to, kas yra šaldytuve: pirmiausia patiekalai be trūkstamų pagrindinių produktų,
    greitai gendantys produktai sunaudojami pirmomis dienomis, ta pati mėsa / žuvis nekartojama,
    o pirkiniai, reikalingi keliems patiekalams, vertinami labiau (mažiau skirtingų pirkinių). */
-var MAINCATS = {mesa:1,paukstiena:1,zuvis:1,makaronai:1,vegetariski:1,sriubos:1};
+var MAINCATS = {mesa:1,paukstiena:1,zuvis:1,makaronai:1,vegetariski:1,sriubos:1,salotos:1};
+var PLAN_MAX_SAME = 2; /* ne daugiau kaip 2 dienos iš tos pačios virtuvės ir iš to paties skyriaus */
+function cuisineOf(r){ return fold(String(r.origin||"").split("(")[0].split(",")[0].split(" ir ")[0]).trim() }
 var PROTEIN_GROUPS = {"Mėsa":1,"Paukštiena":1,"Žuvis ir jūros gėrybės":1};
 var WEEKDAYS = ["Sekmadienis","Pirmadienis","Antradienis","Trečiadienis","Ketvirtadienis","Penktadienis","Šeštadienis"];
 function localISO(d){ return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0") }
@@ -821,9 +823,10 @@ function planEval(r,avail){ /* kaip evaluate(), bet su „sunaudotais“ produkt
   return {have:have,total:total,coreMiss:coreMiss,miss:miss,fu:fu,fr:fr} }
 function planCands(o){ return R.filter(function(r){ return MAINCATS[r.cat] && r.total<=(o.fast?45:180) && (!o.veg||r.veg) && !(allergy.size&&hasAllergy(r)) }) }
 function planPick(o,chosen,avail,day,exclude,seed){
-  var cands=planCands(o), best=null, bestS=-1e9, buy={}, prots={}, cats={};
-  chosen.forEach(function(r){ planEval(r,avail).coreMiss.forEach(function(k){buy[k]=1}); prots[proteinOf(r)]=1; cats[r.cat]=(cats[r.cat]||0)+1 });
+  var cands=planCands(o), best=null, bestS=-1e9, buy={}, prots={}, cats={}, cuis={};
+  chosen.forEach(function(r){ planEval(r,avail).coreMiss.forEach(function(k){buy[k]=1}); prots[proteinOf(r)]=1; cats[r.cat]=(cats[r.cat]||0)+1; var c=cuisineOf(r); cuis[c]=(cuis[c]||0)+1 });
   for(var i=0;i<cands.length;i++){ var r=cands[i]; if(exclude[r.id]) continue;
+    if((cats[r.cat]||0)>=PLAN_MAX_SAME||(cuis[cuisineOf(r)]||0)>=PLAN_MAX_SAME) continue;
     var e=planEval(r,avail); if(e.coreMiss.length>1||e.have<1) continue;
     var sc = 10*e.have/Math.max(1,e.total) + 3*e.have - 9*e.coreMiss.length - 1.5*e.miss.length
       + (e.fu.length*6+e.fr*3)*(1.6-day/Math.max(1,o.n))
@@ -868,7 +871,7 @@ function renderPlan(){ if(!DET) withDetails(function(){ if(openId==="planas") sh
     +'<label><input type="checkbox" id="planFast"'+(o.fast?' checked':'')+'> Iki 45 min.</label>'
     +'<button class="act primary" type="button" data-act="plan">'+(plan&&plan.items.length?'Sudaryti iš naujo':'Sudaryti planą')+'</button></div>';
   var head='<div class="sheet-bar"><div class="wrap">'+backBtn()+'</div></div><div class="wrap plan"><h1 id="r-title" tabindex="-1">Savaitės planas</h1>'
-    +'<p>Vakarienės kelioms dienoms iš to, kas yra jūsų šaldytuve ('+sel.size+' '+(sel.size===1?'produktas':'produktai')+(first.size?', iš jų '+first.size+' sunaudoti pirma':'')+'). Pagrindinė mėsa ar žuvis nesikartoja, greitai gendantys produktai sunaudojami pirmiausia'+(allergy.size?', patiekalai su pasirinktais alergenais praleidžiami':'')+'. Dieną galite pakeisti arba užrakinti.</p>'+opts;
+    +'<p>Vakarienės kelioms dienoms iš to, kas yra jūsų šaldytuve ('+sel.size+' '+(sel.size===1?'produktas':'produktai')+(first.size?', iš jų '+first.size+' sunaudoti pirma':'')+'). Pagrindinė mėsa ar žuvis nesikartoja, ne daugiau kaip 2 dienos iš tos pačios virtuvės ir to paties skyriaus, greitai gendantys produktai sunaudojami pirmiausia'+(allergy.size?', patiekalai su pasirinktais alergenais praleidžiami':'')+'. Dieną galite pakeisti arba užrakinti.</p>'+opts;
   if(!plan||!plan.items.length) return head+(sel.size<2?'<p class="hint">Pirma pažymėkite bent kelis produktus šaldytuve – planas bus sudarytas iš jų.</p>':'<p class="hint">Spauskite „Sudaryti planą“.</p>')+'</div>';
   var days=plan.items.map(function(x,i){ var r=byId.get(x.id), e=planEval(r,new Set(sel)), d=new Date(start); d.setDate(d.getDate()+i);
     var need=e.coreMiss.length?e.coreMiss:e.miss, lbl=e.coreMiss.length?"Reikia nupirkti: ":"Trūksta (nebūtina): ";
@@ -877,6 +880,7 @@ function renderPlan(){ if(!DET) withDetails(function(){ if(openId==="planas") sh
       +(e.fu.length?' · <span class="first">⏱ sunaudosite '+e.fu.map(pl).map(esc).join(", ")+'</span>':'')+'</p></div>'
       +'<div class="acts"><button type="button" data-pswap="'+i+'">Keisti</button><button type="button" data-plock="'+i+'" aria-pressed="'+x.lock+'">'+(x.lock?'Užrakinta':'Užrakinti')+'</button></div></article>' }).join("");
   var shopL=planShopping();
+  if(plan.items.length<plan.n) days+='<p class="hint">Daugiau tinkamų patiekalų nerasta: plane ne daugiau kaip 2 dienos iš tos pačios virtuvės ir to paties skyriaus. Pažymėkite daugiau produktų arba išjunkite filtrus.</p>';
   var agg='<section class="agg" aria-labelledby="h-agg"><h2 id="h-agg">Pirkiniai visam planui</h2>'+(shopL.length?'<p>Sujungta iš visų plano patiekalų: ko neturite ir kuo nepakeisite. Kiekiai – iš receptų.</p><ul>'
     +shopL.map(function(a){ var sum=sumQty([].concat.apply([],a.uses.map(function(u){return u.lines.slice(0,1)})));
       return '<li><b>'+esc(pn(a.k))+(a.core?'':' <small style="font-weight:400;color:var(--muted)">(nebūtina)</small>')+'</b>'+(sum?'<em>iš viso ≈ '+esc(sum)+'</em>':'<em></em>')

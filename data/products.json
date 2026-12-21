@@ -1444,5 +1444,89 @@
   "n": "Jūros šukutės",
   "c": "Žuvis ir jūros gėrybės",
   "s": false
+ },
+ {
+  "k": "citrinzole",
+  "n": "Citrinžolė",
+  "c": "Žolelės ir prieskoniai",
+  "s": false
+ },
+ {
+  "k": "datules",
+  "n": "Datulės",
+  "c": "Vaisiai ir uogos",
+  "s": false
+ },
+ {
+  "k": "datuliu-sirupas",
+  "n": "Datulių sirupas",
+  "c": "Kepimui ir saldumynams",
+  "s": false
+ },
+ {
+  "k": "ziedu-vanduo",
+  "n": "Rožių arba apelsinų žiedų vanduo",
+  "c": "Kepimui ir saldumynams",
+  "s": false
+ },
+ {
+  "k": "ciberzole",
+  "n": "Ciberžolė",
+  "c": "Žolelės ir prieskoniai",
+  "s": false
+ },
+ {
+  "k": "kama",
+  "n": "Kamos miltai",
+  "c": "Kruopos, miltai ir makaronai",
+  "s": false
+ },
+ {
+  "k": "saltalankiai",
+  "n": "Šaltalankiai",
+  "c": "Vaisiai ir uogos",
+  "s": false
+ },
+ {
+  "k": "kiviai",
+  "n": "Kiviai",
+  "c": "Vaisiai ir uogos",
+  "s": false
+ },
+ {
+  "k": "sezamai",
+  "n": "Sezamų sėklos",
+  "c": "Ankštiniai ir riešutai",
+  "s": false
+ },
+ {
+  "k": "sezamu-aliejus",
+  "n": "Sezamų aliejus",
+  "c": "Konservai ir padažai",
+  "s": false
+ },
+ {
+  "k": "avinzirniu-miltai",
+  "n": "Avinžirnių miltai",
+  "c": "Kruopos, miltai ir makaronai",
+  "s": false
+ },
+ {
+  "k": "zaataras",
+  "n": "Zataro prieskonių mišinys",
+  "c": "Žolelės ir prieskoniai",
+  "s": false
+ },
+ {
+  "k": "hoisin-padazas",
+  "n": "Hoisin padažas",
+  "c": "Konservai ir padažai",
+  "s": false
+ },
+ {
+  "k": "astri-pupeliu-pasta",
+  "n": "Aštri pupelių pasta (doubanjiang)",
+  "c": "Konservai ir padažai",
+  "s": false
  }
 ]

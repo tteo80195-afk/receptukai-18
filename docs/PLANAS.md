@@ -136,3 +136,19 @@ jo dalijimosi nustatymai nekeičiami.
 - [x] Pirmas ekranas telefone: grįžusiam lankytojui – šaldytuvo santrauka viena eilute („🧊 Šaldytuve 5: … Keisti“),
       įžanga paslėpta (h1 lieka ekrano skaitytuvams), pirmi patiekalai ~330 px aukštyje; naujam lankytojui įžanga sutrumpinta.
 - [x] Šaka suliejama į main (fast-forward po žalių testų, po kiekvieno etapo).
+
+## Savininko užduotis 2 (2026-12-21): standartai 30 % aukštesni, daugiau įvairovės
+
+- [~] Sulyginta su ≥2 šaltiniais: nuo 391 iki bent 508 – dabar 514. 1 ratas (80 pagal AUDITAS.md prioritetą, 4 agentai po
+      20, po 1 paiešką receptui): 63 sulyginti, 17 nepavyko (rastas tik 1 šaltinis su kiekiais arba šaltiniai – to paties
+      recepto kopijos / kitas būdas; tokie nelaikomi sulygintais). Dar +60 naujų receptų, įdėtų jau sulygintų.
+      Esamų receptų sulyginta 454; kitas ratas – dar 80 pagal prioritetą.
+- [x] Variacija silpniausiuose skyriuose (kiekvienas naujas – su ≥2 šaltiniais, `chk`, alergenais ir saugos žymėmis iš
+      `need`, piešiniu, savais žodžiais; nesulygintų nedėta): gėrimai 22 → 40, garnyrai 43 → 56, pusryčiai 46 → 60.
+- [~] Vegetariški 56 → 71 (tikslas 73): 2 dvigubi patiekalai (mudžadara, mulgipuder) palikti tik garnyruose; dar 2 – kitame rate.
+      Virtuvės: Kinija, Vietnamas, Tailandas, Indija, Libanas, Marokas, Korėja, Estija, Latvija, taip pat Gruzija, Iranas,
+      Meksika, Kuba. Nauji produktai su alergenais: sezamai, sezamų aliejus, ciberžolė, citrinžolė, hoisin, kama ir kt.;
+      seni receptai, kuriuose jie minimi, pažymėti (33 žymės, tarp jų sezamo alergenas).
+- [x] Savaitės plane ne daugiau kaip 2 dienos iš tos pačios virtuvės ir skyriaus (griežta taisyklė; salotos įtrauktos kaip
+      pagrindinis patiekalas, kad 7 dienų vegetariškas planas būtų įmanomas). Naršyklės testas: 7 dienų planai, ir vegetariški.
+- [x] Įrankiai: `build/add_recipes.py`, instrukcija `docs/briefs/NEW_BRIEF.md`. Automatinė patikra: 0 radinių; `make test` – OK.

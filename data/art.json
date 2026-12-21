@@ -11266,5 +11266,818 @@
   ],
   "s": 1,
   "bowl": "#a8584a"
+ },
+ "vietnamietiska-kiausiniu-kava": {
+  "v": "mug",
+  "t": "plain",
+  "c": [
+   "#f2dfa6",
+   "#5b3a28",
+   "#c9a26b"
+  ],
+  "g": [
+   "cream"
+  ],
+  "s": 1
+ },
+ "tailandietiska-ledine-arbata": {
+  "v": "glass",
+  "t": "layers",
+  "c": [
+   "#e0883a",
+   "#f3e6cc",
+   "#c86a2a"
+  ],
+  "g": []
+ },
+ "citrinzoles-gerimas": {
+  "v": "glass",
+  "t": "ice",
+  "c": [
+   "#ece3a4",
+   "#d6e3a2",
+   "#8cc63f"
+  ],
+  "g": [
+   "lemon"
+  ]
+ },
+ "korejietiskas-cinamono-imbiero-gerimas": {
+  "v": "glass",
+  "t": "plain",
+  "c": [
+   "#a8522a",
+   "#c9813f",
+   "#f3ead8"
+  ],
+  "g": [
+   "nuts"
+  ],
+  "straw": false
+ },
+ "plakta-kava-dalgona": {
+  "v": "glass",
+  "t": "layers",
+  "c": [
+   "#c98a4b",
+   "#f6f1e1",
+   "#8a5a34"
+  ],
+  "g": []
+ },
+ "marokietiska-metu-arbata": {
+  "v": "glass",
+  "t": "plain",
+  "c": [
+   "#c9a43a",
+   "#b88d2c",
+   "#4f9a4a"
+  ],
+  "g": [
+   "mint"
+  ],
+  "s": 1,
+  "straw": false
+ },
+ "marokietiskas-avokadu-kokteilis": {
+  "v": "glass",
+  "t": "plain",
+  "c": [
+   "#b8c96a",
+   "#e9e4c8",
+   "#8a5a34"
+  ],
+  "g": [
+   "nuts"
+  ]
+ },
+ "indiska-prieskonine-arbata": {
+  "v": "mug",
+  "t": "plain",
+  "c": [
+   "#c8955f",
+   "#b07a45",
+   "#f3ecd8"
+  ],
+  "g": [],
+  "s": 1
+ },
+ "indiskas-prieskoninis-limonadas": {
+  "v": "glass",
+  "t": "ice",
+  "c": [
+   "#f2ecb5",
+   "#e8e08a",
+   "#5e9e4a"
+  ],
+  "g": [
+   "mint",
+   "lemon"
+  ]
+ },
+ "ciberzoles-pienas": {
+  "v": "mug",
+  "t": "plain",
+  "c": [
+   "#f0c23b",
+   "#e8a92a",
+   "#f3ecd8"
+  ],
+  "g": [
+   "powder"
+  ],
+  "s": 1
+ },
+ "libaniskas-datuliu-gerimas": {
+  "v": "glass",
+  "t": "bits",
+  "c": [
+   "#6b3a24",
+   "#8a4b2c",
+   "#f0d27a"
+  ],
+  "g": [
+   "nuts"
+  ]
+ },
+ "abrikosu-gerimas-qamar-al-din": {
+  "v": "glass",
+  "t": "plain",
+  "c": [
+   "#f0942e",
+   "#f5b35a",
+   "#e9d6b0"
+  ],
+  "g": [
+   "nuts"
+  ]
+ },
+ "honkongo-pienine-arbata": {
+  "v": "mug",
+  "t": "plain",
+  "c": [
+   "#b9875a",
+   "#a06f45",
+   "#f3ecd8"
+  ],
+  "g": [],
+  "s": 1
+ },
+ "estiskas-kamos-gerimas": {
+  "v": "glass",
+  "t": "plain",
+  "c": [
+   "#d9c7a8",
+   "#5a4a8a",
+   "#f3ecd8"
+  ],
+  "g": [
+   "berries"
+  ],
+  "straw": false
+ },
+ "saltalankiu-arbata": {
+  "v": "mug",
+  "t": "plain",
+  "c": [
+   "#f2922a",
+   "#f5b04a",
+   "#f3ecd8"
+  ],
+  "g": [
+   "berries"
+  ],
+  "s": 1
+ },
+ "meksikietiskas-ryziu-gerimas": {
+  "v": "glass",
+  "t": "ice",
+  "c": [
+   "#f3ecd8",
+   "#e9dcc0",
+   "#b5652e"
+  ],
+  "g": [
+   "powder"
+  ]
+ },
+ "zaliasis-spinatu-kiviu-glotnutis": {
+  "v": "glass",
+  "t": "plain",
+  "c": [
+   "#7fb83a",
+   "#a6cf5a",
+   "#5f8f2a"
+  ],
+  "g": [
+   "mint"
+  ]
+ },
+ "daikiris": {
+  "v": "glass",
+  "t": "plain",
+  "c": [
+   "#eef2d8",
+   "#dfe8b8",
+   "#8cc63f"
+  ],
+  "g": [
+   "lemon"
+  ],
+  "straw": false
+ },
+ "traiskytu-agurku-salotos-pai-huang-gua": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#7bb661",
+   "#e4efc8",
+   "#c0392b"
+  ],
+  "g": [
+   "chili"
+  ],
+  "bowl": "#2f4f6f"
+ },
+ "sausai-keptos-sparagines-pupeles": {
+  "v": "skillet",
+  "t": "chunks",
+  "c": [
+   "#4f8a3a",
+   "#7a9a3e",
+   "#b83a2a"
+  ],
+  "g": [
+   "chili",
+   "onion"
+  ],
+  "s": 1
+ },
+ "vietnamietiskai-marinuoti-ridikai-ir-morkos": {
+  "v": "jar",
+  "t": "bits",
+  "c": [
+   "#f08a3a",
+   "#f6f1e1",
+   "#f3ecd8"
+  ]
+ },
+ "tailandietiski-kokosiniai-ryziai": {
+  "v": "bowl",
+  "t": "grains",
+  "c": [
+   "#f6f1e1",
+   "#efe6cf",
+   "#7bb661"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "indiski-ryziai-su-kuminais": {
+  "v": "bowl",
+  "t": "grains",
+  "c": [
+   "#f1e3b8",
+   "#e2cf98",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#b5532e"
+ },
+ "mudzadara": {
+  "v": "plate",
+  "t": "grains",
+  "p": "blob",
+  "n": 3,
+  "c": [
+   "#5b3a28",
+   "#a08460",
+   "#f3ecd8"
+  ],
+  "g": [
+   "onion",
+   "dollop",
+   "lemon"
+  ]
+ },
+ "libaniskos-astrios-bulves": {
+  "v": "skillet",
+  "t": "chunks",
+  "c": [
+   "#d99a45",
+   "#f0c36a",
+   "#3f8a3a"
+  ],
+  "g": [
+   "herb",
+   "chili",
+   "lemon"
+  ],
+  "s": 1
+ },
+ "zaalouk": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#9a4a2e",
+   "#c4532e",
+   "#6ea544"
+  ],
+  "g": [
+   "herb",
+   "bread"
+  ]
+ },
+ "marokietiskos-morkos-su-kuminais": {
+  "v": "plate",
+  "p": "slice",
+  "n": 9,
+  "c": [
+   "#f08a3a",
+   "#e07a2a",
+   "#6ea544"
+  ],
+  "g": [
+   "mint"
+  ]
+ },
+ "korejietiski-spinatai-su-sezamais": {
+  "v": "bowl",
+  "t": "leaves",
+  "c": [
+   "#2f6b2a",
+   "#4f8a3a",
+   "#f3ecd8"
+  ],
+  "g": [
+   "nuts"
+  ]
+ },
+ "korejietiskai-troskintos-bulves": {
+  "v": "skillet",
+  "t": "chunks",
+  "c": [
+   "#b8742f",
+   "#8a4f22",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "latviski-pilkieji-zirniai-su-sonine": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#7a6a55",
+   "#c9826a",
+   "#f3ecd8"
+  ],
+  "g": [
+   "onion",
+   "dollop"
+  ],
+  "s": 1
+ },
+ "mulgipuder": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#e8dcbc",
+   "#c9826a",
+   "#f3ecd8"
+  ],
+  "g": [
+   "onion",
+   "dollop"
+  ],
+  "s": 1
+ },
+ "kiniska-ryziu-kose-congee": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#f3ecd8",
+   "#e8dcc0",
+   "#6ea544"
+  ],
+  "g": [
+   "onion",
+   "nuts",
+   "sauce"
+  ],
+  "s": 1,
+  "bowl": "#c9d8e6"
+ },
+ "mantou": {
+  "v": "plate",
+  "p": "bun",
+  "n": 3,
+  "c": [
+   "#f7f3ea",
+   "#ece4d2",
+   "#d9c9a3"
+  ],
+  "s": 1
+ },
+ "kiniski-pusryciu-blynai-jianbing": {
+  "v": "plate",
+  "p": "square",
+  "n": 2,
+  "c": [
+   "#e9c77a",
+   "#f6d050",
+   "#6ea544"
+  ],
+  "g": [
+   "onion",
+   "sauce",
+   "herb"
+  ]
+ },
+ "upma": {
+  "v": "bowl",
+  "t": "grains",
+  "c": [
+   "#efd98f",
+   "#e07b39",
+   "#7bb661"
+  ],
+  "g": [
+   "herb",
+   "lemon",
+   "nuts"
+  ],
+  "s": 1,
+  "bowl": "#2f6f8f"
+ },
+ "aloo-paratha": {
+  "v": "plate",
+  "p": "triangle",
+  "n": 3,
+  "c": [
+   "#d9a85a",
+   "#f3ecd8",
+   "#6ea544"
+  ],
+  "g": [
+   "dollop",
+   "herb"
+  ],
+  "s": 1
+ },
+ "avinzirniu-miltu-blynai-chilla": {
+  "v": "plate",
+  "p": "oval",
+  "n": 2,
+  "c": [
+   "#e2b94e",
+   "#d9442e",
+   "#6ea544"
+  ],
+  "g": [
+   "dollop",
+   "herb",
+   "chili"
+  ],
+  "s": 1
+ },
+ "manakish": {
+  "v": "pie",
+  "t": "crumb",
+  "c": [
+   "#7a8a3a",
+   "#e2c17e",
+   "#4f6b2a"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "ful-medames": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#a8774a",
+   "#d9442e",
+   "#6ea544"
+  ],
+  "g": [
+   "egg",
+   "herb",
+   "lemon"
+  ],
+  "s": 1,
+  "bowl": "#e8d6b0"
+ },
+ "msemen": {
+  "v": "plate",
+  "p": "square",
+  "n": 3,
+  "c": [
+   "#dfaa5c",
+   "#f3ecd8",
+   "#e8a33a"
+  ],
+  "g": [
+   "sauce"
+  ],
+  "s": 1
+ },
+ "baghrir": {
+  "v": "plate",
+  "p": "oval",
+  "n": 3,
+  "c": [
+   "#efd9a0",
+   "#d9a85a",
+   "#c98a2a"
+  ],
+  "g": [
+   "sauce"
+  ]
+ },
+ "harcha": {
+  "v": "board",
+  "p": "ball",
+  "n": 4,
+  "c": [
+   "#e6c068",
+   "#f3ecd8",
+   "#c98a2a"
+  ],
+  "g": [
+   "sauce"
+  ],
+  "s": 1
+ },
+ "korejietiska-moliugu-kose": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#f0a33a",
+   "#e6892a",
+   "#f3ecd8"
+  ],
+  "g": [
+   "nuts"
+  ],
+  "s": 1,
+  "bowl": "#f4f0e6"
+ },
+ "korejietiska-kiausinio-duonele": {
+  "v": "board",
+  "p": "square",
+  "n": 3,
+  "c": [
+   "#d99a45",
+   "#f6c12e",
+   "#f7f3ea"
+  ],
+  "g": [
+   "egg",
+   "herb"
+  ],
+  "s": 1
+ },
+ "patongo": {
+  "v": "plate",
+  "p": "roll",
+  "n": 4,
+  "c": [
+   "#d99a45",
+   "#f3ecd8",
+   "#f6eedc"
+  ],
+  "g": [
+   "sauce"
+  ]
+ },
+ "rajma-raudonuju-pupeliu-karis": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#8e2f24",
+   "#c2552e",
+   "#6ea544"
+  ],
+  "g": [
+   "herb",
+   "cream"
+  ],
+  "s": 1,
+  "bowl": "#3e5a7a"
+ },
+ "keptu-baklazanu-troskinys-baingan-bharta": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#7a5a3a",
+   "#c0603a",
+   "#6ea544"
+  ],
+  "g": [
+   "herb",
+   "bread"
+  ],
+  "s": 1,
+  "bowl": "#e6d3a3"
+ },
+ "kiausiniu-karis": {
+  "v": "bowl",
+  "t": "creamy",
+  "c": [
+   "#c8562e",
+   "#e58a3c",
+   "#6ea544"
+  ],
+  "g": [
+   "egg",
+   "herb"
+  ],
+  "s": 1,
+  "bowl": "#e9e2d0"
+ },
+ "kiniskai-keptinti-pomidorai-su-kiausiniais": {
+  "v": "skillet",
+  "t": "chunks",
+  "c": [
+   "#e0452e",
+   "#f4d35e",
+   "#6ea544"
+  ],
+  "g": [
+   "herb"
+  ],
+  "s": 1
+ },
+ "di-san-xian": {
+  "v": "plate",
+  "t": "chunks",
+  "c": [
+   "#d99a45",
+   "#6b3f6b",
+   "#3f9a3f"
+  ],
+  "g": [
+   "herb",
+   "sauce"
+  ],
+  "s": 1
+ },
+ "korejietiskai-troskintas-tofu": {
+  "v": "plate",
+  "p": "square",
+  "n": 6,
+  "c": [
+   "#d9a75a",
+   "#b8432e",
+   "#3f9a3f"
+  ],
+  "g": [
+   "herb",
+   "chili"
+  ],
+  "s": 1
+ },
+ "svogunu-laisku-blynai-pajeon": {
+  "v": "pie",
+  "t": "bits",
+  "c": [
+   "#e3b85c",
+   "#5c9a3c",
+   "#4a2e1e"
+  ],
+  "g": [
+   "sauce"
+  ],
+  "s": 1
+ },
+ "raudonasis-moliugu-ir-avinzirniu-karis": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#e8862a",
+   "#f2c46d",
+   "#3f9a3f"
+  ],
+  "g": [
+   "herb",
+   "chili"
+  ],
+  "s": 1,
+  "bowl": "#2f4f6f"
+ },
+ "tailandietiskas-tofu-su-baziliku": {
+  "v": "skillet",
+  "t": "bits",
+  "c": [
+   "#e0c27a",
+   "#3f8a3a",
+   "#d93a2e"
+  ],
+  "g": [
+   "herb",
+   "chili",
+   "egg"
+  ],
+  "s": 1
+ },
+ "vietnamietiskas-tofu-pomidoru-padaze": {
+  "v": "plate",
+  "t": "grains",
+  "p": "cube",
+  "n": 7,
+  "c": [
+   "#e2b25a",
+   "#f6f1e1",
+   "#d23a2a"
+  ],
+  "g": [
+   "herb",
+   "sauce"
+  ],
+  "s": 1
+ },
+ "avinzirniu-fate": {
+  "v": "dish",
+  "t": "creamy",
+  "c": [
+   "#f3ecd8",
+   "#d99a45",
+   "#6ea544"
+  ],
+  "g": [
+   "nuts",
+   "herb",
+   "bread"
+  ]
+ },
+ "marokietiskas-darzoviu-tadzinas": {
+  "v": "dish",
+  "t": "chunks",
+  "c": [
+   "#e07b2e",
+   "#e8c58a",
+   "#3f9a3f"
+  ],
+  "g": [
+   "nuts",
+   "herb"
+  ],
+  "s": 1
+ },
+ "lobio-pupeles-su-graikiniais-riesutais": {
+  "v": "bowl",
+  "t": "chunks",
+  "c": [
+   "#7a2f2a",
+   "#a8643a",
+   "#3f9a3f"
+  ],
+  "g": [
+   "herb",
+   "nuts",
+   "bread"
+  ],
+  "bowl": "#d8c8a8"
+ },
+ "kuku-sabzi": {
+  "v": "pie",
+  "t": "leaves",
+  "c": [
+   "#3f7a2e",
+   "#c99a45",
+   "#7a5a2a"
+  ],
+  "g": [
+   "dollop",
+   "nuts",
+   "lemon"
+  ]
+ },
+ "vegetariskas-mapo-tofu": {
+  "v": "bowl",
+  "t": "liquid",
+  "p": "cube",
+  "n": 8,
+  "c": [
+   "#c0392b",
+   "#f3ead2",
+   "#3f9a3f"
+  ],
+  "g": [
+   "herb",
+   "chili"
+  ],
+  "s": 1,
+  "bowl": "#f2efe8"
  }
 }

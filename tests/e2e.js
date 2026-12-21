@@ -114,6 +114,25 @@ function check(cond, msg) { if (!cond) fails.push(msg); else console.log('  ok  
   check(ids2[0] !== ids[0] && ids2[1] === locked, 'dieną galima pakeisti, užrakinta išlieka');
   await p.click('[data-act=plan]'); await p.waitForTimeout(150);
   check((await p.locator('.day a.nm').evaluateAll(a => a.map(x => x.getAttribute('href'))))[1] === locked, 'sudarant iš naujo užrakinta diena nekinta');
+  // įvairovė: ne daugiau kaip 2 dienos iš tos pačios virtuvės ir skyriaus (7 dienų planai, taip pat vegetariški)
+  const cuisineOf = o => o.split('(')[0].split(',')[0].split(' ir ')[0].normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+  let worst = 0, shortest = 7;
+  for (const veg of [false, true]) {
+    await p.selectOption('#planN', '7');
+    if ((await p.locator('#planVeg').isChecked()) !== veg) await p.click('#planVeg');
+    for (let t = 0; t < 4; t++) {
+      await p.click('[data-act=plan]'); await p.waitForTimeout(120);
+      const hrefs = await p.locator('.day a.nm').evaluateAll(a => a.map(x => x.getAttribute('href').slice(1)));
+      const info = await p.evaluate(ids => ids.map(i => { const r = window.MENU.recipes.find(x => x.id === i); return [r.cat, r.origin] }), hrefs);
+      const cc = {}, cu = {}; info.forEach(([c, o]) => { cc[c] = (cc[c] || 0) + 1; const k = cuisineOf(o); cu[k] = (cu[k] || 0) + 1 });
+      worst = Math.max(worst, ...Object.values(cc), ...Object.values(cu)); shortest = Math.min(shortest, hrefs.length);
+    }
+  }
+  check(worst <= 2, 'savaitės plane ne daugiau kaip 2 dienos iš tos pačios virtuvės ir skyriaus (daugiausia ' + worst + ')');
+  check(shortest >= 5, '7 dienų planai sudaromi ir laikantis įvairovės taisyklės (trumpiausias ' + shortest + ' d.)');
+  if (await p.locator('#planVeg').isChecked()) await p.click('#planVeg');
+  await p.selectOption('#planN', '5'); await p.click('[data-plock="1"]').catch(() => {});
+  await p.click('[data-act=plan]'); await p.waitForTimeout(150);
   const before2 = +(await p.locator('#shopCount').innerText());
   if (await p.locator('[data-act=planshop]').count()) {
     await p.click('[data-act=planshop]'); await p.waitForTimeout(100);

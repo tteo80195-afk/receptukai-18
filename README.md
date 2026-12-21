@@ -1,8 +1,8 @@
 # Skanaus! – „Kas šaldytuve?“
 
-Lietuviška receptų svetainė: pažymite, ką turite šaldytuve, ir matote, kuriuos iš 797 patiekalų (daugiausia Europos virtuvės) galite pagaminti. Prie kiekvieno patiekalo parašyta, ko trūksta ir kuo tai pakeisti (pvz., grietinė → graikiškas jogurtas). Patiekalai iliustruoti generuojamais SVG piešiniais.
+Lietuviška receptų svetainė: pažymite, ką turite šaldytuve, ir matote, kuriuos iš 857 patiekalų (daugiausia Europos virtuvės) galite pagaminti. Prie kiekvieno patiekalo parašyta, ko trūksta ir kuo tai pakeisti (pvz., grietinė → graikiškas jogurtas). Patiekalai iliustruoti generuojamais SVG piešiniais.
 
-Taip pat: recepto patikrinimo būsena (391 sulyginti su ≥2 šaltiniais), maisto saugos langelis (vidinės temperatūros, žali kiaušiniai, pupelės, konservavimas), 14 ES alergenų žymės ir filtras, savaitės planas iš šaldytuvo produktų su bendru pirkinių sąrašu, „Sunaudok pirma“, sezoniniai Lietuvos produktai, paieška be lietuviškų raidžių. Telefone – apatinė navigacija; statinė versija veikia ir be interneto.
+Taip pat: recepto patikrinimo būsena (514 sulyginti su ≥2 šaltiniais), maisto saugos langelis (vidinės temperatūros, žali kiaušiniai, pupelės, konservavimas), 14 ES alergenų žymės ir filtras, savaitės planas iš šaldytuvo produktų (ne daugiau kaip 2 dienos iš tos pačios virtuvės ir skyriaus) su bendru pirkinių sąrašu, „Sunaudok pirma“, sezoniniai Lietuvos produktai, paieška be lietuviškų raidžių. Telefone – apatinė navigacija; statinė versija veikia ir be interneto.
 
 - Gyva versija (Claude artefaktas, privati savininkui): https://claude.ai/artifact/GBeqTEdanEW8uQZspXVvMr
 - Perdavimo dokumentas (architektūra, duomenų schema, žinomos klaidos, kas nebaigta): [docs/PERDAVIMAS.md](docs/PERDAVIMAS.md)
@@ -57,6 +57,7 @@ python3 build/export.py
 - `build.py` iš `data/*.json` sugeneruoja `site/recipes.js` ir `site/details.js` (alergenus ir saugos įspėjimus apskaičiuoja `enrich.py`).
 - `export.py` sukuria `dist/skanaus/` (pilnas HTML dokumentas, duomenys, šriftai, `manifest.webmanifest`, `sw.js` darbui be interneto, `SKAITYK.txt`); su `--zip` dar ir `dist/skanaus-svetaine.zip`.
 - `make audit` (`build/audit.py --write`) – automatinė receptų patikra: `docs/AUDITAS.md`, `docs/SULYGINIMAS.md`, `data/audit.json`.
+- `build/add_recipes.py` – prideda naujus, jau sulygintus receptus su piešiniais ir produktais (`docs/briefs/NEW_BRIEF.md`).
 - `build/apply.py` – pritaiko sulyginimo su šaltiniais ar redaktorių pataisų rezultatus (`docs/briefs/VERIFY_BRIEF.md`).
 
 Pakeitę ką nors `data/` ar `site/`, visada paleiskite `make all` ir užfiksuokite (commit) sugeneruotus `site/recipes.js` ir `dist/skanaus/`.

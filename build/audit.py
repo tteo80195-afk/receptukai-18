@@ -347,7 +347,7 @@ EXTRA_ALIASES = {
 }
 for _k, _v in EXTRA_ALIASES.items():
     ALIASES.setdefault(_k, []).extend(_v)
-EQUIV = [{"actas", "vyno-actas"}, {"sonine", "rukyta-sonine"}]   # vienas kitą pakeičiantys raktai need-truksta patikrai
+EQUIV = [{"actas", "vyno-actas"}, {"sonine", "rukyta-sonine"}, {"cili", "paprikos"}]   # „žalioji čili paprika“ = cili   # vienas kitą pakeičiantys raktai need-truksta patikrai
 STRICT_SKIP = {"sultinys", "sultys", "arbata", "kepimo-milteliai", "sausainiai", "viskis", "duona"}
 
 
