@@ -22,7 +22,7 @@ jo dalijimosi nustatymai nekeičiami.
 - [x] `db` dokumento kelias `data/users/<user.id()>/state` ir laukai `{fridge, fav, shop, staples, v:1}` nekeičiami;
       nauji laukai tik pridedami ir yra nebūtini (sena versija juos ignoruoja).
 - [x] Naršyklės testas: seno formato duomenys įkeliami, matomi ir po naujos versijos įkėlimo nepradingsta.
-- [ ] Artefaktas publikuojamas tuo pačiu slug, galimybės `db` ir `user` paliekamos.
+- [x] Artefaktas publikuojamas tuo pačiu slug, galimybės `db` ir `user` paliekamos.
 
 ## 1 etapas. Receptų patikimumas
 
@@ -72,18 +72,18 @@ jo dalijimosi nustatymai nekeičiami.
 
 ## 4 etapas. Kokybė
 
-- [~] Telefonas pirmiausia (apatinė navigacija ir 40–44 px mygtukai padaryti, likusi peržiūra – 4 etape): apatinė navigacija telefone, didesni paspaudimo plotai (≥44 px), 360 px plotis be
+- [x] Telefonas pirmiausia (apatinė navigacija ir 40–44 px mygtukai padaryti, likusi peržiūra – 4 etape): apatinė navigacija telefone, didesni paspaudimo plotai (≥44 px), 360 px plotis be
       horizontalaus slinkimo.
-- [ ] Veikimas be interneto: be išorinių šriftų (sisteminiai šriftai), statinėje versijoje – service worker
+- [x] Veikimas be interneto: be išorinių šriftų (sisteminiai šriftai), statinėje versijoje – service worker
       ir manifestas; testas, kad po pirmo įkėlimo puslapis atsidaro be tinklo.
-- [ ] Prieinamumas: axe-core patikra testuose (be kritinių ir rimtų pažeidimų), fokusas dialoguose, klaviatūra.
-- [ ] Greitas užsikrovimas: receptų duomenys padalinti į sąrašo dalį ir detales, detalės kraunamos fone;
+- [x] Prieinamumas: axe-core patikra testuose (be kritinių ir rimtų pažeidimų), fokusas dialoguose, klaviatūra.
+- [x] Greitas užsikrovimas: receptų duomenys padalinti į sąrašo dalį ir detales, detalės kraunamos fone;
       matavimas testuose.
 
 ## 5 etapas. Užbaigimas
 
-- [ ] `README.md`, `docs/PERDAVIMAS.md` atnaujinti.
-- [ ] Artefaktas atnaujintas tuo pačiu adresu (tik po žalių testų), nenaudojamos nuotraukos pašalintos.
+- [x] `README.md`, `docs/PERDAVIMAS.md` atnaujinti.
+- [x] Artefaktas atnaujintas tuo pačiu adresu (tik po žalių testų), nenaudojamos nuotraukos pašalintos.
 
 ## Eiga
 
@@ -108,3 +108,8 @@ jo dalijimosi nustatymai nekeičiami.
   sezoniniai Lietuvos produktai (data/seasons.json) – juosta ir filtras, paieška be lietuviškų raidžių su
   linksniais, rašybos klaidomis ir ingredientais. Telefone – apatinė navigacija. Šriftai laikomi kartu su
   svetaine. Artefaktas atnaujintas po 2 etapo (versija 1797852322-5030), senos nuotraukos pašalintos.
+- 2026-12-21, 4 etapas. Receptų duomenys padalinti: pirmam vaizdui reikia ~125 KB (gzip) vietoj ~490 KB, lėtame 4G
+  patiekalai matomi per ~1,5 s; recepto tekstas (details.js) kraunamas fone. Statinė versija: sw.js ir manifestas –
+  veikia be interneto (testas su išjungtu tinklu). Prieinamumas: axe-core be rimtų pažeidimų 24 vaizduose (šviesus /
+  tamsus, telefonas / kompiuteris, receptas, planas, pirkiniai, gaminimo režimas, filtrai); pataisytas rožinės spalvos
+  kontrastas, dialogų fonas `inert`, fokusas gaminimo režime; telefone ≥44 px mygtukai. README ir PERDAVIMAS atnaujinti.

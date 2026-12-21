@@ -1,0 +1,19 @@
+{
+ "name": "Kas šaldytuve? – receptai",
+ "short_name": "Kas šaldytuve",
+ "lang": "lt",
+ "description": "Pažymėkite, ką turite šaldytuve, ir pamatykite, ką galite pagaminti.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#FBF7F8",
+ "theme_color": "#B3124E",
+ "icons": [
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  }
+ ]
+}

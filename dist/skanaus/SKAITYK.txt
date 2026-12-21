@@ -10,5 +10,7 @@ Kaip paskelbti internete nemokamai (pasirinkite vieną būdą):
 
 Atidaryti savo kompiuteryje: dukart spustelėkite index.html.
 
+Be interneto: atidarius svetainę per http(s) bent kartą, ji veikia ir be ryšio (sw.js).
+
 Pastaba: šioje versijoje šaldytuvo produktai, mėgstami ir pirkinių sąrašas saugomi naršyklėje
 (kiekvienas lankytojas turi savo). Sinchronizacija tarp įrenginių veikia tik Claude artefakto versijoje.

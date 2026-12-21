@@ -1,0 +1,7 @@
+{
+  "name": "kas-saldytuve",
+  "private": true,
+  "description": "Testų priklausomybės: axe-core (prieinamumo patikra naršyklės testuose). Playwright naudojamas iš sistemos.",
+  "scripts": { "test": "make test" },
+  "devDependencies": { "axe-core": "4.10.2" }
+}

@@ -16,13 +16,14 @@ class DataTests(unittest.TestCase):
         self.assertGreaterEqual(n, 790)
 
     def test_build_matches_committed(self):
-        text, menu = module("build").build()
-        with open(os.path.join(ROOT, "site", "recipes.js"), encoding="utf-8") as f:
-            committed = f.read()
-        self.assertEqual(text, committed, "site/recipes.js pasenęs: paleiskite python3 build/build.py")
+        files, menu = module("build").build()
+        for name, text in files.items():
+            with open(os.path.join(ROOT, "site", name), encoding="utf-8") as f:
+                committed = f.read()
+            self.assertEqual(text, committed, f"site/{name} pasenęs: paleiskite python3 build/build.py")
 
     def test_every_category_has_recipes(self):
-        text, menu = module("build").build()
+        files, menu = module("build").build()
         cats = {c["key"] for c in menu["cats"]}
         used = {r["cat"] for r in menu["recipes"]}
         self.assertEqual(cats, used)

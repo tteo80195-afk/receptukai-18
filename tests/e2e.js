@@ -9,7 +9,7 @@ if (!fs.existsSync(path.join(dist, 'index.html'))) { console.error('FAIL: nėra 
 const srv = http.createServer((q, r) => {
   let u = decodeURIComponent(q.url.split('?')[0]); if (u === '/') u = '/index.html';
   const f = path.join(dist, u); if (!f.startsWith(dist) || !fs.existsSync(f)) { r.statusCode = 404; return r.end(); }
-  r.setHeader('content-type', ({ '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.woff2': 'font/woff2', '.txt': 'text/plain; charset=utf-8', '.json': 'application/json', '.webmanifest': 'application/manifest+json', '.svg': 'image/svg+xml' })[path.extname(f)] || 'application/octet-stream'); r.end(fs.readFileSync(f));
+  r.setHeader('content-type', ({ '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.woff2': 'font/woff2', '.txt': 'text/plain; charset=utf-8', '.json': 'application/json', '.webmanifest': 'application/manifest+json', '.svg': 'image/svg+xml' })[path.extname(f)] || 'application/octet-stream'); const body = fs.readFileSync(f); if (/gzip/.test(q.headers['accept-encoding'] || '') && !/\.woff2$/.test(f)) { r.setHeader('content-encoding', 'gzip'); return r.end(require('zlib').gzipSync(body)) } r.end(body);
 }).listen(0);
 const base = 'http://localhost:' + srv.address().port + '/';
 const fails = [];
@@ -155,6 +155,48 @@ function check(cond, msg) { if (!cond) fails.push(msg); else console.log('  ok  
     await m.goto(base + h); await m.waitForTimeout(200);
     const o2 = await m.evaluate(() => { const s = document.getElementById('sheet'); return Math.max(document.documentElement.scrollWidth - document.documentElement.clientWidth, s.scrollWidth - s.clientWidth) });
     check(o2 <= 0, 'telefono pločiu be horizontalaus slinkimo: ' + h);
+  }
+  // veikimas be interneto (statinė versija su service worker)
+  {
+    const ctx = await b.newContext({ viewport: { width: 390, height: 844 } });
+    const o = await ctx.newPage(); o.on('pageerror', e => errs.push(e.message));
+    await o.goto(base); await o.evaluate(() => navigator.serviceWorker.ready); await o.reload(); await o.waitForTimeout(500);
+    check(await o.evaluate(() => !!navigator.serviceWorker.controller), 'service worker valdo puslapį');
+    await ctx.setOffline(true);
+    await o.reload(); await o.waitForTimeout(500);
+    check(await o.locator('#grid .dish').count() > 0, 'be interneto rodomas patiekalų sąrašas');
+    await o.goto(base + '#kugelis'); await o.waitForTimeout(500);
+    check(await o.locator('#inglist li').count() > 3, 'be interneto atsidaro receptas su ingredientais');
+    const ext = await o.evaluate(() => performance.getEntriesByType('resource').filter(e => !e.name.startsWith(location.origin)).map(e => e.name));
+    check(ext.length === 0, 'puslapis nekrauna nieko iš kitų serverių ' + (ext.length ? JSON.stringify(ext) : ''));
+    await ctx.close();
+  }
+  // greitas užsikrovimas: pirmam vaizdui reikalingų duomenų dydis ir laikas lėtame ryšyje
+  {
+    const sizes = ['index.html', 'recipes.js', 'draw.js'].map(f => fs.statSync(path.join(dist, f)).size);
+    const zlib = require('zlib');
+    const gz = ['index.html', 'recipes.js', 'draw.js'].reduce((a, f) => a + zlib.gzipSync(fs.readFileSync(path.join(dist, f))).length, 0);
+    check(gz < 160 * 1024, 'pirmam vaizdui reikia ' + Math.round(gz / 1024) + ' KB (gzip) – mažiau nei 160 KB');
+    const ctx = await b.newContext({ viewport: { width: 390, height: 844 } }); const s3 = await ctx.newPage();
+    const cdp = await ctx.newCDPSession(s3);
+    await cdp.send('Network.emulateNetworkConditions', { offline: false, latency: 150, downloadThroughput: 1.6 * 1024 * 1024 / 8, uploadThroughput: 750 * 1024 / 8 });
+    const t0 = Date.now(); await s3.goto(base); await s3.waitForSelector('#grid .dish'); const ms = Date.now() - t0;
+    check(ms < 2500, 'lėtame 4G ryšyje (1,6 Mb/s, 150 ms) patiekalai matomi per ' + ms + ' ms');
+    await ctx.close();
+  }
+  // prieinamumas: axe-core (be kritinių ir rimtų pažeidimų) šviesiame ir tamsiame režime
+  let axeSrc = null; try { axeSrc = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8') } catch (e) { console.log('  SKIP prieinamumo patikra: npm i (axe-core)') }
+  if (axeSrc) for (const scheme of ['light', 'dark']) for (const [w, h] of [[390, 844], [1280, 900]]) for (const view of ['', '#kugelis', '#planas', '#pirkiniai', 'cook', 'filters']) {
+    const ctx = await b.newContext({ viewport: { width: w, height: h }, colorScheme: scheme });
+    const a = await ctx.newPage(); await a.goto(base + (view.startsWith('#') ? view : (view === 'cook' ? '#mesainis' : ''))); await a.waitForTimeout(250);
+    if (view === '#planas') { await a.click('[data-act=plan]'); await a.waitForTimeout(150) }
+    if (view === 'cook') { await a.click('[data-act=cook]'); await a.waitForTimeout(100) }
+    if (view === 'filters') { await a.click('#f-alg'); await a.locator('.pc[data-k="vistienos-krutinele"]').first().click(); await a.waitForTimeout(100) }
+    await a.addScriptTag({ content: axeSrc });
+    const v = await a.evaluate(async () => (await axe.run(document, { resultTypes: ['violations'] })).violations
+      .filter(x => x.impact === 'serious' || x.impact === 'critical').map(x => x.id + ': ' + x.nodes.slice(0, 2).map(n => n.target.join(' ')).join(', ')));
+    check(v.length === 0, 'prieinamumas ' + scheme + ' ' + w + ' ' + (view || 'pradžia') + (v.length ? ' ' + JSON.stringify(v) : ''));
+    await ctx.close();
   }
   check(errs.length === 0, 'nėra JS klaidų ' + (errs.length ? JSON.stringify(errs) : ''));
   await b.close(); srv.close();

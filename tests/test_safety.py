@@ -85,7 +85,7 @@ class SafetyTests(unittest.TestCase):
                 self.assertIn(i, RECIPES, f"{code}: {i}")
 
     def test_built_menu_has_fields(self):
-        text, menu = module("build").build()
+        files, menu = module("build").build()
         r = next(x for x in menu["recipes"] if x["id"] == "tiramisu")
         self.assertIn("kiausiniai-zali", r["sf"])
         self.assertIn("pienas", r["al"])
