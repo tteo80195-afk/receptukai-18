@@ -162,6 +162,8 @@ def _part_minutes(step):
         after = fold(step[m.end():m.end() + 30])
         if re.search(r"\bkas\s*$|likus\s*$|paskutin\w*\s*$|pirm\w*\s*$|kiekvien\w*\s*$|kas\s+\w+\s*$", before):
             continue
+        if re.search(r"\biki\s*$", before) and re.search(r"\bnuo\b", fold(step[:m.start()])):
+            continue  # „nuo 30 min. iki 2 val.“ – skaičiuojama tik apatinė riba
         if re.search(r"\bpo\s*$", before) and not re.match(r"\.?\s*(is|iš) kiekvienos puses", after):
             continue  # „po 2 val. sudėkite“ = praėjus 2 val.
         v = num(m.group(1))
@@ -396,8 +398,7 @@ def audit_recipe(r, prod, stems, meat_keys, loose):
             g = grams(line, density=1.2)
             if g:
                 salt += g
-    water_salt = any(re.search(r"drusk", fold(st)) and re.search(r"vanden", fold(st)) and re.search(r"virk|virin|užvir|uzvir", fold(st))
-                     for st in steps)
+    water_salt = any(re.search(r"drusk", fold(st)) and re.search(r"vanden", fold(st)) for st in steps)  # sūdytas virimo vanduo
     coverage = sum(1 for l in lines if grams(l)) / max(len(lines), 1)
     if mass > 300 and salt and not water_salt and coverage >= 0.6:
         pct = salt / mass * 100

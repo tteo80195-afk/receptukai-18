@@ -74,7 +74,7 @@
 "Žingsniuose minimas „Kava“, bet jo nėra ingredientuose"
 ]
 ],
-"priority": 1.0,
+"priority": 0.3,
 "score": 1
 },
 "airiska-sodos-duona": {
@@ -103,15 +103,9 @@
 },
 "albondigas": {
 "exposure": 0.0,
-"issues": [
-[
-1,
-"ing-nepanaudotas",
-"Ingrediento nėra žingsniuose: „0,5 batono patiekti“"
-]
-],
-"priority": 1.0,
-"score": 1
+"issues": [],
+"priority": 0.0,
+"score": 0
 },
 "aloo-gobi": {
 "exposure": 0.0,
@@ -220,15 +214,9 @@
 },
 "arancini": {
 "exposure": 0.0,
-"issues": [
-[
-1,
-"ing-truksta",
-"Žingsniuose minimas „Grietinėlė“, bet jo nėra ingredientuose"
-]
-],
-"priority": 1.0,
-"score": 1
+"issues": [],
+"priority": 0.0,
+"score": 0
 },
 "arbuzu-salotos": {
 "exposure": 0.0,
@@ -257,7 +245,7 @@
 "arroz-de-pato": {
 "exposure": 0.004,
 "issues": [],
-"priority": 0.12,
+"priority": 0.04,
 "score": 0
 },
 "astuonkojis": {
@@ -275,7 +263,7 @@
 "Žingsniuose minimas „Rūgštynės“, bet jo nėra ingredientuose"
 ]
 ],
-"priority": 1.0,
+"priority": 0.3,
 "score": 1
 },
 "avienos-sonkauliukai": {
@@ -554,7 +542,7 @@
 "Žingsniuose minimas „Alus“, bet jo nėra ingredientuose"
 ]
 ],
-"priority": 2.0,
+"priority": 0.6,
 "score": 2
 },
 "belgiski-vafliai": {
@@ -1015,15 +1003,9 @@
 },
 "burrito": {
 "exposure": 0.0,
-"issues": [
-[
-1,
-"ing-truksta",
-"Žingsniuose minimas „Malta mėsa (kiaulienos ir jautienos)“, bet jo nėra ingredientuose"
-]
-],
-"priority": 1.0,
-"score": 1
+"issues": [],
+"priority": 0.0,
+"score": 0
 },
 "butter-chicken": {
 "exposure": 0.0,
@@ -1333,15 +1315,9 @@
 },
 "cock-a-leekie": {
 "exposure": 0.004,
-"issues": [
-[
-1,
-"ing-nepanaudotas",
-"Ingrediento nėra žingsniuose: „maltų juodųjų pipirų pagal skonį“"
-]
-],
-"priority": 1.12,
-"score": 1
+"issues": [],
+"priority": 0.04,
+"score": 0
 },
 "coq-au-vin": {
 "exposure": 0.0,
@@ -1577,7 +1553,7 @@
 "empanados": {
 "exposure": 0.008,
 "issues": [],
-"priority": 0.24,
+"priority": 0.07,
 "score": 0
 },
 "erienos-navarinas": {
@@ -1998,9 +1974,20 @@
 },
 "gyoza": {
 "exposure": 0.0,
-"issues": [],
-"priority": 0.0,
-"score": 0
+"issues": [
+[
+1,
+"ing-truksta",
+"Žingsniuose minimas „Vištiena (visa ar dalimis)“, bet jo nėra ingredientuose"
+],
+[
+1,
+"ing-truksta",
+"Žingsniuose minimas „Malta vištiena / kalakutiena“, bet jo nėra ingredientuose"
+]
+],
+"priority": 0.6,
+"score": 2
 },
 "gyros-salotos": {
 "exposure": 0.0,
@@ -2011,7 +1998,7 @@
 "Bendras laikas 180 min, o žingsniuose nurodyta tik ≈21 min"
 ]
 ],
-"priority": 1.0,
+"priority": 0.3,
 "score": 1
 },
 "hamburgo-zuvies-keptuve": {
@@ -2041,7 +2028,7 @@
 "huevos-rotos": {
 "exposure": 0.088,
 "issues": [],
-"priority": 2.64,
+"priority": 0.79,
 "score": 0
 },
 "humusas": {
@@ -2106,7 +2093,7 @@
 "Bendras laikas 90 min, o žingsniuose nurodyta tik ≈15 min"
 ]
 ],
-"priority": 1.0,
+"priority": 0.3,
 "score": 1
 },
 "idarytos-cukinijos-su-suriu": {
@@ -2307,15 +2294,9 @@
 },
 "jautienos-tacos": {
 "exposure": 0.0,
-"issues": [
-[
-1,
-"ing-truksta",
-"Žingsniuose minimas „Malta mėsa (kiaulienos ir jautienos)“, bet jo nėra ingredientuose"
-]
-],
-"priority": 1.0,
-"score": 1
+"issues": [],
+"priority": 0.0,
+"score": 0
 },
 "jautienos-tagliata": {
 "exposure": 0.0,
@@ -2385,7 +2366,7 @@
 "Eilutė „600 g kalakutienos krūtinėlės filė“ atrodo kaip „Malta vištiena / kalakutiena“, bet šio produkto nėra žymėse (need)"
 ]
 ],
-"priority": 1.24,
+"priority": 0.37,
 "score": 1
 },
 "kalakutienos-kukuliai-pomidoru-padaze": {
@@ -2408,7 +2389,7 @@
 "Eilutė „800 g kalakutienos krūtinėlės filė (vienu gabalu)“ atrodo kaip „Malta vištiena / kalakutiena“, bet šio produkto nėra žymėse (need)"
 ]
 ],
-"priority": 2.0,
+"priority": 0.6,
 "score": 2
 },
 "kalcone-su-kumpiu-ir-rikota": {
@@ -2467,30 +2448,9 @@
 },
 "kanelonai-su-malta-mesa": {
 "exposure": 0.0,
-"issues": [
-[
-1,
-"ing-truksta",
-"Žingsniuose minimas „Grietinė“, bet jo nėra ingredientuose"
-],
-[
-1,
-"ing-truksta",
-"Žingsniuose minimas „Makaronai (spagečiai, penne)“, bet jo nėra ingredientuose"
-],
-[
-1,
-"ing-truksta",
-"Žingsniuose minimas „Konservuoti pomidorai / pomidorų padažas“, bet jo nėra ingredientuose"
-],
-[
-1,
-"need-be-eilutes",
-"Produktų žymė „makaronai“ neranda ingrediento eilutės"
-]
-],
-"priority": 4.0,
-"score": 4
+"issues": [],
+"priority": 0.0,
+"score": 0
 },
 "kaponata": {
 "exposure": 0.0,
@@ -3268,7 +3228,7 @@
 "Eilutė „2 ančiuvių filė (nebūtinai)“ atrodo kaip „Antis“, bet šio produkto nėra žymėse (need)"
 ]
 ],
-"priority": 1.0,
+"priority": 0.3,
 "score": 1
 },
 "kruasanai": {
@@ -3481,15 +3441,9 @@
 },
 "lenkiska-perliniu-kruopu-sriuba": {
 "exposure": 0.0,
-"issues": [
-[
-1,
-"laikas-suma",
-"Žingsniuose nurodytų laikų suma ≈150 min, o bendras laikas 110 min"
-]
-],
-"priority": 1.0,
-"score": 1
+"issues": [],
+"priority": 0.0,
+"score": 0
 },
 "lenkiska-ziediniu-kopustu-sriuba": {
 "exposure": 0.0,
@@ -3583,7 +3537,7 @@
 "Žingsniuose minimas „Dešrelės“, bet jo nėra ingredientuose"
 ]
 ],
-"priority": 2.84,
+"priority": 0.85,
 "score": 2
 },
 "lohikeitto": {
@@ -3801,7 +3755,7 @@
 "medaus-garstyciu-vistienos-sparneliai": {
 "exposure": 0.004,
 "issues": [],
-"priority": 0.12,
+"priority": 0.04,
 "score": 0
 },
 "medutis": {
@@ -3825,7 +3779,7 @@
 "medziotoju-vistiena": {
 "exposure": 0.008,
 "issues": [],
-"priority": 0.24,
+"priority": 0.07,
 "score": 0
 },
 "melyniu-mafinai": {
@@ -3883,9 +3837,20 @@
 },
 "mesos-vyniotiniai-sluoksniuotoje-tesloje": {
 "exposure": 0.0,
-"issues": [],
-"priority": 0.0,
-"score": 0
+"issues": [
+[
+1,
+"ing-truksta",
+"Žingsniuose minimas „Vištiena (visa ar dalimis)“, bet jo nėra ingredientuose"
+],
+[
+1,
+"ing-truksta",
+"Žingsniuose minimas „Malta vištiena / kalakutiena“, bet jo nėra ingredientuose"
+]
+],
+"priority": 0.6,
+"score": 2
 },
 "midijos": {
 "exposure": 0.0,
@@ -3961,7 +3926,7 @@
 "minksti-kiausiniai-su-skrebuciais": {
 "exposure": 0.044,
 "issues": [],
-"priority": 1.32,
+"priority": 0.4,
 "score": 0
 },
 "miso-sriuba": {
@@ -4215,7 +4180,7 @@
 "normandiska-vistiena-su-obuoliais": {
 "exposure": 0.004,
 "issues": [],
-"priority": 0.12,
+"priority": 0.04,
 "score": 0
 },
 "norvegiska-zuvies-sriuba": {
@@ -4327,15 +4292,9 @@
 },
 "orecchiette-su-brokoliais": {
 "exposure": 0.0,
-"issues": [
-[
-1,
-"ing-nepanaudotas",
-"Ingrediento nėra žingsniuose: „40 g tarkuoto parmezano arba pekorino“"
-]
-],
-"priority": 1.0,
-"score": 1
+"issues": [],
+"priority": 0.0,
+"score": 0
 },
 "orkaiteje-kepta-skumbre-su-darzovemis": {
 "exposure": 0.0,
@@ -4422,7 +4381,7 @@
 "paelja-su-vistiena-ir-juros-gerybemis": {
 "exposure": 0.004,
 "issues": [],
-"priority": 0.12,
+"priority": 0.04,
 "score": 0
 },
 "palak-paneer": {
@@ -4459,18 +4418,13 @@
 "exposure": 0.044,
 "issues": [
 [
-2,
-"kiekis-druska",
-"Druskos ≈103 g (4.6 % visos masės) – gali būti per sūru"
-],
-[
 1,
 "ing-truksta",
 "Žingsniuose minimas „Maltos paprikos“, bet jo nėra ingredientuose"
 ]
 ],
-"priority": 6.32,
-"score": 5
+"priority": 2.32,
+"score": 1
 },
 "pappa-al-pomodoro": {
 "exposure": 0.016,
@@ -4517,7 +4471,7 @@
 "Žingsniuose minimas „Malta mėsa (kiaulienos ir jautienos)“, bet jo nėra ingredientuose"
 ]
 ],
-"priority": 1.0,
+"priority": 0.3,
 "score": 1
 },
 "patatas-bravas": {
@@ -4540,7 +4494,7 @@
 "Eilutė „saldaus aitriųjų paprikų padažo patiekimui“ atrodo kaip „Paprikos“, bet šio produkto nėra žymėse (need)"
 ]
 ],
-"priority": 2.0,
+"priority": 0.6,
 "score": 2
 },
 "pavlova": {
@@ -4719,7 +4673,7 @@
 "Bendras laikas 200 min, o žingsniuose nurodyta tik ≈45 min"
 ]
 ],
-"priority": 1.0,
+"priority": 0.3,
 "score": 1
 },
 "pissaladiere": {
@@ -4842,7 +4796,7 @@
 "Eilutė „1 džiovinta aitrioji paprika (arba 0,5 a. š. čili dribsnių)“ atrodo kaip „Paprikos“, bet šio produkto nėra žymėse (need)"
 ]
 ],
-"priority": 1.6,
+"priority": 0.48,
 "score": 1
 },
 "pollo-en-pepitoria": {
@@ -4940,17 +4894,12 @@
 "issues": [
 [
 1,
-"ing-nepanaudotas",
-"Ingrediento nėra žingsniuose: „500 g maltos kiaulienos ir jautienos“"
-],
-[
-1,
 "need-truksta",
 "Eilutė „500 g maltos kiaulienos ir jautienos“ atrodo kaip „Jautiena (troškinimui)“, bet šio produkto nėra žymėse (need)"
 ]
 ],
-"priority": 2.0,
-"score": 2
+"priority": 0.3,
+"score": 1
 },
 "provanso-jautienos-troskinys": {
 "exposure": 0.004,
@@ -5020,7 +4969,7 @@
 "Žingsniuose nurodytų laikų suma ≈252 min, o bendras laikas 180 min"
 ]
 ],
-"priority": 1.0,
+"priority": 0.3,
 "score": 1
 },
 "ratatouille": {
@@ -5322,7 +5271,7 @@
 "Eilutė „100 g žemės riešutų sviesto (be cukraus)“ atrodo kaip „Sviestas“, bet šio produkto nėra žymėse (need)"
 ]
 ],
-"priority": 1.0,
+"priority": 0.3,
 "score": 1
 },
 "sausainiai-grybukai": {
@@ -6161,7 +6110,7 @@
 "Žingsniuose minimas „Rūgštynės“, bet jo nėra ingredientuose"
 ]
 ],
-"priority": 2.0,
+"priority": 0.6,
 "score": 2
 },
 "tom-yum": {
@@ -6208,7 +6157,7 @@
 "toskanos-stiliaus-vistiena": {
 "exposure": 0.016,
 "issues": [],
-"priority": 0.48,
+"priority": 0.14,
 "score": 0
 },
 "traiskytos-keptos-bulves": {
@@ -6509,7 +6458,7 @@
 "Ingrediento nėra žingsniuose: „2 porai (baltoji ir šviesiai žalia dalis)“"
 ]
 ],
-"priority": 1.84,
+"priority": 0.55,
 "score": 1
 },
 "vedarai": {
@@ -6632,14 +6581,20 @@
 },
 "vista-idaryta-grikiais-ir-grybais": {
 "exposure": 0.0,
-"issues": [],
-"priority": 0.0,
-"score": 0
+"issues": [
+[
+1,
+"laikas-suma",
+"Žingsniuose nurodytų laikų suma ≈233 min, o bendras laikas 150 min"
+]
+],
+"priority": 0.3,
+"score": 1
 },
 "vistiena-cacciatore": {
 "exposure": 0.004,
 "issues": [],
-"priority": 0.12,
+"priority": 0.04,
 "score": 0
 },
 "vistiena-garstyciu-padaze": {
@@ -6657,7 +6612,7 @@
 "Eilutė „150 ml sauso Marsalos vyno“ atrodo kaip „Vyno / balzamiko actas“, bet šio produkto nėra žymėse (need)"
 ]
 ],
-"priority": 1.0,
+"priority": 0.3,
 "score": 1
 },
 "vistiena-parmigiana": {
@@ -6669,19 +6624,19 @@
 "vistiena-piccata": {
 "exposure": 0.004,
 "issues": [],
-"priority": 0.12,
+"priority": 0.04,
 "score": 0
 },
 "vistiena-prancuziskai": {
 "exposure": 0.004,
 "issues": [],
-"priority": 0.12,
+"priority": 0.04,
 "score": 0
 },
 "vistiena-rieslinge": {
 "exposure": 0.004,
 "issues": [],
-"priority": 0.12,
+"priority": 0.04,
 "score": 0
 },
 "vistiena-su-40-cesnako-skilteliu": {
@@ -6699,7 +6654,7 @@
 "vistienos-frikase": {
 "exposure": 0.008,
 "issues": [],
-"priority": 0.24,
+"priority": 0.07,
 "score": 0
 },
 "vistienos-ir-poru-pyragas": {
@@ -6723,7 +6678,7 @@
 "Ingrediento nėra žingsniuose: „0,5 a. š. maltų juodųjų pipirų“"
 ]
 ],
-"priority": 1.0,
+"priority": 0.3,
 "score": 1
 },
 "vistienos-kepeneliu-pastetas": {
@@ -6776,7 +6731,7 @@
 "vistienos-troskinys-su-bulvemis": {
 "exposure": 0.004,
 "issues": [],
-"priority": 0.12,
+"priority": 0.04,
 "score": 0
 },
 "vitello-tonnato": {
@@ -6922,15 +6877,9 @@
 },
 "zaliasis-karis": {
 "exposure": 0.0,
-"issues": [
-[
-1,
-"ing-truksta",
-"Žingsniuose minimas „Grietinėlė“, bet jo nėra ingredientuose"
-]
-],
-"priority": 1.0,
-"score": 1
+"issues": [],
+"priority": 0.0,
+"score": 0
 },
 "zapiekanka": {
 "exposure": 0.004,

@@ -137,8 +137,8 @@ Nebeatkurta (nėra jokios kopijos):
 
 ## 7. Žinomos klaidos ir trūkumai
 
-- **Receptų patikimumas.** 240 iš 797 sulyginti su ≥2 šaltiniais (79 iš jų šioje patikroje, žr. docs/SULYGINIMAS.md),
-  3 – su 1 šaltiniu, 554 – be šaltinių (parašyti pagal kulinarines žinias, peržiūrėti redaktorių ir automatinės patikros).
+- **Receptų patikimumas.** 315 iš 797 sulyginti su ≥2 šaltiniais (154 iš jų šioje patikroje, žr. docs/SULYGINIMAS.md;
+  sulyginti visi receptai su paukštiena, malta mėsa, kepenėlėmis ir žaliais / skystais kiaušiniais), 3 – su 1 šaltiniu, 479 – be šaltinių (parašyti pagal kulinarines žinias, peržiūrėti redaktorių ir automatinės patikros).
   Būsena rodoma prie kiekvieno recepto. Automatinė patikra (docs/AUDITAS.md) turi daug klaidingų aliarmų vidutinės
   svarbos kategorijoje; kritinių ir didelių radinių nebeliko arba jie patikrinti rankiniu būdu.
 - **Alergenai** nustatomi pagal ingredientų sąrašą ir produktų žodyną – ne pagal etiketes; pakaitalai gali keisti alergenus.
@@ -158,7 +158,7 @@ Nebeatkurta (nėra jokios kopijos):
 ## 8. Kas nebaigta / siūlomi kiti žingsniai
 
 1. Toliau lyginti receptus su šaltiniais pagal prioritetą (docs/AUDITAS.md lentelė, docs/briefs/VERIFY_BRIEF.md,
-   `python3 build/apply.py --verify DATA rezultatai.json`): liko 554 nesulyginti ir 3 su 1 šaltiniu.
+   `python3 build/apply.py --verify DATA rezultatai.json`): liko 479 nesulyginti ir 3 su 1 šaltiniu.
 2. Patikrinti sinchronizaciją su tikra paskyra dviejuose įrenginiuose.
 3. Papildyti produktų žodyną trūkstamais produktais ir atitinkamai `need`.
 4. Pagerinti porcijų keitiklį (linksniai, trupmenos).

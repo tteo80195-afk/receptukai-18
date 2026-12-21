@@ -113,3 +113,9 @@ jo dalijimosi nustatymai nekeičiami.
   veikia be interneto (testas su išjungtu tinklu). Prieinamumas: axe-core be rimtų pažeidimų 24 vaizduose (šviesus /
   tamsus, telefonas / kompiuteris, receptas, planas, pirkiniai, gaminimo režimas, filtrai); pataisytas rožinės spalvos
   kontrastas, dialogų fonas `inert`, fokusas gaminimo režime; telefone ≥44 px mygtukai. README ir PERDAVIMAS atnaujinti.
+- 2026-12-21, papildomai. Antras sulyginimo ratas: visi likę 75 saugai svarbūs receptai (paukštiena, malta mėsa,
+  kepenėlės, skysti tryniai) sulyginti su 2–4 šaltiniais – iš viso šioje patikroje 154, su ≥2 šaltiniais 315 receptų.
+  Rasta ir pataisyta: dar 3 receptai su rausvomis kepenėlėmis (šiltos salotos, kepenys berlyniškai, krostiniai),
+  baskiška vištiena su per mažu pomidorų kiekiu, pavasarinių suktinukų išeiga, fajitos marinavimas kambario
+  temperatūroje, kanelonų orkaitės temperatūra; visur pridėti aiškūs iškepimo požymiai. Automatinė patikra:
+  kritinių ir didelių radinių 0. Telefone filtrai – viena slenkama eilutė. Artefakte service worker nebandomas.
