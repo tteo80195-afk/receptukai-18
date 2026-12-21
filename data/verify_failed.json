@@ -7,13 +7,25 @@
   "d": "2026-12-21",
   "n": "Kiekiai (500 g miltų, 1 a. š. sodos, 400 ml pasukų) matyti tik viename šaltinyje; kiti rodė tik temperatūrą, todėl nesulyginta."
  },
+ "baklazanai-su-avinzirniais": {
+  "d": "2026-12-21",
+  "n": "Rastas tik 1 šaltinis su kiekiais (food.com); kitas tinkamas puslapis nepasiekiamas."
+ },
  "bienenstich": {
   "d": "2026-12-21",
   "n": "Rasti receptai skirti skardai (500 g miltų), o kiekiai 26 cm formai šaltiniuose nematyti; nesulyginta."
  },
+ "boerenkool-stamppot": {
+  "d": "2026-12-21",
+  "n": "Rastas tik 1 nepriklausomas šaltinis su kiekiais (ah.nl)."
+ },
  "braskes-su-balzamiko-actu": {
   "d": "2026-12-21",
   "n": "Rastas tik vienas tokio pat būdo receptas su kiekiais; kitas šaltinis braškes kepa, todėl neįskaičiuotas."
+ },
+ "briam": {
+  "d": "2026-12-21",
+  "n": "Rastas tik 1 šaltinis su kiekiais (sbs.com.au); kiti puslapiai nepasiekiami."
  },
  "cannoli": {
   "d": "2026-12-21",
@@ -27,6 +39,26 @@
   "d": "2026-12-21",
   "n": "Nerasta 2 patikimų receptų su kiekiais."
  },
+ "croque-madame": {
+  "d": "2026-12-21",
+  "n": "Paieškoje rasti receptai be aiškiai priskiriamų kiekių (tik vienas su 200 °C), todėl 2 nepriklausomų šaltinių palyginti nepavyko."
+ },
+ "currywurst": {
+  "d": "2026-12-21",
+  "n": "Rasti šaltiniai (saveur.com, sbs.com.au) aprašo padažo sudėtį, bet nepateikia kiekių, todėl palyginti nepavyko."
+ },
+ "danu-bulviu-kose-su-sonine": {
+  "d": "2026-12-21",
+  "n": "Rastas tik 1 šaltinis su kiekiais (1 kg bulvių, 600 g šoninės, 2 svogūnai); antro patikimo nepavyko rasti."
+ },
+ "desreles-sonineje": {
+  "d": "2026-12-21",
+  "n": "Rasti kepimo duomenys (200 °C, 15 min. + glajus) nebuvo aiškiai priskirti konkrečioms svetainėms, todėl šaltiniais jų nelaikome."
+ },
+ "dziovintu-vaisiu-kompotas": {
+  "d": "2026-12-21",
+  "n": "Rasti rusiški uzvaro receptai, bet jų kiekiai paieškos rezultatuose nebuvo priskirti konkrečioms svetainėms, todėl palyginti nepavyko."
+ },
  "fideua": {
   "d": "2026-12-21",
   "n": "Nerasta 2 patikimų receptų su kiekiais."
@@ -35,6 +67,10 @@
   "d": "2026-12-21",
   "n": "Namų recepto su kiekiais iš dviejų nepriklausomų šaltinių nerasta."
  },
+ "graikiska-frape-kava": {
+  "d": "2026-12-21",
+  "n": "Rasti receptai (leitesculinaria.com, mygreekdish.com) paieškoje be aiškiai priskiriamų kiekių, todėl palyginti nepavyko."
+ },
  "graikiska-manu-chalva": {
   "d": "2026-12-21",
   "n": "Rasta tik bendra proporcija 1:2:3:4 be aiškiai priskiriamų šaltinių su kiekiais; nesulyginta."
@@ -42,6 +78,10 @@
  "grikiai-pirkliskai": {
   "d": "2026-12-21",
   "n": "Rastas tik 1 patikimas šaltinis su kiekiais."
+ },
+ "grikiai-su-grybais": {
+  "d": "2026-12-21",
+  "n": "Rastas tik 1 patikimas šaltinis su kiekiais (180 g grikių ir 450 ml vandens); antro nepriklausomo nepavyko rasti."
  },
  "grogas": {
   "d": "2026-12-21",
@@ -67,6 +107,10 @@
   "d": "2026-12-21",
   "n": "Rastas tik 1 šaltinis su kiekiais, orkaitės temperatūros patvirtinti nepavyko."
  },
+ "imam-bayildi": {
+  "d": "2026-12-21",
+  "n": "Rasti kepimo duomenys (175–200 °C, 30–70 min.) paieškoje dažniausiai nebuvo priskirti konkrečioms svetainėms, todėl 2 šaltinių palyginti nepavyko."
+ },
  "imbierine-arbata": {
   "d": "2026-12-21",
   "n": "Rasti kiekiai nepriskirti konkrečioms svetainėms, todėl 2 nepriklausomų šaltinių patvirtinti nepavyko."
@@ -75,6 +119,10 @@
   "d": "2026-12-21",
   "n": "Nerasta 2 šaltinių būtent šiam receptui su kiekiais."
  },
+ "keptos-strimeles-su-bulviu-kose": {
+  "d": "2026-12-21",
+  "n": "Nerasta 2 nepriklausomų to paties būdo (su krapų sviestu sluoksniuotų) receptų su kiekiais."
+ },
  "kiaulienos-nugarine-su-obuoliais": {
   "d": "2026-12-21",
   "n": "Rastas tik 1 šaltinis su kiekiais, antro patikrinti nepavyko."
@@ -82,6 +130,10 @@
  "kiausinis-duonos-skyleje": {
   "d": "2026-12-21",
   "n": "Rasti šaltiniai nurodo tik būdą be aiškių kiekių, todėl receptas paliktas nesulygintas."
+ },
+ "krabu-misraine": {
+  "d": "2026-12-21",
+  "n": "Rastas tik 1 patikimas šaltinis su kiekiais."
  },
  "krabu-pyrageliai": {
   "d": "2026-12-21",
@@ -98,6 +150,10 @@
  "kriausiu-ir-migdolu-tarta": {
   "d": "2026-12-21",
   "n": "Rastas tik 1 šaltinis su kiekiais (lhotellerie-restauration.fr), jo migdolų kremas sutampa; antro nepriklausomo šaltinio nepavyko patvirtinti."
+ },
+ "kroketai": {
+  "d": "2026-12-21",
+  "n": "Rastas tik 1 šaltinis su kiekiais; kiti puslapiai neprieinami arba aprašo kitokį patiekalą."
  },
  "kulajda": {
   "d": "2026-12-21",
