@@ -1,0 +1,90 @@
+# Darbo planas: „Kas šaldytuve?“ (receptai 18)
+
+Pradėta 2026-12-21. Užduotis – iš savininko pokalbio: patikimumas, sauga, kasdienis naudingumas, kokybė.
+Po kiekvieno etapo: `make all && make test`, commit, push į `claude/clever-goodall-t8sg6u`.
+Artefaktas (https://claude.ai/artifact/GBeqTEdanEW8uQZspXVvMr) atnaujinamas tuo pačiu adresu tik kai visi testai praeina;
+jo dalijimosi nustatymai nekeičiami.
+
+Žymėjimas: `[x]` padaryta, `[ ]` nepadaryta, `[~]` padaryta iš dalies (paaiškinta šalia).
+
+## Pradinė būsena (patikrinta 2026-12-21)
+
+- `make all` ir `make test` praeina: 797 receptai, 240 produktų, 13 naršyklės testų.
+- Šaltiniai: 149 receptai sulyginti su ≥3 šaltiniais, 16 – su 1–2, 632 – be šaltinių.
+- Artefakto versija 1796027553-63c5 sutampa su repozitorija (draw.js, recipes.js baitas į baitą);
+  deklaruotos galimybės `db` ir `user`; artefakte dar 298 nenaudojamos senos nuotraukos `img/*.webp`.
+- Savininko dokumento `data/users/<id>/state` artefakto duomenų bazėje dar nėra, taigi jo šaldytuvas, mėgstami ir
+  pirkiniai šiuo metu gyvena naršyklės `localStorage` (raktai `skanaus.*`). Jų pavadinimai ir formatas negali keistis.
+
+## Vartotojo duomenų išsaugojimo taisyklės (galioja visiems etapams)
+
+- [ ] Esami `localStorage` raktai (`skanaus.fridge`, `fav`, `staples`, `shop`, `chk.<id>`) ir jų formatas nekeičiami.
+- [ ] `db` dokumento kelias `data/users/<user.id()>/state` ir laukai `{fridge, fav, shop, staples, v:1}` nekeičiami;
+      nauji laukai tik pridedami ir yra nebūtini (sena versija juos ignoruoja).
+- [ ] Naršyklės testas: seno formato duomenys įkeliami, matomi ir po naujos versijos įkėlimo nepradingsta.
+- [ ] Artefaktas publikuojamas tuo pačiu slug, galimybės `db` ir `user` paliekamos.
+
+## 1 etapas. Receptų patikimumas
+
+- [ ] `build/audit.py`: automatinė patikra, kuri randa įtartinus receptus:
+  - [ ] neįtikėtini kiekiai (druskos, mielių, želatinos, cukraus santykis su miltais / skysčiu, kiekis porcijai);
+  - [ ] laikai: žingsnių laikų suma didesnė už bendrą laiką, marinavimas per naktį neįskaičiuotas, prep > total;
+  - [ ] temperatūros: orkaitė už 50–300 °C ribų, kepimas be temperatūros, mėsa be aiškaus iškepimo požymio;
+  - [ ] ingredientas be žingsnio ir žingsnyje minimas produktas, kurio nėra ingredientuose;
+  - [ ] klaidingos vegetariškumo žymės (mėsa, žuvis, želatina, sultinys, ančiuvių padažas su `veg: true`;
+        `veg: false` be jokio gyvūninio produkto);
+  - [ ] `need` neatitinka ingredientų (produkto raktas be eilutės ir atvirkščiai).
+- [ ] Ataskaita `docs/AUDITAS.md` (sugeneruota): kiek ir kokių įspėjimų, rizikos balas, 50 rizikingiausių.
+- [ ] Klaidos, kurias galima ištaisyti be šaltinių (akivaizdžios: vegetariškumas, need, laikų suma), ištaisytos.
+- [ ] Patikrinimo būsena duomenyse: laukas `chk` = `{d: data, n: pastaba}` receptams, sulygintiems šioje sesijoje;
+      `validate.py` reikalauja, kad `chk` turintis receptas turėtų ≥2 šaltinius.
+- [ ] Būsena rodoma kortelėje ir recepto viršuje, aiškiai atskiriant:
+      „Sulygintas su N šaltiniais (data)“, „Remtasi 1 šaltiniu“, „Nesulygintas su šaltiniais“.
+      Nesulyginti niekur nevadinami patikrintais; filtras „Tik sulyginti“.
+- [ ] Rizikingiausi ir populiariausi receptai sulyginti su ≥2 šaltiniais, `src` užpildytas tik tikrai skaitytais
+      domenais, tekstas savais žodžiais (žr. `docs/SULYGINIMAS.md`, ten kiekvieno recepto pakeitimai).
+- [ ] Testai: `audit.py` ant sąmoningai blogų pavyzdžių randa klaidas; ant duomenų – nėra „kritinių“ įspėjimų.
+
+## 2 etapas. Sauga
+
+- [ ] Vidinės temperatūros mėsai, paukštienai, maltai mėsai, žuviai: duomenys `data/safety.json` su šaltiniais,
+      priskyrimas receptams pagal produktus, langelis recepto puslapyje ir gaminimo režime.
+- [ ] Įspėjimai: žali / nepakankamai termiškai apdoroti kiaušiniai; sausos pupelės (mirkymas ir intensyvus virimas);
+      konservavimas ir marinavimas stiklainiuose (botulizmas, rūgštingumas, laikymas); papildomai – žalia žuvis,
+      medus kūdikiams, virtų ryžių laikymas, laukiniai grybai, alkoholis.
+- [ ] 14 ES alergenų: kiekvienam produktui priskirti alergenai (`data/allergens.json`), papildomos taisyklės pagal
+      ingredientų tekstą (sojų padažas, Vorčesterio padažas, vynas, garstyčios…); žymės recepte, filtras
+      „Be alergenų: …“ (išsaugomas), perspėjimas tikrinti etiketes.
+- [ ] Testai: kiekvienas produktas turi alergenų įrašą; žinomi receptai gauna teisingas žymes; filtras veikia.
+
+## 3 etapas. Kasdienis naudingumas
+
+- [ ] Savaitės planas iš to, kas yra šaldytuve: 3–7 dienos, įvairūs skyriai ir pagrindiniai produktai,
+      pirmiausia sunaudojami greitai gendantys, galima pakeisti / užrakinti dieną; planas išsaugomas.
+- [ ] Bendras pirkinių sąrašas visam planui: trūkstami produktai sujungti, prie kiekvieno – kuriems patiekalams ir
+      kiekiai iš receptų; vienu mygtuku į pirkinių sąrašą.
+- [ ] „Sunaudok pirma“: greitai gendantys produktai pažymėti duomenyse; vartotojas pažymi, ką reikia sunaudoti
+      pirma; tokie patiekalai iškeliami į viršų ir į plano pradžią.
+- [ ] Sezoniniai Lietuvos produktai: mėnesių kalendorius (`data/seasons.json`), „Dabar sezonas“ juosta ir filtras.
+- [ ] Greita paieška be lietuviškų raidžių (cepelinai = cepelinai, saltibarsciai = šaltibarščiai), linksnių
+      tolerancija (cepelinų, bulvių), paieška ir pagal ingredientus, rašybos klaidų tolerancija.
+- [ ] Testai kiekvienai funkcijai (naršyklėje).
+
+## 4 etapas. Kokybė
+
+- [ ] Telefonas pirmiausia: apatinė navigacija telefone, didesni paspaudimo plotai (≥44 px), 360 px plotis be
+      horizontalaus slinkimo.
+- [ ] Veikimas be interneto: be išorinių šriftų (sisteminiai šriftai), statinėje versijoje – service worker
+      ir manifestas; testas, kad po pirmo įkėlimo puslapis atsidaro be tinklo.
+- [ ] Prieinamumas: axe-core patikra testuose (be kritinių ir rimtų pažeidimų), fokusas dialoguose, klaviatūra.
+- [ ] Greitas užsikrovimas: receptų duomenys padalinti į sąrašo dalį ir detales, detalės kraunamos fone;
+      matavimas testuose.
+
+## 5 etapas. Užbaigimas
+
+- [ ] `README.md`, `docs/PERDAVIMAS.md` atnaujinti.
+- [ ] Artefaktas atnaujintas tuo pačiu adresu (tik po žalių testų), nenaudojamos nuotraukos pašalintos.
+
+## Eiga
+
+Įrašai po kiekvieno etapo (data, kas padaryta, testų rezultatas, commit).
