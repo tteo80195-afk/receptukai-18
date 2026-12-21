@@ -63,8 +63,10 @@ def main(argv):
                 log.append((rid, "sulygintas", note))
             else:
                 log.append((rid, "pataisyta", ", ".join(sorted(changes))))
-    with open(path, "w", encoding="utf-8") as f:
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
         json.dump(recipes, f, ensure_ascii=False, indent=1)  # tas pats formatas kaip originale
+    os.replace(tmp, path)  # atomiškai: skaitantys niekada nemato pusiau įrašyto failo
     for x in log:
         print(" | ".join(x))
     print(f"Pritaikyta: {sum(1 for x in log if x[1] != 'nepavyko')}, nepavyko: {sum(1 for x in log if x[1] == 'nepavyko')}")

@@ -577,6 +577,30 @@ def report(rows):
     return "\n".join(lines) + "\n"
 
 
+def verify_report():
+    """docs/SULYGINIMAS.md: kurie receptai sulyginti su šaltiniais, su kuo ir kas pakeista."""
+    recipes = load("recipes.json")
+    chk = [r for r in recipes if r.get("chk")]
+    old = [r for r in recipes if not r.get("chk") and len(r["src"]) >= 2]
+    one = [r for r in recipes if len(r["src"]) == 1]
+    none = [r for r in recipes if not r["src"]]
+    lines = ["# Receptų sulyginimas su šaltiniais", "",
+             "Sugeneruota `python3 build/audit.py --write` iš `data/recipes.json`. Nekeiskite rankomis.", "",
+             "Sulygintu vadinamas tik receptas, palygintas bent su 2 nepriklausomais receptais kitose svetainėse "
+             "(kiekiai, santykiai, temperatūros, laikai, išeiga). Recepto tekstas visada parašytas savais žodžiais; "
+             "`src` – tik domenai, kurių puslapiai tikrai perskaityti. Instrukcija: `docs/briefs/VERIFY_BRIEF.md`.", "",
+             "| Būsena | Receptų |", "|---|---|",
+             f"| Sulyginta šioje patikroje (`chk`) | {len(chk)} |",
+             f"| Sulyginta rašant pirmąją versiją (≥2 šaltiniai, be `chk`) | {len(old)} |",
+             f"| Remtasi 1 šaltiniu (nelaikoma sulygintu) | {len(one)} |",
+             f"| Nesulyginta | {len(none)} |", "",
+             "## Sulyginta šioje patikroje", "",
+             "| Receptas | Data | Šaltiniai | Ką palyginome ir pakeitėme |", "|---|---|---|---|"]
+    for r in sorted(chk, key=lambda r: r["name"]):
+        lines.append(f"| {r['name']} (`{r['id']}`) | {r['chk']['d']} | {', '.join(r['src'])} | {r['chk']['n'].replace('|', '/')} |")
+    return "\n".join(lines) + "\n"
+
+
 def main():
     rows = run()
     if "--id" in sys.argv:
@@ -599,7 +623,9 @@ def main():
         with open(os.path.join(ROOT, "data", "audit.json"), "w", encoding="utf-8") as f:
             json.dump(slim, f, ensure_ascii=False, indent=0, sort_keys=True)
             f.write("\n")
-        print("Įrašyta: docs/AUDITAS.md, data/audit.json")
+        with open(os.path.join(ROOT, "docs", "SULYGINIMAS.md"), "w", encoding="utf-8") as f:
+            f.write(verify_report())
+        print("Įrašyta: docs/AUDITAS.md, docs/SULYGINIMAS.md, data/audit.json")
     return 0
 
 

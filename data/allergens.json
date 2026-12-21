@@ -1,0 +1,691 @@
+{
+ "codes": {
+  "gliutenas": [
+   "Gliutenas",
+   "Javai su gliutenu: kviečiai (ir spelta), rugiai, miežiai, avižos"
+  ],
+  "vezes": [
+   "Vėžiagyviai",
+   "Krevetės, krabai, omarai ir kt."
+  ],
+  "kiausiniai": [
+   "Kiaušiniai",
+   "Kiaušiniai ir jų produktai"
+  ],
+  "zuvis": [
+   "Žuvis",
+   "Žuvis ir jos produktai (ir žuvų padažas, ančiuviai)"
+  ],
+  "zemes-riesutai": [
+   "Žemės riešutai",
+   "Žemės riešutai ir jų produktai"
+  ],
+  "soja": [
+   "Soja",
+   "Sojos pupelės ir jų produktai (sojų padažas, tofu, miso)"
+  ],
+  "pienas": [
+   "Pienas",
+   "Pienas ir pieno produktai (ir laktozė)"
+  ],
+  "riesutai": [
+   "Riešutai",
+   "Migdolai, lazdyno, graikiniai, anakardžių, pekano, Brazilijos, pistacijų, makadamijų riešutai"
+  ],
+  "salierai": [
+   "Salierai",
+   "Salierai ir jų produktai"
+  ],
+  "garstycios": [
+   "Garstyčios",
+   "Garstyčios ir jų produktai"
+  ],
+  "sezamas": [
+   "Sezamas",
+   "Sezamų sėklos ir jų produktai"
+  ],
+  "sulfitai": [
+   "Sulfitai",
+   "Sieros dioksidas ir sulfitai (> 10 mg/kg): vynas, vyno actas, džiovinti vaisiai"
+  ],
+  "lubinai": [
+   "Lubinai",
+   "Lubinai ir jų produktai"
+  ],
+  "moliuskai": [
+   "Moliuskai",
+   "Midijos, kalmarai, aštuonkojai, šukutės ir kt."
+  ]
+ },
+ "products": {
+  "bulves": [],
+  "svogunai": [],
+  "raudonieji-svogunai": [],
+  "cesnakai": [],
+  "morkos": [],
+  "burokeliai": [],
+  "kopustai": [],
+  "raudonieji-kopustai": [],
+  "kiniskieji-kopustai": [],
+  "rauginti-kopustai": [],
+  "ziediniai-kopustai": [],
+  "brokoliai": [],
+  "briuselio-kopustai": [],
+  "kopustai-lapiniai": [],
+  "pomidorai": [],
+  "vysniniai-pomidorai": [],
+  "agurkai": [],
+  "rauginti-agurkai": [],
+  "paprikos": [],
+  "cili": [],
+  "cukinijos": [],
+  "baklazanai": [],
+  "moliugai": [],
+  "porai": [],
+  "salierai-gumbiniai": [
+   "salierai"
+  ],
+  "salierai-lapkotiniai": [
+   "salierai"
+  ],
+  "pastarnokai": [],
+  "ridikeliai": [],
+  "ridikai": [],
+  "ropes": [],
+  "krienai": [],
+  "batatai": [],
+  "kukuruzai": [],
+  "zirneliai": [],
+  "sparagines-pupeles": [],
+  "sparagai": [],
+  "spinatai": [],
+  "rugstynes": [],
+  "salotos": [],
+  "rukola": [],
+  "svogunu-laiskai": [],
+  "pievagrybiai": [],
+  "miskos-grybai": [],
+  "dziovinti-grybai": [],
+  "alyvuoges": [],
+  "kapareliai": [],
+  "avokadai": [],
+  "obuoliai": [],
+  "kriauses": [],
+  "citrinos": [],
+  "laimai": [],
+  "apelsinai": [],
+  "bananai": [],
+  "braskes": [],
+  "avietes": [],
+  "melynes": [],
+  "spanguoles": [],
+  "bruknes": [],
+  "serbentai": [],
+  "vysnios": [],
+  "slyvos": [],
+  "persikai": [],
+  "abrikosai": [],
+  "vynuoges": [],
+  "arbuzai": [],
+  "mangai": [],
+  "ananasai": [],
+  "granatai": [],
+  "figos": [],
+  "razinos": [],
+  "dziovintos-slyvos": [],
+  "dziovinti-abrikosai": [],
+  "saldytos-uogos": [],
+  "kiauliena": [],
+  "kiaulienos-nugarine": [],
+  "kiaulienos-sonkauliai": [],
+  "kiaulienos-karka": [],
+  "jautiena": [],
+  "jautienos-kepsnys": [],
+  "versiena": [],
+  "aviena": [],
+  "malta-mesa": [],
+  "malta-jautiena": [],
+  "sonine": [],
+  "rukyta-sonine": [],
+  "kumpis": [],
+  "rukyta-desra": [],
+  "desreles": [],
+  "kepenys": [],
+  "kiaulienos-zarnos": [],
+  "vistiena": [],
+  "vistienos-krutinele": [],
+  "vistienos-slauneles": [],
+  "vistienos-sparneliai": [],
+  "malta-vistiena": [],
+  "kalakutiena": [],
+  "antis": [],
+  "zasis": [],
+  "vistienos-kepeneles": [],
+  "lasisa": [
+   "zuvis"
+  ],
+  "rukyta-lasisa": [
+   "zuvis"
+  ],
+  "menke": [
+   "zuvis"
+  ],
+  "upetakis": [
+   "zuvis"
+  ],
+  "silke": [
+   "zuvis"
+  ],
+  "skumbre": [
+   "zuvis"
+  ],
+  "karpis": [
+   "zuvis"
+  ],
+  "lydeka": [
+   "zuvis"
+  ],
+  "tunas": [
+   "zuvis"
+  ],
+  "sardines": [
+   "zuvis"
+  ],
+  "krevetes": [
+   "vezes"
+  ],
+  "midijos": [
+   "moliuskai"
+  ],
+  "kalmarai": [
+   "moliuskai"
+  ],
+  "krabu-lazdeles": [
+   "zuvis"
+  ],
+  "kiausiniai": [
+   "kiausiniai"
+  ],
+  "pienas": [
+   "pienas"
+  ],
+  "grietine": [
+   "pienas"
+  ],
+  "grietinele": [
+   "pienas"
+  ],
+  "kefyras": [
+   "pienas"
+  ],
+  "jogurtas": [
+   "pienas"
+  ],
+  "graikiskas-jogurtas": [
+   "pienas"
+  ],
+  "varske": [
+   "pienas"
+  ],
+  "sviestas": [
+   "pienas"
+  ],
+  "kietasis-suris": [
+   "pienas"
+  ],
+  "parmezanas": [
+   "pienas"
+  ],
+  "mocarela": [
+   "pienas"
+  ],
+  "feta": [
+   "pienas"
+  ],
+  "kreminis-suris": [
+   "pienas"
+  ],
+  "rikota": [
+   "pienas"
+  ],
+  "lydytas-suris": [
+   "pienas"
+  ],
+  "pelesinis-suris": [
+   "pienas"
+  ],
+  "ozkos-suris": [
+   "pienas"
+  ],
+  "kondensuotas-pienas": [
+   "pienas"
+  ],
+  "kvietiniai-miltai": [
+   "gliutenas"
+  ],
+  "ruginiai-miltai": [
+   "gliutenas"
+  ],
+  "krakmolas": [],
+  "ryziai": [],
+  "rizoto-ryziai": [],
+  "grikiai": [],
+  "perlines-kruopos": [
+   "gliutenas"
+  ],
+  "manai": [
+   "gliutenas"
+  ],
+  "aviziniai-dribsniai": [
+   "gliutenas"
+  ],
+  "kuskusas": [
+   "gliutenas"
+  ],
+  "kinva": [],
+  "makaronai": [
+   "gliutenas"
+  ],
+  "lakstiniai-makaronai": [
+   "gliutenas",
+   "kiausiniai"
+  ],
+  "lazanijos-lakstai": [
+   "gliutenas"
+  ],
+  "duona": [
+   "gliutenas"
+  ],
+  "rugine-duona": [
+   "gliutenas"
+  ],
+  "batonas": [
+   "gliutenas"
+  ],
+  "dziuveseliai": [
+   "gliutenas"
+  ],
+  "tortilijos": [
+   "gliutenas"
+  ],
+  "sluoksniuota-tesla": [
+   "gliutenas"
+  ],
+  "mieles": [],
+  "sausainiai": [
+   "gliutenas"
+  ],
+  "pupeles": [],
+  "avinzirniai": [],
+  "lesiai": [],
+  "zirniai": [],
+  "graikiniai-riesutai": [
+   "riesutai"
+  ],
+  "migdolai": [
+   "riesutai"
+  ],
+  "lazdyno-riesutai": [
+   "riesutai"
+  ],
+  "zemes-riesutai": [
+   "zemes-riesutai"
+  ],
+  "pusies-riesutai": [],
+  "saulegrazos": [],
+  "aguonos": [],
+  "kokosu-drozles": [],
+  "pomidoru-pasta": [],
+  "pomidorai-konservuoti": [],
+  "majonezas": [
+   "kiausiniai"
+  ],
+  "garstycios": [
+   "garstycios"
+  ],
+  "kecupas": [],
+  "sojos-padazas": [
+   "soja",
+   "gliutenas"
+  ],
+  "vyno-actas": [
+   "sulfitai"
+  ],
+  "actas": [],
+  "alyvuogiu-aliejus": [],
+  "sultinys": [],
+  "kokosu-pienas": [],
+  "medus": [],
+  "uogiene": [],
+  "tahinis": [
+   "sezamas"
+  ],
+  "pesto": [
+   "pienas",
+   "riesutai"
+  ],
+  "marinuoti-agurkai": [],
+  "druska": [],
+  "pipirai": [],
+  "krapai": [],
+  "petrazoles": [],
+  "bazilikas": [],
+  "kalendra": [],
+  "metos": [],
+  "ciobreliai": [],
+  "rozmarinai": [],
+  "raudonelis": [],
+  "lauro-lapai": [],
+  "saldzioji-paprika": [],
+  "kmynai": [],
+  "kuminai": [],
+  "cinamonas": [],
+  "vanile": [],
+  "imbieras": [],
+  "muskatas": [],
+  "kario-prieskoniai": [],
+  "kvapieji-pipirai": [],
+  "gvazdikeliai": [],
+  "cukrus": [],
+  "aliejus": [],
+  "kepimo-milteliai": [],
+  "cukraus-pudra": [],
+  "rudasis-cukrus": [],
+  "juodasis-sokoladas": [],
+  "pieninis-sokoladas": [
+   "pienas"
+  ],
+  "kakava": [],
+  "zelatina": [],
+  "kava": [],
+  "arbata": [],
+  "baltasis-vynas": [
+   "sulfitai"
+  ],
+  "raudonasis-vynas": [
+   "sulfitai"
+  ],
+  "alus": [
+   "gliutenas"
+  ],
+  "romas": [],
+  "sultys": [],
+  "mineralinis-vanduo": [],
+  "filo-tesla": [
+   "gliutenas"
+  ],
+  "ledai": [
+   "pienas",
+   "kiausiniai"
+  ],
+  "viskis": [],
+  "kardamonas": [],
+  "safranas": [],
+  "kukuruzu-kruopos": [],
+  "salavijai": [],
+  "kario-pasta": [],
+  "grikiu-miltai": [],
+  "soros": [],
+  "zalioji-papaja": [],
+  "zuvu-padazas": [
+   "zuvis"
+  ],
+  "miso-pasta": [
+   "soja"
+  ],
+  "tofu": [
+   "soja"
+  ],
+  "suktinuku-tesla": [
+   "gliutenas"
+  ],
+  "astrus-padazas": [],
+  "ryziu-popierius": [],
+  "vynuogiu-lapai": [],
+  "nori": [],
+  "astuonkojai": [
+   "moliuskai"
+  ],
+  "juros-sukutes": [
+   "moliuskai"
+  ]
+ },
+ "maybe": {
+  "krabu-lazdeles": [
+   "kiausiniai",
+   "gliutenas",
+   "vezes",
+   "soja"
+  ],
+  "majonezas": [
+   "garstycios"
+  ],
+  "sultinys": [
+   "salierai",
+   "gliutenas"
+  ],
+  "kario-pasta": [
+   "vezes",
+   "zuvis"
+  ],
+  "kario-prieskoniai": [
+   "garstycios",
+   "salierai"
+  ],
+  "desreles": [
+   "gliutenas",
+   "soja",
+   "garstycios",
+   "salierai",
+   "pienas"
+  ],
+  "rukyta-desra": [
+   "gliutenas",
+   "soja",
+   "garstycios",
+   "salierai",
+   "pienas"
+  ],
+  "kumpis": [
+   "soja"
+  ],
+  "dziovinti-abrikosai": [
+   "sulfitai"
+  ],
+  "razinos": [
+   "sulfitai"
+  ],
+  "dziovintos-slyvos": [
+   "sulfitai"
+  ],
+  "juodasis-sokoladas": [
+   "pienas",
+   "soja"
+  ],
+  "pieninis-sokoladas": [
+   "soja",
+   "riesutai"
+  ],
+  "sausainiai": [
+   "pienas",
+   "kiausiniai",
+   "soja"
+  ],
+  "sluoksniuota-tesla": [
+   "pienas"
+  ],
+  "kecupas": [
+   "salierai"
+  ],
+  "astrus-padazas": [
+   "zuvis"
+  ],
+  "romas": [
+   "sulfitai"
+  ],
+  "duona": [
+   "soja",
+   "sezamas"
+  ],
+  "batonas": [
+   "soja",
+   "sezamas"
+  ],
+  "kokosu-drozles": [
+   "sulfitai"
+  ],
+  "miso-pasta": [
+   "gliutenas"
+  ],
+  "pusies-riesutai": [
+   "riesutai"
+  ]
+ },
+ "text": [
+  [
+   "kviet|ruginių milt|ruginė|speltos|miežių|bulgur|kuskus|manų|seitan|alaus|alus|džiūvėsėl|panko|batono|duonos|sausain|lavaš|tortilij|makaron|lakštin|vermišel|spagečių|lazanij|blyn|pyragėl|tešl",
+   [
+    "gliutenas"
+   ],
+   0
+  ],
+  [
+   "avižų|avižin",
+   [
+    "gliutenas"
+   ],
+   0
+  ],
+  [
+   "krevet|krab|omar|langust|vėžių|vėžiagyv",
+   [
+    "vezes"
+   ],
+   0
+  ],
+  [
+   "kiaušin|trynio|trynių|baltymo|baltymų|majonez",
+   [
+    "kiausiniai"
+   ],
+   0
+  ],
+  [
+   "žuv|ančiuv|lašiš|menk|silk|skumbr|tun[oų]\\b|sardin|upėtak|\\bkarp|lydek|starki|dorad|plekšn|strimel|šprot|bakal|Vorčesterio|vorčesterio",
+   [
+    "zuvis"
+   ],
+   0
+  ],
+  [
+   "žemės riešut|arachi",
+   [
+    "zemes-riesutai"
+   ],
+   0
+  ],
+  [
+   "soj|tofu|miso|edamam",
+   [
+    "soja"
+   ],
+   0
+  ],
+  [
+   "pien|grietin|kefyr|jogurt|varšk|sviest|sūr|parmezan|pekorin|mocarel|maskarpon|rikot|fet[aos]\\b|ledų|ledai|kondensuot|ghi|lydyt",
+   [
+    "pienas"
+   ],
+   0
+  ],
+  [
+   "migdol|lazdyno|graikin\\w* riešut|anakard|pekano|pistacij|makadam|Brazilijos riešut|riešutų mišin|kapotų riešutų|riešutų",
+   [
+    "riesutai"
+   ],
+   0
+  ],
+  [
+   "saliero|salierų|salierai|salierą",
+   [
+    "salierai"
+   ],
+   0
+  ],
+  [
+   "garstyč",
+   [
+    "garstycios"
+   ],
+   0
+  ],
+  [
+   "sezam|tahin",
+   [
+    "sezamas"
+   ],
+   0
+  ],
+  [
+   "vyno|vynas|vyną|šampan|prosek|sidro|marsal|cheres|portveino|vermuto|džiovint\\w* abrikos|razin",
+   [
+    "sulfitai"
+   ],
+   0
+  ],
+  [
+   "lubin",
+   [
+    "lubinai"
+   ],
+   0
+  ],
+  [
+   "midij|kalmar|aštuonkoj|šukut|moliusk|sraig|vongol|austr(ė|ių|es|e)\\b",
+   [
+    "moliuskai"
+   ],
+   0
+  ],
+  [
+   "sultin|buljon",
+   [
+    "salierai"
+   ],
+   1
+  ],
+  [
+   "Vorčesterio|vorčesterio",
+   [
+    "gliutenas"
+   ],
+   1
+  ],
+  [
+   "dešr|dešrel|sosis|chorizo|salami",
+   [
+    "gliutenas",
+    "soja",
+    "garstycios",
+    "salierai"
+   ],
+   1
+  ],
+  [
+   "kario pasta|kario pastos",
+   [
+    "vezes",
+    "zuvis"
+   ],
+   1
+  ],
+  [
+   "juodojo šokolad|juodasis šokolad|šokolado",
+   [
+    "pienas",
+    "soja"
+   ],
+   1
+  ]
+ ]
+}

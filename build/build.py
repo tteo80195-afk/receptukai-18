@@ -7,6 +7,8 @@ Išvestis: site/recipes.js  (window.MENU = {cats, recipes, products, verified})
 Paleisti:  python3 build/build.py
 """
 import json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from enrich import Enricher
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -21,17 +23,23 @@ def build():
     products = load("products.json")
     recipes = load("recipes.json")
     art = load("art.json")
+    en = Enricher()
     out = []
     for r in recipes:
         r = dict(r)
         r["art"] = art.get(r["id"])
+        r["al"], r["alm"] = en.allergens(r)   # 14 ES alergenų: yra / gali būti
+        r["sf"] = en.safety(r)                # maisto saugos kodai (data/safety.json)
         out.append(r)
+    sf = load("safety.json")
     menu = {
         "cats": cats,
         "recipes": out,
         "products": products,
         "verified": sum(1 for r in out if len(r.get("src") or []) >= 2),
         "checked": sum(1 for r in out if r.get("chk")),
+        "allergens": {k: {"n": v[0], "d": v[1]} for k, v in en.al["codes"].items()},
+        "safety": {"temps": sf["temps"], "warn": sf["warn"], "src": sorted(sf["saltiniai"])},
     }
     text = "window.MENU=" + json.dumps(menu, ensure_ascii=False, separators=(",", ":")) + ";\n"
     return text, menu

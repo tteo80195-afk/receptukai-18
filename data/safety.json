@@ -1,0 +1,152 @@
+{
+ "_apie": "Maisto saugos įspėjimai. Tekstai parašyti savais žodžiais pagal nurodytus šaltinius. Priskyrimas receptams – build/enrich.py (pagal produktus ir tekstą) ir rankinės išimtys žemiau.",
+ "saltiniai": {
+  "fsis.usda.gov": "JAV žemės ūkio departamento Maisto saugos tarnyba: saugios minimalios vidinės temperatūros",
+  "food.gov.uk": "JK maisto standartų agentūra: 70 °C 2 min. ar lygiaverčiai deriniai, kepenėlės, pupelės",
+  "nhs.uk": "JK sveikatos tarnyba: raudonosios pupelės, ryžių laikymas, medus kūdikiams",
+  "cdc.gov": "JAV ligų kontrolės centras: botulizmas ir namų konservavimas",
+  "nchfp.uga.edu": "JAV nacionalinis namų konservavimo centras: patikrinti konservavimo būdai, česnakas aliejuje",
+  "efsa.europa.eu": "Europos maisto saugos tarnyba: parazitai žuvyje, salmonelės kiaušiniuose",
+  "vmvt.lrv.lt": "Valstybinė maisto ir veterinarijos tarnyba: salmoneliozės prevencija"
+ },
+ "temps": {
+  "t-pauk": {
+   "n": "Paukštiena",
+   "c": 75,
+   "t": "Paukštiena (ir jos įdaras) iškepusi, kai storiausioje vietoje, prie kaulo, yra bent 75 °C, sultys skaidrios, o mėsa nebe rausva.",
+   "re": "višt|kalakut|anti|ančių|anties|žąs|paukšt|sparnel|šlaunel|blauzdel|krūtinėl"
+  },
+  "t-malta": {
+   "n": "Malta mėsa",
+   "c": 71,
+   "t": "Maltos mėsos patiekalai (kotletai, kukuliai, mėsainiai) turi iškepti kiaurai: viduryje bent 71 °C (maltos paukštienos – 75 °C), be rausvos spalvos.",
+   "re": "malt|farš|kotlet|kukul|maltin|paplotėl|mėsain|kebab"
+  },
+  "t-kepenys": {
+   "n": "Kepenys ir kepenėlės",
+   "c": 75,
+   "t": "Kepenėles ir kepenis kepkite, kol vidus nebe rausvas ir pasiekia bent 70–75 °C – rausvos kepenėlės dažnai perneša kampilobakterijas.",
+   "re": "kepen"
+  },
+  "t-kiaul": {
+   "n": "Kiauliena (gabalu)",
+   "c": 63,
+   "t": "Kiaulienos gabalas saugus, kai viduryje bent 63 °C ir 3 min. pailsi; minkštai troškintai ar plėšytai mėsai reikia daug daugiau (85–95 °C).",
+   "re": "kiaul|karb|šonkaul|karkos|karką|kepsn|sprandin|nugarin|mės"
+  },
+  "t-jaut": {
+   "n": "Jautiena, aviena, veršiena (gabalu)",
+   "c": 63,
+   "t": "Jautienos, avienos ir veršienos gabalai saugūs nuo 63 °C ir 3 min. poilsio. Rausvas vidurys galimas tik vientisam gabalui (kepsniui), ne maltai mėsai; vaikams, nėščiosioms ir vyresniems žmonėms rinkitės gerai iškeptą.",
+   "re": "jaut|avien|ėrien|erien|verš|kepsn|steik|mės"
+  },
+  "t-zuvis": {
+   "n": "Žuvis ir jūros gėrybės",
+   "c": 63,
+   "t": "Žuvis iškepusi, kai viduryje bent 63 °C: mėsa nebeperšviečiama ir lengvai skirstosi; krevetės tampa rausvos ir nebeperšviečiamos, midijos atsidaro (neatsidariusias išmeskite).",
+   "re": "žuv|lašiš|menk|upėtak|karp|lydek|skumbr|silk|dorad|plekšn|krevet|midij|kalmar|aštuonkoj|šukut|sardin|ančiuv"
+  }
+ },
+ "warn": {
+  "kiausiniai-zali": {
+   "n": "Žali ar mažai apdoroti kiaušiniai",
+   "t": "Patiekale kiaušiniai nevisiškai iškepti arba žali, todėl lieka salmonelių rizika. Kūdikiams, mažiems vaikams, nėščiosioms, vyresniems ir nusilpusio imuniteto žmonėms rinkitės pasterizuotus kiaušinius arba kaitinkite masę iki 70 °C. Naudokite tik šviežius, nesuskilusius, šaldytuve laikytus kiaušinius."
+  },
+  "pupeles-sausos": {
+   "n": "Sausos pupelės",
+   "t": "Žalios ar nepakankamai išvirtos pupelės (ypač raudonosios) turi lektino, kuris sukelia apsinuodijimą. Sausas pupeles mirkykite 8–12 val., nupilkite vandenį ir pirmiausia bent 10 min. smarkiai virkite – tik tada troškinkite ar kepkite. Lėtoje viryklėje nevirtų pupelių negaminkite."
+  },
+  "konservavimas": {
+   "n": "Konservavimas ir marinavimas",
+   "t": "Namuose konservuojant mažai rūgščius produktus (grybus, daržoves be acto, česnaką, žoleles aliejuje) kyla botulizmo rizika. Laikykitės nurodytų acto ir druskos kiekių, tokius produktus laikykite šaldytuve ir suvalgykite per nurodytą laiką. Česnako ar žolelių aliejų laikykite šaldytuve ne ilgiau 4 d. Išsipūtusių dangtelių, putojančių ar keistai kvepiančių konservų neragaukite."
+  },
+  "zuvis-zalia": {
+   "n": "Žalia ar marinuota žuvis",
+   "t": "Žalia, sūdyta ar actu marinuota žuvis gali turėti parazitų – druska ir actas jų nesunaikina. Naudokite žuvį, kuri buvo užšaldyta bent 24 val. −20 °C ar žemesnėje temperatūroje (buitiniame šaldiklyje −18 °C – keletą parų), arba žuvį, parduodamą kaip tinkamą valgyti žalią. Nėščiosioms ir mažiems vaikams žalios žuvies geriau nevalgyti."
+  },
+  "mesa-zalia": {
+   "n": "Žalia mėsa",
+   "t": "Patiekalas valgomas su žalia mėsa. Naudokite tik labai šviežią, ką tik smulkintą vientisą jautienos gabalą iš patikimos parduotuvės, laikykite šaltai ir patiekite iškart. Vaikams, nėščiosioms ir vyresniems žmonėms nerekomenduojama."
+  },
+  "medus": {
+   "n": "Medus",
+   "t": "Kūdikiams iki 1 metų medaus neduokite – net ir keptuose ar virtuose patiekaluose (kūdikių botulizmo rizika)."
+  },
+  "ryziai": {
+   "n": "Virti ryžiai",
+   "t": "Virtų ryžių likučius atvėsinkite per 1 val., laikykite šaldytuve ir suvalgykite per 1 parą; pašildykite iki garų – kambario temperatūroje paliktuose ryžiuose dauginasi bakterijos, kurių toksino kaitinimas nesunaikina."
+  },
+  "grybai": {
+   "n": "Miško grybai",
+   "t": "Naudokite tik tikrai pažįstamus, patikrintus grybus; daugumą miško grybų prieš gaminant reikia išvirti. Kilus abejonių, grybo nevalgykite."
+  },
+  "alkoholis": {
+   "n": "Alkoholis",
+   "t": "Patiekale lieka alkoholio – netinka vaikams, nėščiosioms ir vairuojantiems."
+  },
+  "parmezanas": {
+   "n": "Vegetarams",
+   "t": "Parmezanas, pekorinas ir dalis kitų kietųjų sūrių gaminami su gyvūniniu šliužo fermentu. Griežti vegetarai renkasi sūrį su mikrobiniu fermentu."
+  }
+ },
+ "manual": {
+  "kiausiniai-zali": {
+   "add": [
+    "tiramisu",
+    "kogel-mogel",
+    "carbonara",
+    "olandinis-padazas",
+    "bearnezo-padazas",
+    "kiausiniai-benedikto",
+    "semifredas-su-migdolais",
+    "zabaione-su-uogomis",
+    "eggnog",
+    "sokoladiniai-putesiai",
+    "jautienos-tartaras",
+    "minksti-kiausiniai-su-skrebuciais",
+    "huevos-rotos",
+    "cilbir",
+    "cezario-salotos",
+    "tartaro-padazas",
+    "velykine-varskes-paska",
+    "airiska-kava"
+   ],
+   "remove": [
+    "netikras-zuikis"
+   ]
+  },
+  "zuvis-zalia": {
+   "add": [
+    "lasisos-tartaras",
+    "gravlaksas",
+    "marinuoti-anciuviai",
+    "ceviche",
+    "maki-susiai",
+    "poke",
+    "tuno-tataki"
+   ],
+   "remove": []
+  },
+  "mesa-zalia": {
+   "add": [
+    "jautienos-tartaras"
+   ],
+   "remove": []
+  },
+  "konservavimas": {
+   "add": [
+    "marinuoti-grybai",
+    "ajvaras",
+    "mazai-sudyti-agurkai",
+    "duonos-gira"
+   ],
+   "remove": [
+    "smalecas"
+   ]
+  },
+  "pupeles-sausos": {
+   "add": [],
+   "remove": []
+  }
+ }
+}
