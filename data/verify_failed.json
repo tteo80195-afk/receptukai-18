@@ -19,6 +19,10 @@
   "d": "2026-12-21",
   "n": "Rasti 2 tradiciniai receptai (250 g miltų, 30–50 g riebalų, 50–60 ml Marsalos) atitinka, bet jų svetainių nepavyko patikimai nustatyti."
  },
+ "cesnakiniai-pievagrybiai": {
+  "d": "2026-12-21",
+  "n": "Rasti kiekiai nepriskirti konkrečioms svetainėms, todėl 2 nepriklausomų šaltinių patvirtinti nepavyko."
+ },
  "charco": {
   "d": "2026-12-21",
   "n": "Nerasta 2 patikimų receptų su kiekiais."
@@ -39,6 +43,14 @@
   "d": "2026-12-21",
   "n": "Rastas tik 1 patikimas šaltinis su kiekiais."
  },
+ "grogas": {
+  "d": "2026-12-21",
+  "n": "Rastas tik 1 receptas su kiekiais, kurio svetainės nepavyko nustatyti."
+ },
+ "grybu-padazas-su-grietinele": {
+  "d": "2026-12-21",
+  "n": "Rastas tik 1 šaltinis su visais kiekiais."
+ },
  "hamburgo-zuvies-keptuve": {
   "d": "2026-12-21",
   "n": "Nerasta 2 patikimų receptų su kiekiais."
@@ -51,6 +63,14 @@
   "d": "2026-12-21",
   "n": "Kiekiai matyti tik viename itališkame tinklaraštyje; antro nepriklausomo šaltinio su kiekiais nepavyko patvirtinti."
  },
+ "idarytos-cukinijos-su-suriu": {
+  "d": "2026-12-21",
+  "n": "Rastas tik 1 šaltinis su kiekiais, orkaitės temperatūros patvirtinti nepavyko."
+ },
+ "imbierine-arbata": {
+  "d": "2026-12-21",
+  "n": "Rasti kiekiai nepriskirti konkrečioms svetainėms, todėl 2 nepriklausomų šaltinių patvirtinti nepavyko."
+ },
  "karsti-sumustiniai-su-kumpiu": {
   "d": "2026-12-21",
   "n": "Nerasta 2 šaltinių būtent šiam receptui su kiekiais."
@@ -62,6 +82,10 @@
  "kiausinis-duonos-skyleje": {
   "d": "2026-12-21",
   "n": "Rasti šaltiniai nurodo tik būdą be aiškių kiekių, todėl receptas paliktas nesulygintas."
+ },
+ "krabu-pyrageliai": {
+  "d": "2026-12-21",
+  "n": "Rastas tik 1 patikimas šaltinis su kiekiais."
  },
  "kreveciu-biskas": {
   "d": "2026-12-21",
@@ -91,6 +115,10 @@
   "d": "2026-12-21",
   "n": "Rasti šaltiniai nurodo kiekius tūrio matais ir tik dalinai, 2 patikimų šaltinių su kiekiais nepavyko patvirtinti."
  },
+ "migas": {
+  "d": "2026-12-21",
+  "n": "Rastas tik 1 šaltinis su daliniais kiekiais, todėl patikimai sulyginti nepavyko."
+ },
  "mociutes-tortas": {
   "d": "2026-12-21",
   "n": "Rastas tik 1 receptas su kiekiais; kiti nurodė tik kepimo temperatūrą ir laiką (180 °C, 40–50 min.)."
@@ -102,6 +130,10 @@
  "obuoliu-ziedai-tesloje": {
   "d": "2026-12-21",
   "n": "Rastas tik 1 obuolių žiedų tešloje receptas su kiekiais (su alumi, ne pienu); 2 nepriklausomų šaltinių nepavyko rasti."
+ },
+ "pa-amb-tomaquet": {
+  "d": "2026-12-21",
+  "n": "Rastas tik 1 šaltinis su aiškiais kiekiais."
  },
  "pekino-kopustu-salotos-su-kumpiu": {
   "d": "2026-12-21",
@@ -147,9 +179,17 @@
   "d": "2026-12-21",
   "n": "Rastas tik 1 patikimas šaltinis (lydeka lenkiškai su kiaušinių ir sviesto padažu), antro patikrinti nepavyko."
  },
+ "svediskas-pyttipanna": {
+  "d": "2026-12-21",
+  "n": "Rastas tik 1 tikras receptas su kiekiais (kiti – maistinių medžiagų duomenų bazė ar neišsamūs)."
+ },
  "tagliatelle-su-baravykais": {
   "d": "2026-12-21",
   "n": "Rasti receptai nurodo apie 600 g baravykų 350–400 g makaronų, bet kiekių nepavyko patikimai priskirti dviem atskiriems šaltiniams."
+ },
+ "trinta-cukiniju-sriuba": {
+  "d": "2026-12-21",
+  "n": "Rasti kiekiai nepriskirti konkrečioms svetainėms, todėl 2 nepriklausomų šaltinių patvirtinti nepavyko."
  },
  "troskinti-kalmarai-su-pomidorais": {
   "d": "2026-12-21",

@@ -1,6 +1,6 @@
 /* Service worker: visa svetainė veikia be interneto po pirmo apsilankymo.
    Sugeneruota build/export.py. Talpyklos versija keičiasi kartu su failų turiniu. */
-const CACHE = "skanaus-ff99ea07b401";
+const CACHE = "skanaus-0acda2436fd5";
 const FILES = ["./", "details.js", "draw.js", "fonts/abril-latin-ext.woff2", "fonts/abril-latin.woff2", "fonts/onest-latin-ext.woff2", "fonts/onest-latin.woff2", "icon.svg", "manifest.webmanifest", "recipes.js"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
