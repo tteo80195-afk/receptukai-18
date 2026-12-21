@@ -31,7 +31,7 @@ class DataTests(unittest.TestCase):
         exp = module("export")
         exp.export(False)
         out = os.path.join(ROOT, "dist", "skanaus")
-        self.assertEqual(sorted(os.listdir(out)), ["SKAITYK.txt", "draw.js", "index.html", "recipes.js"])
+        self.assertTrue({"SKAITYK.txt", "draw.js", "index.html", "recipes.js", "fonts"} <= set(os.listdir(out)))
         with open(os.path.join(out, "index.html"), encoding="utf-8") as f:
             html = f.read()
         self.assertTrue(html.startswith("<!doctype html>"))

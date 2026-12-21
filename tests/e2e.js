@@ -9,7 +9,7 @@ if (!fs.existsSync(path.join(dist, 'index.html'))) { console.error('FAIL: nėra 
 const srv = http.createServer((q, r) => {
   let u = decodeURIComponent(q.url.split('?')[0]); if (u === '/') u = '/index.html';
   const f = path.join(dist, u); if (!f.startsWith(dist) || !fs.existsSync(f)) { r.statusCode = 404; return r.end(); }
-  r.setHeader('content-type', f.endsWith('.html') ? 'text/html; charset=utf-8' : 'text/javascript; charset=utf-8'); r.end(fs.readFileSync(f));
+  r.setHeader('content-type', ({ '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.woff2': 'font/woff2', '.txt': 'text/plain; charset=utf-8', '.json': 'application/json', '.webmanifest': 'application/manifest+json', '.svg': 'image/svg+xml' })[path.extname(f)] || 'application/octet-stream'); r.end(fs.readFileSync(f));
 }).listen(0);
 const base = 'http://localhost:' + srv.address().port + '/';
 const fails = [];

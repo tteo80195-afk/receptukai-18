@@ -14,7 +14,7 @@ OUT = os.path.join(ROOT, "dist", "skanaus")
 
 README = """Skanaus! – receptų svetainė „Kas šaldytuve?“
 
-Šiame aplanke yra visa svetainė: index.html, recipes.js (receptai) ir draw.js (piešiniai).
+Šiame aplanke yra visa svetainė: index.html, recipes.js (receptai), draw.js (piešiniai) ir fonts/ (šriftai, SIL OFL licencija).
 Serverio ir duomenų bazės nereikia – tai statiniai failai.
 
 Kaip paskelbti internete nemokamai (pasirinkite vieną būdą):
@@ -41,18 +41,24 @@ def export(make_zip=False):
     os.makedirs(OUT)
     with open(os.path.join(ROOT, "site", "index.html"), encoding="utf-8") as f:
         page = f.read()
+    # puslapio pradžia iki <header> (title, meta, stiliai) keliauja į <head>, likusi dalis – į <body>
+    i = page.index("<header")
+    head = HEAD.replace("</head><body>", "")
     with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8") as f:
-        f.write(HEAD + page + "</body></html>\n")
+        f.write(head + page[:i] + "</head><body>\n" + page[i:] + "</body></html>\n")
     for name in ("recipes.js", "draw.js"):
         shutil.copy(os.path.join(ROOT, "site", name), os.path.join(OUT, name))
+    shutil.copytree(os.path.join(ROOT, "site", "fonts"), os.path.join(OUT, "fonts"))
     with open(os.path.join(OUT, "SKAITYK.txt"), "w", encoding="utf-8") as f:
         f.write(README)
     print("dist/skanaus/:", ", ".join(sorted(os.listdir(OUT))))
     if make_zip:
         z = os.path.join(ROOT, "dist", "skanaus-svetaine.zip")
         with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as zf:
-            for name in sorted(os.listdir(OUT)):
-                zf.write(os.path.join(OUT, name), "skanaus/" + name)
+            for dirpath, _, names in os.walk(OUT):
+                for name in sorted(names):
+                    full = os.path.join(dirpath, name)
+                    zf.write(full, "skanaus/" + os.path.relpath(full, OUT))
         print(z, os.path.getsize(z) // 1024, "KB")
 
 

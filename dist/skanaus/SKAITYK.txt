@@ -1,6 +1,6 @@
 Skanaus! – receptų svetainė „Kas šaldytuve?“
 
-Šiame aplanke yra visa svetainė: index.html, recipes.js (receptai) ir draw.js (piešiniai).
+Šiame aplanke yra visa svetainė: index.html, recipes.js (receptai), draw.js (piešiniai) ir fonts/ (šriftai, SIL OFL licencija).
 Serverio ir duomenų bazės nereikia – tai statiniai failai.
 
 Kaip paskelbti internete nemokamai (pasirinkite vieną būdą):
